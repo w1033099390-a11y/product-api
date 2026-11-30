@@ -1,5 +1,5 @@
 {
-    "count":  193,
+    "count":  190,
     "items":  [
                   {
                       "row":  1,
@@ -500,16 +500,6 @@
                       "variant_id":  38756,
                       "variant_ids":  [
                                           38756
-                                      ],
-                      "found":  true
-                  },
-                  {
-                      "row":  55,
-                      "source_url":  "https://www.factorled.com/es/129-focos-empotrables-circulares/3067-empotrable-led-2w-4w-6w-freya-3cct-negro-cromo-bridgelux-cob-130lm-w-40deg-ugr11",
-                      "product_id":  3067,
-                      "variant_id":  null,
-                      "variant_ids":  [
-                                          38711
                                       ],
                       "found":  true
                   },
@@ -1020,17 +1010,6 @@
                       "found":  true
                   },
                   {
-                      "row":  119,
-                      "source_url":  "https://www.factorled.com/es/35-accesorios-tiras-led/11028-kit-pegamento-de-silicona-cable-conector-para-tiras-led-cob-smd-10mm-12mm-ip65",
-                      "product_id":  11028,
-                      "variant_id":  null,
-                      "variant_ids":  [
-                                          18684,
-                                          19142
-                                      ],
-                      "found":  true
-                  },
-                  {
                       "row":  120,
                       "source_url":  "https://www.factorled.com/es/35-accesorios-tiras-led/11027-conector-l-para-tiras-led-cob-smd-8mm-10mm-ip65",
                       "product_id":  11027,
@@ -1228,16 +1207,6 @@
                       "variant_id":  11532,
                       "variant_ids":  [
                                           11532
-                                      ],
-                      "found":  true
-                  },
-                  {
-                      "row":  141,
-                      "source_url":  "https://www.factorled.com/es/134-lamparas-colgantes-mimbre/10486-lampara-colgante-kolding-para-led-e27",
-                      "product_id":  10486,
-                      "variant_id":  11531,
-                      "variant_ids":  [
-                                          11531
                                       ],
                       "found":  true
                   },

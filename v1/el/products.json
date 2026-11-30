@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  388,
+    "count":  364,
     "items":  [
                   {
                       "id":  900040,
@@ -1466,7 +1466,7 @@
                                      "915060",
                                      "915053"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  39104,
@@ -1726,7 +1726,7 @@
                                      "912786",
                                      "920057"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19249,
@@ -1833,7 +1833,7 @@
                                      "912830",
                                      "912847"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18829,
@@ -1886,7 +1886,7 @@
                                      "912816",
                                      "912823"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18826,
@@ -1942,7 +1942,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38972
@@ -1964,7 +1964,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38850
@@ -1988,7 +1988,7 @@
                       "models":  [
                                      "907669"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38745
@@ -2012,7 +2012,7 @@
                       "models":  [
                                      "907683"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38740
@@ -2083,38 +2083,12 @@
                       "models":  [
                                      "913530"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38756
                                              ],
                       "source_url":  "https://www.factorled.com/en/26616-24v-rgbcct-led-strip-216xledm-10m-18wm-ip20.html"
-                  },
-                  {
-                      "id":  26612,
-                      "name":  "Έξυπνος διακόπτης WiFi WL-SW1 2.4GHz 100-240V 10A",
-                      "reference":  "FL7165",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/26612/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED",
-                                         "Αξεσουάρ ταινιών LED",
-                                         "Έλεγχος LED και αξεσουάρ",
-                                         "Έξυπνος αυτοματισμός σπιτιού LED",
-                                         "Αυτοματισμός σπιτιού"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "FL7165"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 38749
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/26612-smart-wifi-switch-24ghz-100-240v-10a-wl-sw1.html"
                   },
                   {
                       "id":  26495,
@@ -2231,33 +2205,6 @@
                       "source_url":  "https://www.factorled.com/en/26466-ecolite-solar-led-floodlight-100w-3200lm-3cct-pir-sensor-remote-control-ip65.html"
                   },
                   {
-                      "id":  3067,
-                      "name":  "Χωνευτό φωτιστικό LED 2W 4W 6W FREYA Μαύρο Χρώμιο 3CCT | Bridgelux COB 130Lm/W | UGR11 40°",
-                      "reference":  "92209-PACK120",
-                      "brand":  "BRIDGELUX",
-                      "image":  "https://www.factorled.com/web/image/product.template/3067/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Downlight και Πλαφονιέρες LED",
-                                         "Σποτ Downlight LED",
-                                         "Κυκλικό χωνευτό Downlight",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός οροφής γραφείου",
-                                         "Μάρκες",
-                                         "Bridgelux"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-
-                                 ],
-                      "price_from": null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 38711
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/3067-downlight-led-2w-4w-6w-freya-3cct-black-chrome-bridgelux-cob-130lm-w-24deg-ugr11.html"
-                  },
-                  {
                       "id":  11013,
                       "name":  "Κυκλικό πάνελ LED Slim 26W 4CCT Select | OSRAM CHIP DURIS E 2835 - Οπή 220mm",
                       "reference":  "PLR26WOSR-3CCT-91871",
@@ -2305,7 +2252,7 @@
                       "models":  [
                                      "918726"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  39089
@@ -2334,7 +2281,7 @@
                                      "900608",
                                      "900592"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38390,
@@ -2390,7 +2337,7 @@
                       "models":  [
                                      "918696"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18631
@@ -2444,7 +2391,7 @@
                       "models":  [
                                      "918689"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18630
@@ -2530,32 +2477,6 @@
                       "source_url":  "https://www.factorled.com/en/26427-led-strip-scob-220v-260-leds-m-15w-m-20m-roll-smd2025-1650lm-m-ip65-10mm-cut-every-5cm.html"
                   },
                   {
-                      "id":  26164,
-                      "name":  "Ταινία LED COB 220V | 240 LED/m | 20M | 1200Lm/M | 10W/M | CRI90 | IP65",
-                      "reference":  "SP240COBAC-CW-91510",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/26164/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ταινίες LED 220V-240V AC",
-                                         "Ταινίες LED εξωτερικού χώρου",
-                                         "Ταινίες LED εξωτερικού χώρου 220V",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτισμός ξενοδοχείων"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "SP240COBAC-CW-91510"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 37993
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/26164-cob-led-strip-220v-240-led-m-20m-1200lm-m-10w-m-cri90-ip65.html"
-                  },
-                  {
                       "id":  11759,
                       "name":  "Καλώδιο για ταινία LED RGBW 12-24V 5 αγωγών | 25 μέτρα",
                       "reference":  "FL5570-RGBW-1m",
@@ -2599,7 +2520,7 @@
                       "models":  [
                                      "915466"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38085
@@ -2625,7 +2546,7 @@
                       "models":  [
                                      "915473"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38086
@@ -2652,7 +2573,7 @@
                                      "921481",
                                      "921474"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19255,
@@ -2679,7 +2600,7 @@
                       "models":  [
                                      "915381"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38580
@@ -2704,7 +2625,7 @@
                       "models":  [
                                      "915398"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38582
@@ -2751,7 +2672,7 @@
                       "models":  [
                                      "8902"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38102
@@ -2776,7 +2697,7 @@
                       "models":  [
                                      "915800"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38041
@@ -2801,7 +2722,7 @@
                       "models":  [
                                      "915749"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38040
@@ -2830,7 +2751,7 @@
                       "models":  [
                                      "907782"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38033
@@ -2885,7 +2806,7 @@
                       "models":  [
                                      "4746"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11934
@@ -2999,7 +2920,7 @@
                       "models":  [
                                      "185525"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22365
@@ -3046,7 +2967,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22355
@@ -3070,7 +2991,7 @@
                       "models":  [
                                      "914476"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22352
@@ -3092,7 +3013,7 @@
                       "models":  [
                                      "8911"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22349
@@ -3118,7 +3039,7 @@
                       "models":  [
                                      "916463"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22346
@@ -3142,7 +3063,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22330
@@ -3247,78 +3168,12 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22280
                                              ],
                       "source_url":  "https://www.factorled.com/en/11707-hippo-connector-with-cable-for-led-strips-24v-rgb-cct-smd-ip20-6-pins-10mm.html"
-                  },
-                  {
-                      "id":  11704,
-                      "name":  "Σετ WiFi Controller LED 3 σε 1 RGB + RGBW + RGBCCT - 12-24V + Πάνελ τηλεχειρισμού - 2.4GHz",
-                      "reference":  "PACK-FUT037W+B4",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11704/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-FUT037W+B4"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 22274
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11704-pack-wifi-led-controller-3-in-1-rgb-rgbw-rgbcct-12-24v-remote-control-panel-2-4ghz.html"
-                  },
-                  {
-                      "id":  11703,
-                      "name":  "Πακέτο controller LED WiFi 3 σε 1 RGB + RGBW + RGBCCT - 12-24V + Τηλεχειριστήριο - 2.4GHz",
-                      "reference":  "PACK-FUT037W+FUT092",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11703/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-FUT037W+FUT092"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 22273
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11703-pack-wifi-led-controller-3-in-1-rgb-rgbw-rgbcct-12-24v-remote-control-2-4ghz.html"
-                  },
-                  {
-                      "id":  11702,
-                      "name":  "WiFi Controller LED 3 σε 1 RGB + RGBW + RGBCCT - RF 2.4 GHz - 12-24V",
-                      "reference":  "FL1855-FUT037W+",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11702/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "FL1855-FUT037W+"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 22272
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11702-wifi-led-controller-3-in-1-rgb-rgbw-rgbcct-rf-2-4-ghz-12-24v.html"
                   },
                   {
                       "id":  11661,
@@ -3338,7 +3193,7 @@
                       "models":  [
                                      "913783"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22057
@@ -3363,7 +3218,7 @@
                       "models":  [
                                      "913776"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22056
@@ -3394,7 +3249,7 @@
                       "models":  [
                                      "914001"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22049
@@ -3425,7 +3280,7 @@
                       "models":  [
                                      "913974"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22045
@@ -3479,7 +3334,7 @@
                       "models":  [
                                      "906440"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  21080,
@@ -3510,7 +3365,7 @@
                       "models":  [
                                      "909212"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  21040
@@ -3556,7 +3411,7 @@
                       "models":  [
                                      "913363"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22017
@@ -3628,7 +3483,7 @@
                       "models":  [
                                      "920170"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  20920
@@ -3652,7 +3507,7 @@
                       "models":  [
                                      "913585"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  20894,
@@ -3679,7 +3534,7 @@
                       "models":  [
                                      "913608"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  20885,
@@ -3703,7 +3558,7 @@
                       "models":  [
                                      "911284"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19492
@@ -3726,7 +3581,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19488
@@ -3753,7 +3608,7 @@
                       "models":  [
                                      "8368"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19454
@@ -3780,7 +3635,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19453
@@ -3802,7 +3657,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19439
@@ -3824,7 +3679,7 @@
                       "models":  [
                                      "921849"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19435
@@ -3852,7 +3707,7 @@
                                      "913516",
                                      "913523"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19430,
@@ -3875,7 +3730,7 @@
                       "models":  [
                                      "921825"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19437
@@ -3897,7 +3752,7 @@
                       "models":  [
                                      "921818"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19438
@@ -3919,7 +3774,7 @@
                       "models":  [
                                      "921801"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19425
@@ -3941,7 +3796,7 @@
                       "models":  [
                                      "921795"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19424
@@ -3968,7 +3823,7 @@
                       "models":  [
                                      "913462"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19420
@@ -3995,7 +3850,7 @@
                       "models":  [
                                      "913455"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19419
@@ -4022,7 +3877,7 @@
                       "models":  [
                                      "913448"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19418
@@ -4049,7 +3904,7 @@
                       "models":  [
                                      "913431"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19417
@@ -4073,7 +3928,7 @@
                       "models":  [
                                      "913370"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19414
@@ -4097,7 +3952,7 @@
                       "models":  [
                                      "913387"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19413
@@ -4128,38 +3983,12 @@
                       "models":  [
                                      "920149"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19409
                                              ],
                       "source_url":  "https://www.factorled.com/en/11419-led-track-spotlight-40w-graz-white-bridgelux-chip-3cct-single-phase-track-4400lm-cri-98.html"
-                  },
-                  {
-                      "id":  900135,
-                      "name":  "Ταινία LED 220V | 120 LED/m | 50m | SMD2835 | 800Lm/M | 8W/M | IP65 | Κοπή ανά 10cm - Θερμό λευκό 2700K",
-                      "reference":  "SP120D8W-CW-92142",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11376/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ταινίες LED 220V-240V AC",
-                                         "Ταινίες LED εξωτερικού χώρου",
-                                         "Ταινίες LED εξωτερικού χώρου 220V",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτισμός ξενοδοχείων"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "921405"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 19259
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11376-led-strip-220v-120-led-m-50m-smd2835-800lm-m-8w-m-ip65-cut-every-10cm.html"
                   },
                   {
                       "id":  11376,
@@ -4180,7 +4009,7 @@
                       "models":  [
                                      "921429"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19261
@@ -4234,7 +4063,7 @@
                       "models":  [
                                      "917224"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19182
@@ -4261,7 +4090,7 @@
                       "models":  [
                                      "917200"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19180
@@ -4315,7 +4144,7 @@
                       "models":  [
                                      "917187"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19178
@@ -4366,7 +4195,7 @@
                       "models":  [
                                      "907812"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19036
@@ -4436,7 +4265,7 @@
                       "models":  [
                                      "920347"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19021
@@ -4460,7 +4289,7 @@
                       "models":  [
                                      "920354"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19020
@@ -4484,7 +4313,7 @@
                       "models":  [
                                      "920897"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19018
@@ -4545,7 +4374,7 @@
                       "models":  [
                                      "92107"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18999
@@ -4573,7 +4402,7 @@
                       "models":  [
                                      "92106"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18996
@@ -4604,7 +4433,7 @@
                       "models":  [
                                      "920934"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18939
@@ -4626,7 +4455,7 @@
                       "models":  [
                                      "8916"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18925
@@ -4648,124 +4477,12 @@
                       "models":  [
                                      "8901"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18921
                                              ],
                       "source_url":  "https://www.factorled.com/en/11185-pack-aluminum-profile-2-meters-recessed-alas-wings-for-led-strips.html"
-                  },
-                  {
-                      "id":  11156,
-                      "name":  "Κρεμαστό φωτιστικό | RATTAN MALAY | για LED E27",
-                      "reference":  "RPD92108",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11156/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Διακόσμηση LED",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "RPD92108"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18881
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11156-pendant-lamp-rattan-malay-for-led-e27.html"
-                  },
-                  {
-                      "id":  11154,
-                      "name":  "Κρεμαστό φωτιστικό - SEAGRASS - για LED E27",
-                      "reference":  "SPD92105",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11154/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Διακόσμηση LED",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "SPD92105"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18879
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11154-pendant-lamp-seagrass-for-led-e27.html"
-                  },
-                  {
-                      "id":  11153,
-                      "name":  "Κρεμαστό φωτιστικό | RATTAN MEDAN | για LED E27",
-                      "reference":  "RPD92104",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11153/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Διακόσμηση LED",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "RPD92104"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18878
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11153-pendant-lamp-rattan-medan-for-led-e27.html"
-                  },
-                  {
-                      "id":  11152,
-                      "name":  "Κρεμαστό φωτιστικό | RATTAN BATAM | για LED E27",
-                      "reference":  "RPD92103",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11152/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Διακόσμηση LED",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "RPD92103"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18877
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11152-pendant-lamp-rattan-batam-for-led-e27.html"
                   },
                   {
                       "id":  11146,
@@ -4788,7 +4505,7 @@
                       "models":  [
                                      "92097"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18871
@@ -4816,7 +4533,7 @@
                       "models":  [
                                      "92096"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18870
@@ -4982,7 +4699,7 @@
                       "models":  [
                                      "918733"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18845
@@ -5008,7 +4725,7 @@
                                      "919228",
                                      "919211"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18775,
@@ -5035,7 +4752,7 @@
                                      "919242",
                                      "919235"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18772,
@@ -5061,7 +4778,7 @@
                       "models":  [
                                      "919204"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18769
@@ -5087,7 +4804,7 @@
                                      "919181",
                                      "919174"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18767,
@@ -5114,7 +4831,7 @@
                                      "919167",
                                      "919150"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18765,
@@ -5140,7 +4857,7 @@
                       "models":  [
                                      "184795"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18752
@@ -5167,7 +4884,7 @@
                       "models":  [
                                      "185440"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18742
@@ -5191,7 +4908,7 @@
                       "models":  [
                                      "2196"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18741
@@ -5215,7 +4932,7 @@
                       "models":  [
                                      "181473"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18740
@@ -5261,7 +4978,7 @@
                       "models":  [
                                      "185785"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18728
@@ -5283,40 +5000,12 @@
                       "models":  [
                                      "185822"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18727
                                              ],
                       "source_url":  "https://www.factorled.com/en/11056-digital-spi-led-controller-for-rgb-rgbw-rgbic-led-strips-2-4ghz-5-24v.html"
-                  },
-                  {
-                      "id":  11028,
-                      "name":  "KIT Σιλικόνη Κόλλας + Καλώδιο Connector για ταινίες LED COB + SMD - 10mm - 12mm - IP65",
-                      "reference":  "WIP65-92067-10mm",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11028/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Αξεσουάρ ταινιών LED",
-                                         "Ταινίες LED εξωτερικού χώρου",
-                                         "Αξεσουάρ ταινιών LED εξωτερικού χώρου",
-                                         "Έλεγχος LED και αξεσουάρ",
-                                         "Ηλεκτρονικά εξαρτήματα",
-                                         "Συμπληρωματικά αξεσουάρ"
-                                     ],
-                      "variant_count":  2,
-                      "models":  [
-                                     "920675"
-                                 ],
-                      "price_from": null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18684,
-                                                 19142
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11028-kit-silicone-glue-connector-cable-for-led-cob-smd-strips-10mm-12mm-ip65.html"
                   },
                   {
                       "id":  11027,
@@ -5338,7 +5027,7 @@
                       "models":  [
                                      "920682"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18682,
@@ -5365,7 +5054,7 @@
                                      "920774",
                                      "920743"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18680,
@@ -5392,7 +5081,7 @@
                                      "920767",
                                      "920736"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18678,
@@ -5418,7 +5107,7 @@
                       "models":  [
                                      "91733"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18610
@@ -5467,7 +5156,7 @@
                       "models":  [
                                      "918634"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  15206
@@ -5716,7 +5405,7 @@
                       "models":  [
                                      "91816"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11820
@@ -5782,7 +5471,7 @@
                       "models":  [
                                      "918146"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11809
@@ -5803,7 +5492,7 @@
                       "models":  [
                                      "918108"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11744
@@ -5866,7 +5555,7 @@
                       "models":  [
                                      "133796"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11635
@@ -5942,7 +5631,7 @@
                       "models":  [
                                      "918023"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11627
@@ -5963,7 +5652,7 @@
                       "models":  [
                                      "918016"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11624
@@ -5989,7 +5678,7 @@
                       "models":  [
                                      "91734"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11589
@@ -6014,7 +5703,7 @@
                       "models":  [
                                      "91732"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11588
@@ -6044,7 +5733,7 @@
                       "models":  [
                                      "91789"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11572
@@ -6074,7 +5763,7 @@
                       "models":  [
                                      "91788"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11571
@@ -6104,7 +5793,7 @@
                       "models":  [
                                      "91787"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11570
@@ -6134,7 +5823,7 @@
                       "models":  [
                                      "91785"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11569
@@ -6163,7 +5852,7 @@
                       "models":  [
                                      "91744"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11567
@@ -6192,7 +5881,7 @@
                       "models":  [
                                      "91743"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11566
@@ -6221,7 +5910,7 @@
                       "models":  [
                                      "91742"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11565
@@ -6250,7 +5939,7 @@
                       "models":  [
                                      "91740"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11563
@@ -6275,7 +5964,7 @@
                       "models":  [
                                      "91739"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11562
@@ -6303,65 +5992,12 @@
                       "models":  [
                                      "91216"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11539
                                              ],
                       "source_url":  "https://www.factorled.com/en/10494-pendant-lamp-kosta-for-led-e27.html"
-                  },
-                  {
-                      "id":  10493,
-                      "name":  "Κρεμαστό φωτιστικό - KINNA - για LED E27",
-                      "reference":  "DL-91215",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10493/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "DL-91215"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11538
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10493-pendant-lamp-kinna-for-led-e27.html"
-                  },
-                  {
-                      "id":  10492,
-                      "name":  "Κρεμαστό φωτιστικό - KALMAR - για LED E27",
-                      "reference":  "DL-91214",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10492/image_1920",
-                      "categories":  [
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "DL-91214"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11537
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10492-pendant-lamp-kalmar-for-led-e27.html"
                   },
                   {
                       "id":  10489,
@@ -6380,39 +6016,12 @@
                       "models":  [
                                      "91196"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11534
                                              ],
                       "source_url":  "https://www.factorled.com/en/10489-floor-lamp-horsens-for-e27-led.html"
-                  },
-                  {
-                      "id":  10488,
-                      "name":  "Κρεμαστό φωτιστικό - HERNING - για LED E27",
-                      "reference":  "DL-91210",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10488/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "DL-91210"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11533
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10488-pendant-lamp-herning-for-led-e27.html"
                   },
                   {
                       "id":  10487,
@@ -6434,38 +6043,12 @@
                       "models":  [
                                      "91209"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11532
                                              ],
                       "source_url":  "https://www.factorled.com/en/10487-pendant-lamp-billund-for-led-e27.html"
-                  },
-                  {
-                      "id":  10486,
-                      "name":  "Κρεμαστό φωτιστικό - KOLDING - για LED E27",
-                      "reference":  "DL-91208",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10486/image_1920",
-                      "categories":  [
-                                         "Πλαφονιέρες",
-                                         "Κρεμαστά φωτιστικά LED",
-                                         "Wicker φωτιστικά",
-                                         "Φωτισμός γραφείου",
-                                         "Φωτισμός εστιατορίων",
-                                         "Φωτιστικά μπαρ",
-                                         "Φωτιστικό πάγκου μπαρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "91208"
-                                 ],
-                      "price_from": null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11531
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10486-pendant-lamp-kolding-for-led-e27.html"
                   },
                   {
                       "id":  10476,
@@ -6485,7 +6068,7 @@
                       "models":  [
                                      "91199"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11521
@@ -6509,7 +6092,7 @@
                                      "911673",
                                      "911680"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11510,
@@ -6538,7 +6121,7 @@
                                      "916906",
                                      "913622"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11491,
@@ -6568,7 +6151,7 @@
                                      "912434",
                                      "912427"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11443,
@@ -6625,7 +6208,7 @@
                       "models":  [
                                      "912571"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11422
@@ -6649,7 +6232,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11398
@@ -6674,7 +6257,7 @@
                       "models":  [
                                      "912700"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11351
@@ -6710,7 +6293,7 @@
                       "models":  [
                                      "912373"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11337
@@ -6735,7 +6318,7 @@
                       "models":  [
                                      "919389"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11334
@@ -6760,7 +6343,7 @@
                       "models":  [
                                      "919358"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18970
@@ -6785,7 +6368,7 @@
                       "models":  [
                                      "919327"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11330
@@ -6811,7 +6394,7 @@
                                      "911543",
                                      "911550"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11237,
@@ -6839,7 +6422,7 @@
                                      "911505",
                                      "911512"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11229,
@@ -6895,7 +6478,7 @@
                       "models":  [
                                      "911338"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11187
@@ -6923,7 +6506,7 @@
                                      "917101",
                                      "917095"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11181,
@@ -6952,7 +6535,7 @@
                                      "917088",
                                      "917071"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11180,
@@ -6979,7 +6562,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11170
@@ -7031,7 +6614,7 @@
                                      "911376",
                                      "911369"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11079,
@@ -7062,7 +6645,7 @@
                       "models":  [
                                      "911239"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11075
@@ -7087,7 +6670,7 @@
                       "models":  [
                                      "911291"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11040
@@ -7112,7 +6695,7 @@
                       "models":  [
                                      "918894"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11026
@@ -7137,7 +6720,7 @@
                       "models":  [
                                      "918863"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38192
@@ -7162,7 +6745,7 @@
                       "models":  [
                                      "918870"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11025
@@ -7187,7 +6770,7 @@
                       "models":  [
                                      "918856"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11022
@@ -7212,7 +6795,7 @@
                       "models":  [
                                      "918849"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11021
@@ -7237,7 +6820,7 @@
                       "models":  [
                                      "917996"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11947
@@ -7269,7 +6852,7 @@
                       "models":  [
                                      "911215"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  10961
@@ -7306,7 +6889,7 @@
                                      "917064",
                                      "917057"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  10744,
@@ -7394,7 +6977,7 @@
                                      "917040",
                                      "917033"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  10718,
@@ -7492,7 +7075,7 @@
                       "models":  [
                                      "909229"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6943
@@ -7520,7 +7103,7 @@
                       "models":  [
                                      "909199"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6940
@@ -7546,7 +7129,7 @@
                       "models":  [
                                      "909175"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6938
@@ -7571,7 +7154,7 @@
                       "models":  [
                                      "909151"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6936
@@ -7598,7 +7181,7 @@
                                      "909137",
                                      "909144"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6934,
@@ -7651,39 +7234,12 @@
                       "models":  [
                                      "90935"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38561
                                              ],
                       "source_url":  "https://www.factorled.com/en/3437-connector-for-cob-smd-led-strips-8mm-10mm-ip65.html"
-                  },
-                  {
-                      "id":  900134,
-                      "name":  "Connector για ταινίες LED COB + SMD - 10mm - IP65",
-                      "reference":  "90931-8-UND",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/3436/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Αξεσουάρ ταινιών LED",
-                                         "Ταινίες LED εξωτερικού χώρου",
-                                         "Αξεσουάρ ταινιών LED εξωτερικού χώρου",
-                                         "Έλεγχος LED και αξεσουάρ",
-                                         "Ηλεκτρονικά εξαρτήματα",
-                                         "Συμπληρωματικά αξεσουάρ"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "90932"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 6848
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/3436-connector-for-cob-smd-led-strips-8mm-10mm-ip65.html"
                   },
                   {
                       "id":  3436,
@@ -7705,7 +7261,7 @@
                       "models":  [
                                      "90931"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6847
@@ -7787,7 +7343,7 @@
                       "models":  [
                                      "906440"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  5180
@@ -7835,7 +7391,7 @@
                       "models":  [
                                      "906402"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  5035
@@ -7857,7 +7413,7 @@
                       "models":  [
                                      "6609"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  4966
@@ -7880,7 +7436,7 @@
                                      "6608",
                                      "6607"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  4963,
@@ -7904,7 +7460,7 @@
                                      "6601",
                                      "6602"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  4958,
@@ -8053,7 +7609,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  2022
@@ -8924,29 +8480,6 @@
                       "source_url":  "https://ledfactory.gr/el/catalog/led-strip-cob-24v-512-ledm-15wm-cri90-5m-ip20"
                   },
                   {
-                      "id":  900102,
-                      "name":  "Ταινία LED 24V 120 LED/m 12W/m CRI90 10m IP20",
-                      "reference":  "906655",
-                      "brand":  null,
-                      "image":  "img/900102_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ταινία LED 24V DC"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "906655"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001021
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/led-strip-24v-120-ledm-12wm-cri90-10m-ip20"
-                  },
-                  {
                       "id":  900101,
                       "name":  "Ταινία LED COB 24V 480 LED/m 15W/m CRI90 30m IP65 (τιμή ανά μέτρο)",
                       "reference":  "914865",
@@ -8991,29 +8524,6 @@
                                                  9001001
                                              ],
                       "source_url":  "https://ledfactory.gr/el/catalog/led-strip-cob-220v-320-ledm-10wm-50m-ip67-price-per-metre"
-                  },
-                  {
-                      "id":  900099,
-                      "name":  "Ταινία LED COB 220V 448 LED/m 14W/m 50m IP65 (τιμή ανά μέτρο)",
-                      "reference":  "916821",
-                      "brand":  null,
-                      "image":  "img/900099_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ταινίες LED 220V-240V AC"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "916821"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9000991
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/led-strip-cob-220v-448-ledm-14wm-50m-ip65-price-per-metre"
                   },
                   {
                       "id":  900098,
@@ -9519,29 +9029,6 @@
                       "source_url":  "https://ledfactory.gr/el/catalog/aluminium-profile-508-recessed-247x7mm-2m-for-led-strips"
                   },
                   {
-                      "id":  900075,
-                      "name":  "Προφίλ αλουμινίου 509 επιφανειακό 17.3x7mm 2m για ταινίες LED",
-                      "reference":  "AP-509",
-                      "brand":  null,
-                      "image":  "img/900075_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Προφίλ αλουμινίου LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "AP-509"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9000751
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/aluminium-profile-509-surface-173x7mm-2m-for-led-strips"
-                  },
-                  {
                       "id":  900074,
                       "name":  "Προφίλ αλουμινίου 610 επιφανειακό 15.5x6.7mm 2m για ταινίες LED",
                       "reference":  "AP-610",
@@ -9657,52 +9144,6 @@
                       "source_url":  "https://ledfactory.gr/el/catalog/aluminium-profile-1010a-recessed-17x10mm-2m-for-led-strips"
                   },
                   {
-                      "id":  900069,
-                      "name":  "Προφίλ αλουμινίου 2010 επιφανειακό 19.9x10mm 2m για ταινίες LED",
-                      "reference":  "AP-2010",
-                      "brand":  null,
-                      "image":  "img/900069_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Προφίλ αλουμινίου LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "AP-2010"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9000691
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/aluminium-profile-2010-surface-199x10mm-2m-for-led-strips"
-                  },
-                  {
-                      "id":  900068,
-                      "name":  "Προφίλ αλουμινίου 2010A χωνευτό 27.9x10mm 2m για ταινίες LED",
-                      "reference":  "AP-2010A",
-                      "brand":  null,
-                      "image":  "img/900068_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Προφίλ αλουμινίου LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "AP-2010A"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9000681
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/aluminium-profile-2010a-recessed-279x10mm-2m-for-led-strips"
-                  },
-                  {
                       "id":  900067,
                       "name":  "Προφίλ αλουμινίου P5313 χωνευτό σε γυψοσανίδα 52.5x13.3mm 2m για ταινίες LED",
                       "reference":  "AP-P5313",
@@ -9724,52 +9165,6 @@
                                                  9000671
                                              ],
                       "source_url":  "https://ledfactory.gr/el/catalog/aluminium-profile-p5313-plaster-in-525x133mm-2m-for-led-strips"
-                  },
-                  {
-                      "id":  900066,
-                      "name":  "Προφίλ αλουμινίου P5313A χωνευτό σε γυψοσανίδα χωρίς πλαίσιο (trimless) 52.5x13.3mm 2m για ταινίες LED",
-                      "reference":  "AP-P5313A",
-                      "brand":  null,
-                      "image":  "img/900066_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Προφίλ αλουμινίου LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "AP-P5313A"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9000661
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/aluminium-profile-p5313a-plaster-in-trimless-525x133mm-2m-for-led-strips"
-                  },
-                  {
-                      "id":  900065,
-                      "name":  "Connector με καλώδιο για ταινίες LED RGB+CCT 10mm",
-                      "reference":  "SPRGBCCT10MM",
-                      "brand":  null,
-                      "image":  "img/900065_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Αξεσουάρ ταινιών LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "SPRGBCCT10MM"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9000651
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/connector-with-cable-for-rgbcct-led-strips-10mm"
                   }
               ]
 }
