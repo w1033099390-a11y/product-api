@@ -1,6 +1,6 @@
 {
     "lang":  "en",
-    "count":  421,
+    "count":  422,
     "items":  [
                   {
                       "id":  9000401,
@@ -1725,6 +1725,20 @@
                       "price":  null,
                       "currency":  null,
                       "name":  "Ceiling or Wall Light for GU10 Lamps | NIZA White | UGR13",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  38048,
+                      "model":  null,
+                      "product_id":  26189,
+                      "reference":  "SBGU10-91503",
+                      "barcode":  "8435770891381",
+                      "price":  null,
+                      "currency":  null,
+                      "name":  "Ceiling or Wall Light for GU10 Lamps | NIZA Black | UGR13",
                       "options":  [
 
                                   ],

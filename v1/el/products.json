@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  364,
+    "count":  365,
     "items":  [
                   {
                       "id":  900040,
@@ -2426,6 +2426,35 @@
                                                  38046
                                              ],
                       "source_url":  "https://www.factorled.com/en/26187-ceiling-or-wall-light-for-gu10-lamps-niza-white-ugr13.html"
+                  },
+                  {
+                      "id":  26189,
+                      "name":  "Φωτιστικό οροφής ή τοίχου για λάμπες GU10 | NIZA Μαύρο | UGR13",
+                      "reference":  "SBGU10-91503",
+                      "brand":  null,
+                      "image":  "https://www.factorled.com/web/image/product.template/26189/image_1920",
+                      "categories":  [
+                                         "Προτεινόμενα",
+                                         "Απλίκες LED",
+                                         "Πλαφονιέρες",
+                                         "Ρυθμιζόμενα φωτιστικά",
+                                         "Διακόσμηση LED",
+                                         "Φωτισμός γραφείου",
+                                         "Σποτ γραφείου",
+                                         "Φωτισμός εστιατορίων",
+                                         "Φωτιστικά μπαρ",
+                                         "Φωτισμός ξενοδοχείων"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 38048
+                                             ],
+                      "source_url":  "https://www.factorled.com/en/26189-ceiling-or-wall-light-for-gu10-lamps-niza-black-ugr13.html"
                   },
                   {
                       "id":  437,
