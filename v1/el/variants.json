@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  422,
+    "count":  406,
     "items":  [
                   {
                       "id":  9000401,
@@ -1409,20 +1409,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  18751,
-                      "model":  "FL7374-E2-RF",
-                      "product_id":  11076,
-                      "reference":  "FL7374-E2-RF",
-                      "barcode":  "8435612907065",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Controller LED 2 σε 1 Μονόχρωμο + CCT - 2.4 GHz RF",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  38972,
                       "model":  null,
                       "product_id":  26707,
@@ -1535,20 +1521,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  38618,
-                      "model":  "KIT-91563",
-                      "product_id":  26473,
-                      "reference":  "KIT-91563",
-                      "barcode":  "8435770894184",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Κιτ ηλιακού φωτιστικού δρόμου LED GardenSun 240 2800Lm | BT Audio + Τηλεχειριστήριο + Ιστός αλουμινίου 2.5m | 3CCT",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  38592,
                       "model":  "915640",
                       "product_id":  26451,
@@ -1571,20 +1543,6 @@
                       "price":  null,
                       "currency":  null,
                       "name":  "Αρθρωτός ιστός αλουμινίου 6 τεμαχίων 2.5 μέτρων | Με δεξαμενή νερού | Ø58mm",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  38609,
-                      "model":  "FLSS100W-3CCT-91561",
-                      "product_id":  26466,
-                      "reference":  "FLSS100W-3CCT-91561",
-                      "barcode":  "8435770894146",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Ηλιακός προβολέας LED EcoLite 100W 3200Lm 3CCT | Αισθητήρας PIR + Τηλεχειριστήριο | IP65",
                       "options":  [
 
                                   ],
@@ -2248,48 +2206,6 @@
                       "name":  "Χωνευτό LED 2W 4W 6W FREYA Λευκό 3CCT | Bridgelux COB 130Lm/W | UGR11 40°",
                       "options":  [
                                       "Αγοράστε περισσότερα και πληρώστε λιγότερο: Τεμάχια"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  21079,
-                      "model":  null,
-                      "product_id":  11598,
-                      "reference":  "LF-90644-DALI",
-                      "barcode":  "8435770891503",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Κυκλικό LED Downlight 40W - Dimmable τροφοδοτικό Lifud - IP54 - CRI +90 UGR17",
-                      "options":  [
-                                      "Driver / Τροφοδοτικό: Ρυθμιζόμενο (dimmable) DALI/PUSH"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  21080,
-                      "model":  "906440",
-                      "product_id":  11598,
-                      "reference":  "LF-90644-0-10V",
-                      "barcode":  "8435770891497",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Κυκλικό LED Downlight 40W - Dimmable τροφοδοτικό Lifud - IP54 - CRI +90 UGR17",
-                      "options":  [
-                                      "Driver / Τροφοδοτικό: Ρυθμιζόμενο (dimmable) 0–10V"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  21081,
-                      "model":  null,
-                      "product_id":  11598,
-                      "reference":  "LF-90644-TRIAC",
-                      "barcode":  "8435770891510",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Κυκλικό LED Downlight 40W - Dimmable τροφοδοτικό Lifud - IP54 - CRI +90 UGR17",
-                      "options":  [
-                                      "Driver / Τροφοδοτικό: Ρυθμιζόμενο (dimmable) TRIAC"
                                   ],
                       "listed":  true
                   },
@@ -3415,20 +3331,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  18831,
-                      "model":  "STOSR100W-WW-91928",
-                      "product_id":  10886,
-                      "reference":  "STOSR100W-WW-91928",
-                      "barcode":  "8435612911376",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Φωτιστικό δρόμου LED 100W AREA FLEX - OSRAM CHIP DURIS E 2835",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  15206,
                       "model":  "918634",
                       "product_id":  10872,
@@ -3437,20 +3339,6 @@
                       "price":  null,
                       "currency":  "EUR",
                       "name":  "Ταινία LED 24V RGB | 5m | COB | 672LED/m | 15W/M | IP20",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  14069,
-                      "model":  "SWL8W-NW-91218",
-                      "product_id":  10840,
-                      "reference":  "SWL8W-NW-91218",
-                      "barcode":  "8435612984172",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Αποσπώμενη ηλιακή απλίκα LED - 1000 Lumens - Αισθητήρας κίνησης PIR - 4000K",
                       "options":  [
 
                                   ],
@@ -3521,20 +3409,6 @@
                       "price":  null,
                       "currency":  null,
                       "name":  "Λάμπα LED Filament BIG από φιμέ γυαλί - 4W E27 - G250 - Κεχριμπαρί",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  11918,
-                      "model":  "DL4WCL-WW-91186",
-                      "product_id":  10693,
-                      "reference":  "DL4WCL-WW-91186",
-                      "barcode":  "8435612979697",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Διακοσμητική λάμπα LED Filament BIG - 4W E27 - T178 - 2700K",
                       "options":  [
 
                                   ],
@@ -4261,20 +4135,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  11188,
-                      "model":  "91702",
-                      "product_id":  10286,
-                      "reference":  "91702",
-                      "barcode":  "8435612964549",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Ηλιακό φωτιστικό κήπου LED με καρφί - RGB+CCT - IP65",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  11187,
                       "model":  "911338",
                       "product_id":  10285,
@@ -4569,34 +4429,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  10742,
-                      "model":  "SLOSR150W-91103-3K",
-                      "product_id":  10033,
-                      "reference":  "SLOSR150W-91103-3K",
-                      "barcode":  "8435612955790",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Φωτιστικό δρόμου LED εξωτερικού χώρου AVANT 150W - OSRAM CHIP - Θερμό φως 3000K",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  10739,
-                      "model":  "SLOSR100W-91100-3K",
-                      "product_id":  10032,
-                      "reference":  "SLOSR100W-91100-3K",
-                      "barcode":  "8435612955769",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Φωτιστικό δρόμου LED 100W AVANT - OSRAM CHIP",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  10717,
                       "model":  "917033",
                       "product_id":  10029,
@@ -4819,34 +4651,6 @@
                       "price":  null,
                       "currency":  "EUR",
                       "name":  "Στρογγυλό LED Downlight 40W - Philips CertaDrive - CCT - UGR17 - CRI+90 - IP54",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  5036,
-                      "model":  "90641",
-                      "product_id":  2881,
-                      "reference":  "90641",
-                      "barcode":  "8435612931169",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Ηλιακή απλίκα με αισθητήρα παρουσίας PIR - 4500K",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  5035,
-                      "model":  "906402",
-                      "product_id":  2880,
-                      "reference":  "90640",
-                      "barcode":  "8435612931152",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Ηλιακό φωτιστικό κήπου 4500K με αισθητήρα κίνησης",
                       "options":  [
 
                                   ],
@@ -5113,20 +4917,6 @@
                       "price":  null,
                       "currency":  "EUR",
                       "name":  "Λάμπα LED - Μοντέρνα μαύρη μεταλλική - 4W - E27 - Ρυθμιζόμενη (dimmable)",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001311,
-                      "model":  "91107",
-                      "product_id":  900131,
-                      "reference":  "91107",
-                      "barcode":  "8435612956445",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Ηλιακό φωτιστικό κήπου LED - IP65 - 4000K",
                       "options":  [
 
                                   ],
@@ -5645,20 +5435,6 @@
                       "price":  null,
                       "currency":  "EUR",
                       "name":  "Προβολέας LED 300W ACTION PRO 4000K/5700K με chip OSRAM IP65",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9000911,
-                      "model":  "917125",
-                      "product_id":  900091,
-                      "reference":  "917125",
-                      "barcode":  "8435612917125",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Ηλιακός προβολέας LED 50W 5000K IP65",
                       "options":  [
 
                                   ],

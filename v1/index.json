@@ -5,8 +5,8 @@
                       "en",
                       "el"
                   ],
-    "product_count":  365,
-    "link_count":  190,
+    "product_count":  351,
+    "link_count":  188,
     "note":  "Prices are own selling prices from prices.csv (null when not set). Stock is not included.",
     "endpoints":  [
                       "/v1/index.json",

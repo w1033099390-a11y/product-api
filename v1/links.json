@@ -1,5 +1,5 @@
 {
-    "count":  190,
+    "count":  188,
     "items":  [
                   {
                       "row":  1,
@@ -734,18 +734,6 @@
                       "found":  true
                   },
                   {
-                      "row":  86,
-                      "source_url":  "https://www.factorled.com/es/129-focos-empotrables-circulares/11598-downlight-led-40w-circular-regulable-driver-lifud-ip54-cri-90-ugr17",
-                      "product_id":  11598,
-                      "variant_id":  null,
-                      "variant_ids":  [
-                                          21080,
-                                          21079,
-                                          21081
-                                      ],
-                      "found":  true
-                  },
-                  {
                       "row":  87,
                       "source_url":  "https://www.factorled.com/es/129-focos-empotrables-circulares/11505-empotrable-led-6w-9w-12w-lumis-bridgelux-chip-ugr11-3cct-cri-92-front-intercambi",
                       "product_id":  11505,
@@ -1427,16 +1415,6 @@
                       "variant_id":  5180,
                       "variant_ids":  [
                                           5180
-                                      ],
-                      "found":  true
-                  },
-                  {
-                      "row":  166,
-                      "source_url":  "https://www.factorled.com/es/56-decoracion-led/2880-pica-solar-jardin-4500k-con-sensor-de-movimiento",
-                      "product_id":  2880,
-                      "variant_id":  5035,
-                      "variant_ids":  [
-                                          5035
                                       ],
                       "found":  true
                   },

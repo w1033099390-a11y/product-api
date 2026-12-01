@@ -1,6 +1,6 @@
 {
     "lang":  "en",
-    "count":  365,
+    "count":  351,
     "items":  [
                   {
                       "id":  900040,
@@ -1895,31 +1895,6 @@
                       "source_url":  "https://www.factorled.com/en/11105-industrial-led-high-bay-150w-100w-80w-ufo-endurance-osram-chip-duris-e-2835.html"
                   },
                   {
-                      "id":  11076,
-                      "name":  "LED Controller 2-in-1 Single Color + CCT - 2.4 GHz RF",
-                      "reference":  "FL7374-E2-RF",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11076/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Strips and Flexible Neon",
-                                         "LED controllers",
-                                         "LED Strip Accessories",
-                                         "LED Control and Accessories",
-                                         "Home automation"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "FL7374-E2-RF"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18751
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11076-led-controller-2-in-1-single-color-cct-2-4-ghz-rf.html"
-                  },
-                  {
                       "id":  26707,
                       "name":  "Pack of 6 LED Panels 120x30cm 40W 4000 lm with Philips CertaDrive | 5 -Year Warranty",
                       "reference":  "PNPHL40W120-CW-91145",
@@ -2113,28 +2088,6 @@
                       "source_url":  "https://www.factorled.com/en/26495-solar-led-street-light-kit-ecourban-120-1800lm-pir-sensor-remote-control.html"
                   },
                   {
-                      "id":  26473,
-                      "name":  "Solar LED Street Light Kit GardenSun 240 2800Lm | BT Audio + Remote Control + 2.5m Aluminum Pole | 3CCT",
-                      "reference":  "KIT-91563",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/26473/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "Solar LED Lighting",
-                                         "Solar LED Streetlights"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "KIT-91563"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 38618
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/26473-solar-led-street-light-kit-gardensun-240-2800lm-bt-audio-remote-control-2-5m.html"
-                  },
-                  {
                       "id":  26451,
                       "name":  "Solar LED Street Light EcoUrban 120 SMD2835 3CCT 1800Lm | PIR Sensor + Remote Control | IP65",
                       "reference":  "SGDS120W-3CCT-91564",
@@ -2179,30 +2132,6 @@
                                                  38594
                                              ],
                       "source_url":  "https://www.factorled.com/en/26453-modular-pole-6-piece-aluminum-2-5-meters-with-water-tank-58mm.html"
-                  },
-                  {
-                      "id":  26466,
-                      "name":  "EcoLite Solar LED Floodlight 100W 3200Lm 3CCT | PIR Sensor + Remote Control | IP65",
-                      "reference":  "FLSS100W-3CCT-91561",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/26466/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Outdoor and Garden Lighting",
-                                         "Solar LED Lighting",
-                                         "Solar LED Floodlights",
-                                         "Floodlights SOLAR and Eco series"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "FLSS100W-3CCT-91561"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 38609
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/26466-ecolite-solar-led-floodlight-100w-3200lm-3cct-pir-sensor-remote-control-ip65.html"
                   },
                   {
                       "id":  11013,
@@ -3342,35 +3271,6 @@
                                                  38706
                                              ],
                       "source_url":  "https://www.factorled.com/en/453-downlight-led-6w-9w-12w-freya-3cct-white-bridgelux-cob-130lm-w-24deg-ugr11.html"
-                  },
-                  {
-                      "id":  11598,
-                      "name":  "Circular LED Downlight 40W - Dimmable Lifud Driver - IP54 - CRI +90 UGR17",
-                      "reference":  "LF-90644-0-10V",
-                      "brand":  "LIFUD",
-                      "image":  "https://www.factorled.com/web/image/product.template/11598/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "Downlight and Ceiling Lights LED",
-                                         "LED Downlight Spotlights",
-                                         "Circular Recessed Downlight",
-                                         "Office Lighting",
-                                         "Office Ceiling Lighting",
-                                         "Brands",
-                                         "Lifud"
-                                     ],
-                      "variant_count":  3,
-                      "models":  [
-                                     "906440"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 21080,
-                                                 21079,
-                                                 21081
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11598-circular-led-downlight-40w-dimmable-lifud-driver-ip54-cri-90-ugr17.html"
                   },
                   {
                       "id":  11564,
@@ -5144,31 +5044,6 @@
                       "source_url":  "https://www.factorled.com/en/11002-led-wall-light-12w-saturno-indoor-wall-3500k.html"
                   },
                   {
-                      "id":  10886,
-                      "name":  "LED Street Light 100W AREA FLEX - OSRAM CHIP DURIS E 2835",
-                      "reference":  "STOSR100W-WW-91928",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10886/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "Professional Lighting",
-                                         "Street Lighting",
-                                         "LED Streetlights - Residential Use",
-                                         "Brands",
-                                         "Osram"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "STOSR100W-WW-91928"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18831
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10886-led-street-light-100w-area-flex-osram-chip-duris-e-2835.html"
-                  },
-                  {
                       "id":  10872,
                       "name":  "LED Strip 24V RGB | 5m | COB | 672LED/m | 15W/M | IP20",
                       "reference":  "SP672D-15W-RGB-91863",
@@ -5191,31 +5066,6 @@
                                                  15206
                                              ],
                       "source_url":  "https://www.factorled.com/en/10872-led-strip-24v-rgb-5m-cob-630led-m-15w-m-ip20.html"
-                  },
-                  {
-                      "id":  10840,
-                      "name":  "Detachable Solar LED Sconce - 1000 Lumens - PIR Motion Sensor - 4000K",
-                      "reference":  "SWL8W-NW-91218",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10840/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Decoration",
-                                         "LED Outdoor and Garden Lighting",
-                                         "Solar LED Lighting",
-                                         "Solar LED Wall Lights",
-                                         "Floodlights SOLAR and Eco series"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "SWL8W-NW-91218"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 14069
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10840-detachable-solar-led-sconce-1000-lumens-pir-motion-sensor-4000k.html"
                   },
                   {
                       "id":  10698,
@@ -5362,34 +5212,6 @@
                                                  11919
                                              ],
                       "source_url":  "https://www.factorled.com/en/10694-big-smoked-glass-led-filament-bulb-4w-e27-g250-amber.html"
-                  },
-                  {
-                      "id":  10693,
-                      "name":  "BIG Decorative LED Filament Bulb - 4W E27 - T178 - 2700K",
-                      "reference":  "DL4WCL-WW-91186",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10693/image_1920",
-                      "categories":  [
-                                         "LED Bulbs \u0026 Lamps",
-                                         "LED Bulbs by Base Type",
-                                         "E27 LED Bulbs",
-                                         "Decorative LED Bulbs",
-                                         "Filament",
-                                         "Glass",
-                                         "LED Bulbs by Size",
-                                         "T178 LED Bulbs",
-                                         "LED Decoration"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "DL4WCL-WW-91186"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11918
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10693-big-decorative-led-filament-bulb-4w-e27-t178-2700k.html"
                   },
                   {
                       "id":  10692,
@@ -6461,31 +6283,6 @@
                       "source_url":  "https://www.factorled.com/en/10303-led-strip-24v-120xled-m-5m-smd2835-1680lm-12w-m-ip20.html"
                   },
                   {
-                      "id":  10286,
-                      "name":  "Solar LED Garden Spike Light - RGB+CCT - IP65",
-                      "reference":  "91702",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10286/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Decoration",
-                                         "LED Outdoor and Garden Lighting",
-                                         "Solar LED Lighting",
-                                         "Solar LED Spike Lights",
-                                         "Floodlights SOLAR and Eco series"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "91702"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11188
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10286-solar-led-garden-spike-light-rgb-cct-ip65.html"
-                  },
-                  {
                       "id":  10285,
                       "name":  "LED Ceiling Light 24W 20W 16W | SMD2835 OSRAM CHIP 3CCT 150Lm/W | Radar Motion Sensor | IP20",
                       "reference":  "CL24WOSR-SEN-CCT-91133",
@@ -6927,56 +6724,6 @@
                       "source_url":  "https://www.factorled.com/en/10034-led-batten-artistic-50w-osram-chip-exclusive-and-customizable-ceilings-150cm.html"
                   },
                   {
-                      "id":  10033,
-                      "name":  "150W Outdoor AVANT LED Street Light - OSRAM CHIP - Warm light 3000K",
-                      "reference":  "SLOSR150W-91103-3K",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10033/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "Professional Lighting",
-                                         "Street Lighting",
-                                         "LED Streetlights - Residential Use",
-                                         "Brands",
-                                         "Osram"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "SLOSR150W-91103-3K"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 10742
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10033-150w-outdoor-avant-led-street-light-osram-chip-warm-light-3000k.html"
-                  },
-                  {
-                      "id":  10032,
-                      "name":  "100W LED Streetlight AVANT - OSRAM CHIP",
-                      "reference":  "SLOSR100W-91100-3K",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10032/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "Professional Lighting",
-                                         "Street Lighting",
-                                         "LED Streetlights - Residential Use",
-                                         "Brands",
-                                         "Osram"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "SLOSR100W-91100-3K"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 10739
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10032-100w-led-streetlight-avant-osram-chip.html"
-                  },
-                  {
                       "id":  10029,
                       "name":  "LED Batten - ARTISTIC - 40W - OSRAM CHIP - Exclusive and Customizable Ceilings - 120cm",
                       "reference":  "SBOSR40W-CW-91704",
@@ -7378,54 +7125,6 @@
                                                  5180
                                              ],
                       "source_url":  "https://www.factorled.com/en/2941-40w-led-downlight-round-philips-certadrive-cct-ugr17-cri-90-ip54.html"
-                  },
-                  {
-                      "id":  2881,
-                      "name":  "Solar Wall Light with PIR Presence Sensor - 4500K",
-                      "reference":  "90641",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/2881/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Decoration",
-                                         "Solar LED Lighting",
-                                         "Solar LED Wall Lights"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "90641"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 5036
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/2881-solar-wall-light-with-pir-presence-sensor-4500k.html"
-                  },
-                  {
-                      "id":  2880,
-                      "name":  "Solar garden light 4500K with motion sensor",
-                      "reference":  "90640",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/2880/image_1920",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Decoration",
-                                         "LED Outdoor and Garden Lighting",
-                                         "Solar LED Lighting",
-                                         "Solar LED Spike Lights",
-                                         "Floodlights SOLAR and Eco series"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "906402"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 5035
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/2880-solar-garden-light-4500k-with-motion-sensor.html"
                   },
                   {
                       "id":  2822,
@@ -7838,27 +7537,6 @@
                                                  9001321
                                              ],
                       "source_url":  "https://ledfactory.gr/en/catalog/led-bulb-modern-black-metal-4w-e27-dimmable-91064"
-                  },
-                  {
-                      "id":  900131,
-                      "name":  "Led Solar Garden Light - IP65 - 4000K",
-                      "reference":  "91107",
-                      "brand":  null,
-                      "image":  "img/900131_0.jpg",
-                      "categories":  [
-                                         "Featured",
-                                         "Solar LED Lighting"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "91107"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001311
-                                             ],
-                      "source_url":  "https://ledfactory.gr/en/catalog/led-solar-garden-light-ip65-4000k-91107"
                   },
                   {
                       "id":  900130,
@@ -8714,28 +8392,6 @@
                                                  9000921
                                              ],
                       "source_url":  "https://ledfactory.gr/en/catalog/led-floodlight-300w-action-pro-4000k5700k-osram-chip-ip65"
-                  },
-                  {
-                      "id":  900091,
-                      "name":  "Solar LED Floodlight 50W 5000K IP65",
-                      "reference":  "917125",
-                      "brand":  null,
-                      "image":  "img/900091_0.jpg",
-                      "categories":  [
-                                         "Featured",
-                                         "Solar LED Lighting",
-                                         "Floodlights SOLAR and Eco series"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "917125"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9000911
-                                             ],
-                      "source_url":  "https://ledfactory.gr/en/catalog/solar-led-floodlight-50w-5000k-ip65"
                   },
                   {
                       "id":  900090,
