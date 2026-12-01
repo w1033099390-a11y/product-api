@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  406,
+    "count":  398,
     "items":  [
                   {
                       "id":  9000401,
@@ -2000,20 +2000,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  22364,
-                      "model":  "PACK-FUT037S+FUT092",
-                      "product_id":  11765,
-                      "reference":  "PACK-FUT037S+FUT092",
-                      "barcode":  "8435612980105",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Πακέτο controller LED RGB+CCT 12-24V + Τηλεχειριστήριο | 2.4GHz",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  22355,
                       "model":  null,
                       "product_id":  11757,
@@ -2701,20 +2687,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  19154,
-                      "model":  "PACK-TRI-C1-FUT007",
-                      "product_id":  11315,
-                      "reference":  "PACK-TRI-C1-FUT007",
-                      "barcode":  "8435612937130",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Πακέτο Dimmer TRIAC 220V RF Smart  + Τηλεχειριστήριο - 2.4GHz",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  19036,
                       "model":  "907812",
                       "product_id":  11261,
@@ -2919,76 +2891,6 @@
                       "price":  null,
                       "currency":  null,
                       "name":  "Σποτ ράγας LED 40W - 28W ODENSE για λευκή μονοφασική ράγα - CCT - CRI+92 - UGR13 - 24º",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  18853,
-                      "model":  "PACK-E3-RF-B4",
-                      "product_id":  11128,
-                      "reference":  "PACK-E3-RF-B4",
-                      "barcode":  "8435612911758",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Πακέτο controller LED CCT - RGB - 12-24V + Τηλεχειριστήριο τοίχου (πάνελ) - 2.4GHz",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  18852,
-                      "model":  "PACK-E2-RF-C1",
-                      "product_id":  11127,
-                      "reference":  "PACK-E2-RF-C1",
-                      "barcode":  "8435612911741",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Σετ Controller LED CCT 12-24V + Τηλεχειριστήριο C1 - 2.4GHz",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  18851,
-                      "model":  "PACK-E2-RF-FUT007",
-                      "product_id":  11126,
-                      "reference":  "PACK-E2-RF-FUT007",
-                      "barcode":  "8435612911628",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Πακέτο controller LED CCT 12-24V + Τηλεχειριστήριο - 2.4GHz",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  18850,
-                      "model":  "PACK-E3-RF-FUT092",
-                      "product_id":  11125,
-                      "reference":  "PACK-E3-RF-FUT092",
-                      "barcode":  "8435612980099",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Πακέτο controller LED CCT - RGB - 12-24V + Τηλεχειριστήριο - 2.4GHz",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  18847,
-                      "model":  "PACK-SPIR3-C6",
-                      "product_id":  11122,
-                      "reference":  "PACK-SPIR3-C6",
-                      "barcode":  "8435612911529",
-                      "price":  null,
-                      "currency":  null,
-                      "name":  "Πακέτο ψηφιακού controller LED SPI RGB - RGBW - RGBIC - 5-24V + Τηλεχειριστήριο",
                       "options":  [
 
                                   ],
@@ -4917,20 +4819,6 @@
                       "price":  null,
                       "currency":  "EUR",
                       "name":  "Λάμπα LED - Μοντέρνα μαύρη μεταλλική - 4W - E27 - Ρυθμιζόμενη (dimmable)",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001301,
-                      "model":  "PACK-LC2-RF-FUT007",
-                      "product_id":  900130,
-                      "reference":  "PACK-LC2-RF-FUT007",
-                      "barcode":  "8435770895037",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Controller LED 2 σε 1 για μονόχρωμες ταινίες \u0026 CCT 2 καλωδίων RF 2.4GHz 12-48V",
                       "options":  [
 
                                   ],

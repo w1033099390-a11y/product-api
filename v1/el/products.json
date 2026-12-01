@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  351,
+    "count":  343,
     "items":  [
                   {
                       "id":  900040,
@@ -2886,28 +2886,6 @@
                       "source_url":  "https://www.factorled.com/en/11766-led-controller-2-in-1-single-color-cct-rf-2-4ghz-12-24v.html"
                   },
                   {
-                      "id":  11765,
-                      "name":  "Πακέτο controller LED RGB+CCT 12-24V + Τηλεχειριστήριο | 2.4GHz",
-                      "reference":  "PACK-FUT037S+FUT092",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11765/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-FUT037S+FUT092"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 22364
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11765-pack-led-controller-rgb-cct-12-24v-remote-control-2-4ghz.html"
-                  },
-                  {
                       "id":  11757,
                       "name":  "PACK10 Κλιπ στερέωσης για LED Neon 6x12mm | Ειδικό για πινακίδες",
                       "reference":  "91976",
@@ -4081,28 +4059,6 @@
                       "source_url":  "https://www.factorled.com/en/11321-ceiling-light-led-downlight-circular-bonn-black-adjustable-power-8w-6w-4w-2w-5cct-smd2835-140lm-w-ip44.html"
                   },
                   {
-                      "id":  11315,
-                      "name":  "Πακέτο Dimmer TRIAC 220V RF Smart  + Τηλεχειριστήριο - 2.4GHz",
-                      "reference":  "PACK-TRI-C1-FUT007",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11315/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-TRI-C1-FUT007"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 19154
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11315-pack-triac-dimmer-220v-rf-remote-control-2-4ghz.html"
-                  },
-                  {
                       "id":  11261,
                       "name":  "Προβολέας Ράγας LED 30W PARMA Μαύρος Μονοφασικής Ράγας - CCT - CRI+92 - 48º",
                       "reference":  "90781-CCT",
@@ -4497,116 +4453,6 @@
                                                  18856
                                              ],
                       "source_url":  "https://www.factorled.com/en/11131-led-track-spotlight-40w-28w-odense-white-single-phase-track-cct-cri-92-ugr13-24.html"
-                  },
-                  {
-                      "id":  11128,
-                      "name":  "Πακέτο controller LED CCT - RGB - 12-24V + Τηλεχειριστήριο τοίχου (πάνελ) - 2.4GHz",
-                      "reference":  "PACK-E3-RF-B4",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11128/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-E3-RF-B4"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18853
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11128-pack-led-controller-cct-rgb-12-24v-wall-remote-control-panel-2-4ghz.html"
-                  },
-                  {
-                      "id":  11127,
-                      "name":  "Σετ Controller LED CCT 12-24V + Τηλεχειριστήριο C1 - 2.4GHz",
-                      "reference":  "PACK-E2-RF-C1",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11127/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-E2-RF-C1"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18852
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11127-pack-led-cct-controller-12-24v-c1-remote-control-2-4ghz.html"
-                  },
-                  {
-                      "id":  11126,
-                      "name":  "Πακέτο controller LED CCT 12-24V + Τηλεχειριστήριο - 2.4GHz",
-                      "reference":  "PACK-E2-RF-FUT007",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11126/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-E2-RF-FUT007"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18851
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11126-pack-led-cct-controller-12-24v-remote-control-2-4ghz.html"
-                  },
-                  {
-                      "id":  11125,
-                      "name":  "Πακέτο controller LED CCT - RGB - 12-24V + Τηλεχειριστήριο - 2.4GHz",
-                      "reference":  "PACK-E3-RF-FUT092",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11125/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-E3-RF-FUT092"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18850
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11125-pack-led-controller-cct-rgb-12-24v-remote-control-2-4ghz.html"
-                  },
-                  {
-                      "id":  11122,
-                      "name":  "Πακέτο ψηφιακού controller LED SPI RGB - RGBW - RGBIC - 5-24V + Τηλεχειριστήριο",
-                      "reference":  "PACK-SPIR3-C6",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11122/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-SPIR3-C6"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 18847
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11122-pack-digital-spi-led-controller-rgb-rgbw-rgbic-5-24v-remote-control.html"
                   },
                   {
                       "id":  11120,
@@ -7537,29 +7383,6 @@
                                                  9001321
                                              ],
                       "source_url":  "https://ledfactory.gr/el/catalog/led-bulb-modern-black-metal-4w-e27-dimmable-91064"
-                  },
-                  {
-                      "id":  900130,
-                      "name":  "Controller LED 2 σε 1 για μονόχρωμες ταινίες \u0026 CCT 2 καλωδίων RF 2.4GHz 12-48V",
-                      "reference":  "PACK-LC2-RF-FUT007",
-                      "brand":  null,
-                      "image":  "img/900130_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Ταινίες LED και εύκαμπτο Neon",
-                                         "Ελεγκτές (controllers) LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "PACK-LC2-RF-FUT007"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001301
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/2-in-1-led-controller-for-single-color-2-wire-cct-rf-24ghz-12-48v-pack-lc2-rf-fut007"
                   },
                   {
                       "id":  900129,
