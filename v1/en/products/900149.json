@@ -1,0 +1,204 @@
+{
+    "id":  900149,
+    "lang":  "en",
+    "name":  "Garden Spike Light for GU10 Lamp 109x60x266mm",
+    "reference":  "1452",
+    "short_description":  "\u003cp\u003eAdjustable garden spike light for one GU10 lamp, in white, grey or brown.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eGarden Spike Light for GU10 Lamp 109x60x266mm\u003c/h2\u003e\u003cp\u003eAdjustable garden spike light for one GU10 lamp, in white, grey or brown.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eLamp holder\u003c/td\u003e\u003ctd\u003eGU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDimensions\u003c/td\u003e\u003ctd\u003e109 x 60 x 266 mm\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eColour\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e1452\u003c/td\u003e\u003ctd\u003eWhite\u003c/td\u003e\u003ctd\u003e8435461714524\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e1450\u003c/td\u003e\u003ctd\u003eGrey\u003c/td\u003e\u003ctd\u003e8435461714500\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e1451\u003c/td\u003e\u003ctd\u003eBrown\u003c/td\u003e\u003ctd\u003e8435461714517\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  38,
+                           "name":  "LED Outdoor and Garden Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "LED Outdoor and Garden Lighting"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "White / Grey / Brown",
+                         "icon":  null
+                     },
+                     {
+                         "id":  7583,
+                         "name":  "Number \u0026 Type of LEDs",
+                         "value":  "1 x GU10",
+                         "icon":  null
+                     },
+                     {
+                         "id":  11689,
+                         "name":  "Other Information",
+                         "value":  "Size 109 x 60 x 266 mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "1452 / 1450 / 1451",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+                    {
+                        "id":  1,
+                        "name":  "Colour",
+                        "display_type":  "radio",
+                        "values":  [
+                                       {
+                                           "id":  null,
+                                           "name":  "White",
+                                           "color":  "#FFFFFF",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  null,
+                                           "name":  "Grey",
+                                           "color":  "#4A4F55",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  null,
+                                           "name":  "Brown",
+                                           "color":  "#7A4A2A",
+                                           "icon":  null
+                                       }
+                                   ]
+                    }
+                ],
+    "variants":  [
+                     {
+                         "id":  9001491,
+                         "model":  "1452",
+                         "reference":  "1452",
+                         "barcode":  "8435461714524",
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  1,
+                                             "option":  "Colour",
+                                             "value_id":  null,
+                                             "value":  "White"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9001492,
+                         "model":  "1450",
+                         "reference":  "1450",
+                         "barcode":  "8435461714500",
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  1,
+                                             "option":  "Colour",
+                                             "value_id":  null,
+                                             "value":  "Grey"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9001493,
+                         "model":  "1451",
+                         "reference":  "1451",
+                         "barcode":  "8435461714517",
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  1,
+                                             "option":  "Colour",
+                                             "value_id":  null,
+                                             "value":  "Brown"
+                                         }
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900149_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900149_0.jpg",
+                                     "1024":  "img/900149_0.jpg",
+                                     "512":  "img/900149_0.jpg",
+                                     "256":  "img/900149_0.jpg",
+                                     "128":  "img/900149_0.jpg"
+                                 }
+                   },
+                   {
+                       "id":  null,
+                       "main":  false,
+                       "url":  "img/900149_1.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900149_1.jpg",
+                                     "1024":  "img/900149_1.jpg",
+                                     "512":  "img/900149_1.jpg",
+                                     "256":  "img/900149_1.jpg",
+                                     "128":  "img/900149_1.jpg"
+                                 }
+                   },
+                   {
+                       "id":  null,
+                       "main":  false,
+                       "url":  "img/900149_2.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900149_2.jpg",
+                                     "1024":  "img/900149_2.jpg",
+                                     "512":  "img/900149_2.jpg",
+                                     "256":  "img/900149_2.jpg",
+                                     "128":  "img/900149_2.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  null,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

@@ -1,0 +1,114 @@
+{
+    "id":  900146,
+    "lang":  "en",
+    "name":  "Round LED Wall Light White 11W Ø20cm",
+    "reference":  "6015",
+    "short_description":  "\u003cp\u003eRound LED wall light with indirect glow, white, 11W, Ø20 cm.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eRound LED Wall Light White 11W Ø20cm\u003c/h2\u003e\u003cp\u003eRound LED wall light with indirect glow, white, 11W, Ø20 cm.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003ePower\u003c/td\u003e\u003ctd\u003e11W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDiameter\u003c/td\u003e\u003ctd\u003e20 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eWhite\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e30\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6015\u003c/td\u003e\u003ctd\u003e8435461760150\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Indoor Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  58,
+                           "name":  "LED Wall Lamps",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Wall Lamps"
+                                    ]
+                       },
+                       {
+                           "id":  206,
+                           "name":  "Decorative LED Wall Lights",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Wall Lamps",
+                                        "Decorative LED Wall Lights"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "White",
+                         "icon":  null
+                     },
+                     {
+                         "id":  4217,
+                         "name":  "Rated Power",
+                         "value":  "11W",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "6015",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9001461,
+                         "model":  "6015",
+                         "reference":  "6015",
+                         "barcode":  "8435461760150",
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900146_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900146_0.jpg",
+                                     "1024":  "img/900146_0.jpg",
+                                     "512":  "img/900146_0.jpg",
+                                     "256":  "img/900146_0.jpg",
+                                     "128":  "img/900146_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  30,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

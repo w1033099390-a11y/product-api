@@ -1,0 +1,175 @@
+{
+    "id":  900142,
+    "lang":  "en",
+    "name":  "Curved Up \u0026 Down LED Wall Light",
+    "reference":  "6006",
+    "short_description":  "\u003cp\u003eCurved wall light with light up and down, in black or white.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eCurved Up \u0026amp; Down LED Wall Light\u003c/h2\u003e\u003cp\u003eCurved wall light with light up and down, in black or white.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e50\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eColour\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6006\u003c/td\u003e\u003ctd\u003eBlack\u003c/td\u003e\u003ctd\u003e8435461760060\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6007\u003c/td\u003e\u003ctd\u003eWhite\u003c/td\u003e\u003ctd\u003e8435461760070\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Indoor Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  58,
+                           "name":  "LED Wall Lamps",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Wall Lamps"
+                                    ]
+                       },
+                       {
+                           "id":  38,
+                           "name":  "LED Outdoor and Garden Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "LED Outdoor and Garden Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  220,
+                           "name":  "Outdoor LED Wall Lights",
+                           "path":  [
+                                        "Featured",
+                                        "LED Outdoor and Garden Lighting",
+                                        "Outdoor LED Wall Lights"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "Black / White",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "6006 / 6007",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+                    {
+                        "id":  1,
+                        "name":  "Colour",
+                        "display_type":  "radio",
+                        "values":  [
+                                       {
+                                           "id":  null,
+                                           "name":  "Black",
+                                           "color":  "#1C1C1C",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  null,
+                                           "name":  "White",
+                                           "color":  "#FFFFFF",
+                                           "icon":  null
+                                       }
+                                   ]
+                    }
+                ],
+    "variants":  [
+                     {
+                         "id":  9001421,
+                         "model":  "6006",
+                         "reference":  "6006",
+                         "barcode":  "8435461760060",
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  1,
+                                             "option":  "Colour",
+                                             "value_id":  null,
+                                             "value":  "Black"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9001422,
+                         "model":  "6007",
+                         "reference":  "6007",
+                         "barcode":  "8435461760070",
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  1,
+                                             "option":  "Colour",
+                                             "value_id":  null,
+                                             "value":  "White"
+                                         }
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900142_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900142_0.jpg",
+                                     "1024":  "img/900142_0.jpg",
+                                     "512":  "img/900142_0.jpg",
+                                     "256":  "img/900142_0.jpg",
+                                     "128":  "img/900142_0.jpg"
+                                 }
+                   },
+                   {
+                       "id":  null,
+                       "main":  false,
+                       "url":  "img/900142_1.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900142_1.jpg",
+                                     "1024":  "img/900142_1.jpg",
+                                     "512":  "img/900142_1.jpg",
+                                     "256":  "img/900142_1.jpg",
+                                     "128":  "img/900142_1.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  50,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}
