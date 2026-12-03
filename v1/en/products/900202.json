@@ -1,0 +1,108 @@
+{
+    "id":  900202,
+    "lang":  "en",
+    "name":  "Loop LED Wall Light 60cm Black",
+    "reference":  "6158",
+    "short_description":  "\u003cp\u003eLoop LED Wall Light in black.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eLoop LED Wall Light 60cm Black\u003c/h2\u003e\u003cp\u003eLoop LED Wall Light in black.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eBlack\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eLength\u003c/td\u003e\u003ctd\u003e60 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e6158\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461761580\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Indoor Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  58,
+                           "name":  "LED Wall Lamps",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Wall Lamps"
+                                    ]
+                       },
+                       {
+                           "id":  206,
+                           "name":  "Decorative LED Wall Lights",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Wall Lamps",
+                                        "Decorative LED Wall Lights"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "Black",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "6158",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9002021,
+                         "model":  "6158",
+                         "reference":  "6158",
+                         "barcode":  "8435461761580",
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900202_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900202_0.jpg",
+                                     "1024":  "img/900202_0.jpg",
+                                     "512":  "img/900202_0.jpg",
+                                     "256":  "img/900202_0.jpg",
+                                     "128":  "img/900202_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  null,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

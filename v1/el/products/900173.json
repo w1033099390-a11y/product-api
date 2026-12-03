@@ -1,0 +1,124 @@
+{
+    "id":  900173,
+    "lang":  "el",
+    "name":  "Στρογγυλή πλαφονιέρα LED επιφανείας 12W 4000K Μαύρο",
+    "reference":  "6053",
+    "short_description":  "\u003cp\u003eΣτρογγυλή πλαφονιέρα LED επιφανείας σε μαύρο χρώμα.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΣτρογγυλή πλαφονιέρα LED επιφανείας 12W 4000K Μαύρο\u003c/h2\u003e\u003cp\u003eΣτρογγυλή πλαφονιέρα LED επιφανείας σε μαύρο χρώμα.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΜαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΙσχύς\u003c/td\u003e\u003ctd\u003e12W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΘερμοκρασία χρώματος\u003c/td\u003e\u003ctd\u003e4000K\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιαστάσεις\u003c/td\u003e\u003ctd\u003e110 x 110 mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e6053\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Προτεινόμενα",
+                           "path":  [
+                                        "Προτεινόμενα"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Φωτισμός εσωτερικού χώρου",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου"
+                                    ]
+                       },
+                       {
+                           "id":  22,
+                           "name":  "Πλαφονιέρες και φωτιστικά LED επιφανείας",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου",
+                                        "Πλαφονιέρες και φωτιστικά LED επιφανείας"
+                                    ]
+                       },
+                       {
+                           "id":  38,
+                           "name":  "Φωτισμός LED εξωτερικού χώρου και κήπου",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός LED εξωτερικού χώρου και κήπου"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  4217,
+                         "name":  "Ονομαστική ισχύς",
+                         "value":  "12W",
+                         "icon":  null
+                     },
+                     {
+                         "id":  15001,
+                         "name":  "Θερμοκρασία χρώματος (K)",
+                         "value":  "4000K",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1819,
+                         "name":  "Κύριο χρώμα",
+                         "value":  "Μαύρο",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Διαστάσεις (mm)",
+                         "value":  "110 x 110 mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "Κωδικός",
+                         "value":  "6053",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9001731,
+                         "model":  "6053",
+                         "reference":  "6053",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900173_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900173_0.jpg",
+                                     "1024":  "img/900173_0.jpg",
+                                     "512":  "img/900173_0.jpg",
+                                     "256":  "img/900173_0.jpg",
+                                     "128":  "img/900173_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  null,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

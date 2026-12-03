@@ -1,6 +1,6 @@
 {
     "lang":  "en",
-    "count":  356,
+    "count":  445,
     "items":  [
                   {
                       "id":  900040,
@@ -7316,8 +7316,2001 @@
                       "source_url":  "https://www.factorled.com/en/61-hanging-kit-for-single-phase-track-light.html"
                   },
                   {
+                      "id":  900238,
+                      "name":  "LED Bulkhead 12W 4000K White IP65",
+                      "reference":  "912458",
+                      "brand":  null,
+                      "image":  "img/900238_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "912458"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002381
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900237,
+                      "name":  "Square LED Wall Light 12W 3000K White",
+                      "reference":  "8221",
+                      "brand":  null,
+                      "image":  "img/900237_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "8221"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002371
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900236,
+                      "name":  "LED Wall Light with Opal Globe Gold",
+                      "reference":  "6413",
+                      "brand":  null,
+                      "image":  "img/900236_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6413"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002361
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900235,
+                      "name":  "Square LED Step Light 3W 3000K White",
+                      "reference":  "6199",
+                      "brand":  null,
+                      "image":  "img/900235_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6199"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002351
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900234,
+                      "name":  "Square LED Step Light 3W 3000K Black",
+                      "reference":  "6198",
+                      "brand":  null,
+                      "image":  "img/900234_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6198"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002341
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900233,
+                      "name":  "Round Up \u0026 Down Wall Light 10W 3000K White",
+                      "reference":  "6197",
+                      "brand":  null,
+                      "image":  "img/900233_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6197"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002331
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900232,
+                      "name":  "Round Up \u0026 Down Wall Light 10W 3000K Black",
+                      "reference":  "6196",
+                      "brand":  null,
+                      "image":  "img/900232_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6196"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002321
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900231,
+                      "name":  "Round LED Wall Light 10W 3000K Ø210 x 40 mm White",
+                      "reference":  "6195",
+                      "brand":  null,
+                      "image":  "img/900231_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6195"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002311
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900230,
+                      "name":  "Round LED Wall Light 10W 3000K Ø210 x 40 mm Black",
+                      "reference":  "6194",
+                      "brand":  null,
+                      "image":  "img/900230_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6194"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002301
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900229,
+                      "name":  "Acrylic Up \u0026 Down LED Wall Light 12W 3000K Black",
+                      "reference":  "6193",
+                      "brand":  null,
+                      "image":  "img/900229_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6193"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002291
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900228,
+                      "name":  "Square Down Wall Light White",
+                      "reference":  "6189",
+                      "brand":  null,
+                      "image":  "img/900228_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6189"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002281
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900227,
+                      "name":  "Square Down Wall Light Black",
+                      "reference":  "6188",
+                      "brand":  null,
+                      "image":  "img/900227_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6188"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002271
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900226,
+                      "name":  "Round Down Wall Light White",
+                      "reference":  "6187",
+                      "brand":  null,
+                      "image":  "img/900226_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6187"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002261
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900225,
+                      "name":  "Round Down Wall Light Black",
+                      "reference":  "6186",
+                      "brand":  null,
+                      "image":  "img/900225_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6186"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002251
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900224,
+                      "name":  "Round Up \u0026 Down Wall Light White",
+                      "reference":  "6185",
+                      "brand":  null,
+                      "image":  "img/900224_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6185"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002241
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900223,
+                      "name":  "Square Up \u0026 Down Wall Light White",
+                      "reference":  "6184",
+                      "brand":  null,
+                      "image":  "img/900223_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6184"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002231
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900222,
+                      "name":  "Linear LED Wall Light 14W CCT 60cm Black",
+                      "reference":  "6183",
+                      "brand":  null,
+                      "image":  "img/900222_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6183"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002221
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900221,
+                      "name":  "LED Wall Light with Downward Beams Black",
+                      "reference":  "6182",
+                      "brand":  null,
+                      "image":  "img/900221_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6182"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002211
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900220,
+                      "name":  "LED Wall Light with Downward Beams Black",
+                      "reference":  "6181",
+                      "brand":  null,
+                      "image":  "img/900220_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6181"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002201
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900219,
+                      "name":  "Arc LED Wall Light 12W Sand Black",
+                      "reference":  "6180",
+                      "brand":  null,
+                      "image":  "img/900219_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6180"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002191
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900218,
+                      "name":  "Garden Bollard Light E27 Sand Grey",
+                      "reference":  "6179",
+                      "brand":  null,
+                      "image":  "img/900218_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "LED Bollards",
+                                         "LED Bollard Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6179"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002181
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900217,
+                      "name":  "Garden Bollard Light E27 Sand Black",
+                      "reference":  "6178",
+                      "brand":  null,
+                      "image":  "img/900217_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "LED Bollards",
+                                         "LED Bollard Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6178"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002171
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900216,
+                      "name":  "Garden Bollard Light E27 Sand Black",
+                      "reference":  "6176",
+                      "brand":  null,
+                      "image":  "img/900216_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "LED Bollards",
+                                         "LED Bollard Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6176"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002161
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900215,
+                      "name":  "LED Picture \u0026 Mirror Light 57cm Gold",
+                      "reference":  "6175",
+                      "brand":  null,
+                      "image":  "img/900215_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6175"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002151
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900214,
+                      "name":  "LED Picture \u0026 Mirror Light 12W 57cm White",
+                      "reference":  "6174",
+                      "brand":  null,
+                      "image":  "img/900214_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6174"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002141
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900213,
+                      "name":  "LED Picture \u0026 Mirror Light 57cm Black",
+                      "reference":  "6173",
+                      "brand":  null,
+                      "image":  "img/900213_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6173"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002131
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900212,
+                      "name":  "Square LED Wall Light 12W Black",
+                      "reference":  "6172",
+                      "brand":  null,
+                      "image":  "img/900212_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6172"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002121
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900211,
+                      "name":  "Round LED Wall Light 12W Black",
+                      "reference":  "6171",
+                      "brand":  null,
+                      "image":  "img/900211_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6171"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002111
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900210,
+                      "name":  "Double Ring LED Wall Light 20W Black \u0026 White",
+                      "reference":  "6170",
+                      "brand":  null,
+                      "image":  "img/900210_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6170"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002101
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900209,
+                      "name":  "Up \u0026 Down LED Wall Light 6W 3000K White",
+                      "reference":  "6168",
+                      "brand":  null,
+                      "image":  "img/900209_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6168"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002091
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900208,
+                      "name":  "Rectangular Up \u0026 Down LED Wall Light 12W 3000K White",
+                      "reference":  "6167",
+                      "brand":  null,
+                      "image":  "img/900208_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6167"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002081
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900207,
+                      "name":  "Rectangular Up \u0026 Down LED Wall Light 12W 3000K Black",
+                      "reference":  "6166",
+                      "brand":  null,
+                      "image":  "img/900207_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6166"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002071
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900206,
+                      "name":  "Outdoor LED Wall Light with Square Head 12W 3000K Black",
+                      "reference":  "6162",
+                      "brand":  null,
+                      "image":  "img/900206_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6162"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002061
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900205,
+                      "name":  "Up \u0026 Down LED Wall Light 7W 3000K Black",
+                      "reference":  "6161",
+                      "brand":  null,
+                      "image":  "img/900205_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6161"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002051
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900204,
+                      "name":  "Triangular LED Wall Light 9W 3000K Black",
+                      "reference":  "6160",
+                      "brand":  null,
+                      "image":  "img/900204_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6160"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002041
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900203,
+                      "name":  "Acrylic Up \u0026 Down LED Wall Light 4W Black",
+                      "reference":  "6159",
+                      "brand":  null,
+                      "image":  "img/900203_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6159"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002031
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900202,
+                      "name":  "Loop LED Wall Light 60cm Black",
+                      "reference":  "6158",
+                      "brand":  null,
+                      "image":  "img/900202_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6158"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002021
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900201,
+                      "name":  "Linear LED Wall Light with Square Mount 60cm Black",
+                      "reference":  "6157",
+                      "brand":  null,
+                      "image":  "img/900201_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6157"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002011
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900200,
+                      "name":  "Linear Rod LED Wall Light with Round Mount 60cm Black",
+                      "reference":  "6156",
+                      "brand":  null,
+                      "image":  "img/900200_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6156"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002001
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900199,
+                      "name":  "Linear Rod LED Wall Light 60cm Black",
+                      "reference":  "6155",
+                      "brand":  null,
+                      "image":  "img/900199_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6155"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001991
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900198,
+                      "name":  "Linear Rod LED Wall Light Gold",
+                      "reference":  "6152",
+                      "brand":  null,
+                      "image":  "img/900198_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6152"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001981
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900197,
+                      "name":  "Linear LED Wall Light with Rounded Ends 12W CCT 45cm White",
+                      "reference":  "6146",
+                      "brand":  null,
+                      "image":  "img/900197_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6146"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001971
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900196,
+                      "name":  "Linear LED Wall Light with Opal Diffuser 12W CCT 45cm White",
+                      "reference":  "6145",
+                      "brand":  null,
+                      "image":  "img/900196_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6145"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001961
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900195,
+                      "name":  "Linear LED Wall Light with Rounded Ends 12W CCT 45cm Black",
+                      "reference":  "6144",
+                      "brand":  null,
+                      "image":  "img/900195_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6144"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001951
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900194,
+                      "name":  "Linear LED Wall Light with Opal Diffuser 22W CCT 60cm White",
+                      "reference":  "6139",
+                      "brand":  null,
+                      "image":  "img/900194_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6139"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001941
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900193,
+                      "name":  "Linear LED Wall Light with Rounded Ends 22W CCT 60cm Black",
+                      "reference":  "6138",
+                      "brand":  null,
+                      "image":  "img/900193_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6138"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001931
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900192,
+                      "name":  "Linear LED Wall Light with Rounded Ends 22W 4000K 60cm White",
+                      "reference":  "6137",
+                      "brand":  null,
+                      "image":  "img/900192_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6137"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001921
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900191,
+                      "name":  "Rectangular Up \u0026 Down Wall Light 2x GU10 Black",
+                      "reference":  "6078",
+                      "brand":  null,
+                      "image":  "img/900191_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6078"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001911
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900190,
+                      "name":  "Rectangular Up \u0026 Down Wall Light 2x GU10 Black",
+                      "reference":  "6077",
+                      "brand":  null,
+                      "image":  "img/900190_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6077"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001901
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900189,
+                      "name":  "Rectangular Up \u0026 Down Wall Light 2x GU10 Grey",
+                      "reference":  "6076",
+                      "brand":  null,
+                      "image":  "img/900189_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6076"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001891
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900188,
+                      "name":  "Curved Up \u0026 Down LED Wall Light Black",
+                      "reference":  "6074",
+                      "brand":  null,
+                      "image":  "img/900188_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6074"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001881
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900187,
+                      "name":  "Up \u0026 Down LED Wall Light Black",
+                      "reference":  "6073",
+                      "brand":  null,
+                      "image":  "img/900187_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6073"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001871
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900186,
+                      "name":  "Outdoor Wall Lantern with Cage E27 Black",
+                      "reference":  "6068",
+                      "brand":  null,
+                      "image":  "img/900186_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6068"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001861
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900185,
+                      "name":  "Cylinder Up \u0026 Down Wall Light 2x GU10 Ø65 x 175 mm Silver",
+                      "reference":  "6067",
+                      "brand":  null,
+                      "image":  "img/900185_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6067"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001851
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900184,
+                      "name":  "Cylinder Down Wall Light GU10 Silver",
+                      "reference":  "6066",
+                      "brand":  null,
+                      "image":  "img/900184_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6066"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001841
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900183,
+                      "name":  "Cylinder Up \u0026 Down Wall Light 2x GU10 Silver",
+                      "reference":  "6065",
+                      "brand":  null,
+                      "image":  "img/900183_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6065"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001831
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900182,
+                      "name":  "Cylinder Up \u0026 Down Wall Light 2x GU10 Black",
+                      "reference":  "6064",
+                      "brand":  null,
+                      "image":  "img/900182_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6064"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001821
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900181,
+                      "name":  "Square Up \u0026 Down Wall Light 2x GU10 Black",
+                      "reference":  "6063",
+                      "brand":  null,
+                      "image":  "img/900181_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6063"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001811
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900180,
+                      "name":  "Round Down Wall Light GU10 Black",
+                      "reference":  "6061",
+                      "brand":  null,
+                      "image":  "img/900180_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6061"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001801
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900179,
+                      "name":  "Square Down Wall Light Dark Grey",
+                      "reference":  "6059",
+                      "brand":  null,
+                      "image":  "img/900179_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6059"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001791
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900178,
+                      "name":  "Round Up \u0026 Down Wall Light 6W 3000K Black",
+                      "reference":  "6058",
+                      "brand":  null,
+                      "image":  "img/900178_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6058"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001781
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900177,
+                      "name":  "Round Down Wall Light 3W 3000K Black",
+                      "reference":  "6057",
+                      "brand":  null,
+                      "image":  "img/900177_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6057"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001771
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900176,
+                      "name":  "Square Outdoor LED Wall Light 12W 4000K Dark Grey",
+                      "reference":  "6056",
+                      "brand":  null,
+                      "image":  "img/900176_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6056"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001761
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900175,
+                      "name":  "Square Surface LED Ceiling Light 12W 4000K Black",
+                      "reference":  "6055",
+                      "brand":  null,
+                      "image":  "img/900175_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "Ceiling and LED Surface",
+                                         "LED Outdoor and Garden Lighting"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6055"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001751
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900174,
+                      "name":  "Round Surface LED Ceiling Light 12W 4000K Black",
+                      "reference":  "6054",
+                      "brand":  null,
+                      "image":  "img/900174_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "Ceiling and LED Surface",
+                                         "LED Outdoor and Garden Lighting"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6054"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001741
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900173,
+                      "name":  "Round Surface LED Ceiling Light 12W 4000K Black",
+                      "reference":  "6053",
+                      "brand":  null,
+                      "image":  "img/900173_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "Ceiling and LED Surface",
+                                         "LED Outdoor and Garden Lighting"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6053"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001731
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900172,
+                      "name":  "Square Up \u0026 Down LED Wall Light with Opal Diffuser 12W 4000K Black",
+                      "reference":  "6052",
+                      "brand":  null,
+                      "image":  "img/900172_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6052"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001721
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900171,
+                      "name":  "Round Up \u0026 Down LED Wall Light with Opal Diffuser 12W 4000K Ø110 mm Black",
+                      "reference":  "6051",
+                      "brand":  null,
+                      "image":  "img/900171_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6051"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001711
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900170,
+                      "name":  "Lantern-Style Outdoor LED Wall Light 20W 4000K Black",
+                      "reference":  "6050",
+                      "brand":  null,
+                      "image":  "img/900170_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6050"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001701
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900169,
+                      "name":  "Outdoor LED Wall Light 20W 4000K Black",
+                      "reference":  "6049",
+                      "brand":  null,
+                      "image":  "img/900169_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6049"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001691
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900168,
+                      "name":  "Outdoor LED Wall Light with Opal Diffuser 20W 4000K Dark Grey",
+                      "reference":  "6047",
+                      "brand":  null,
+                      "image":  "img/900168_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6047"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001681
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900167,
+                      "name":  "Offset Linear LED Wall Light White \u0026 Black",
+                      "reference":  "6046",
+                      "brand":  null,
+                      "image":  "img/900167_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6046"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001671
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900166,
+                      "name":  "Ring LED Wall Light with Marble-Effect Globe Black \u0026 Gold",
+                      "reference":  "6045",
+                      "brand":  null,
+                      "image":  "img/900166_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6045"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001661
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900165,
+                      "name":  "Slanted LED Wall Light Black \u0026 White",
+                      "reference":  "6044",
+                      "brand":  null,
+                      "image":  "img/900165_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6044"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001651
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900164,
+                      "name":  "Slanted LED Wall Light White \u0026 Black",
+                      "reference":  "6043",
+                      "brand":  null,
+                      "image":  "img/900164_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6043"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001641
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900163,
+                      "name":  "Linear LED Wall Light with Square Mount Black",
+                      "reference":  "6032",
+                      "brand":  null,
+                      "image":  "img/900163_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6032"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001631
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900162,
+                      "name":  "Double Linear LED Wall Light Gold",
+                      "reference":  "6031",
+                      "brand":  null,
+                      "image":  "img/900162_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6031"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001621
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900161,
+                      "name":  "Linear LED Wall Light with Ring Black",
+                      "reference":  "6030",
+                      "brand":  null,
+                      "image":  "img/900161_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6030"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001611
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900160,
+                      "name":  "Round LED Wall Light with Pull Switch 10W Ø22.5 cm Black \u0026 Gold",
+                      "reference":  "6029",
+                      "brand":  null,
+                      "image":  "img/900160_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6029"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001601
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900159,
+                      "name":  "LED Wall Light with Opal Globe 10W Black",
+                      "reference":  "6021",
+                      "brand":  null,
+                      "image":  "img/900159_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6021"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001591
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900158,
+                      "name":  "LED Wall Light with Opal Globe and Pull Switch 10W Black",
+                      "reference":  "6020",
+                      "brand":  null,
+                      "image":  "img/900158_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6020"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001581
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900157,
+                      "name":  "Round Half-Moon LED Wall Light White \u0026 Grey",
+                      "reference":  "6019",
+                      "brand":  null,
+                      "image":  "img/900157_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "Decorative LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6019"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001571
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900156,
+                      "name":  "Garden Spike Light GU10 Brown",
+                      "reference":  "1451",
+                      "brand":  null,
+                      "image":  "img/900156_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "1451"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001561
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900155,
+                      "name":  "Garden Spike Light GU10 Grey",
+                      "reference":  "1450",
+                      "brand":  null,
+                      "image":  "img/900155_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "LED Outdoor and Garden Lighting"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "1450"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001551
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900154,
+                      "name":  "LED Mirror Wall Light 41cm White",
+                      "reference":  "6014",
+                      "brand":  null,
+                      "image":  "img/900154_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6014"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001541
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900153,
+                      "name":  "Spotlight Bar with 2 Adjustable Heads Black",
+                      "reference":  "6012",
+                      "brand":  null,
+                      "image":  "img/900153_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "Ceiling Lights",
+                                         "Adjustable Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6012"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001531
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900152,
+                      "name":  "Spotlight Bar with 3 Adjustable Heads Black",
+                      "reference":  "6010",
+                      "brand":  null,
+                      "image":  "img/900152_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "Ceiling Lights",
+                                         "Adjustable Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6010"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001521
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900151,
+                      "name":  "Curved Up \u0026 Down Wall Light White",
+                      "reference":  "6007",
+                      "brand":  null,
+                      "image":  "img/900151_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps",
+                                         "LED Outdoor and Garden Lighting",
+                                         "Outdoor LED Wall Lights"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "6007"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001511
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900150,
+                      "name":  "Linear LED Wall Light 24W 60cm Black",
+                      "reference":  "4242",
+                      "brand":  null,
+                      "image":  "img/900150_0.jpg",
+                      "categories":  [
+                                         "Featured",
+                                         "Indoor Lighting",
+                                         "LED Wall Lamps"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "4242"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9001501
+                                             ],
+                      "source_url":  null
+                  },
+                  {
                       "id":  900149,
-                      "name":  "Garden Spike Light for GU10 Lamp 109x60x266mm",
+                      "name":  "Garden Spike Light GU10 White",
                       "reference":  "1452",
                       "brand":  null,
                       "image":  "img/900149_0.jpg",
@@ -7325,24 +9318,20 @@
                                          "Featured",
                                          "LED Outdoor and Garden Lighting"
                                      ],
-                      "variant_count":  3,
+                      "variant_count":  1,
                       "models":  [
-                                     "1452",
-                                     "1450",
-                                     "1451"
+                                     "1452"
                                  ],
                       "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
-                                                 9001491,
-                                                 9001492,
-                                                 9001493
+                                                 9001491
                                              ],
                       "source_url":  null
                   },
                   {
                       "id":  900148,
-                      "name":  "Ring LED Wall Light 10W Ø20cm Black",
+                      "name":  "Ring LED Wall Light with Halo Glow 10W Ø20 cm Black",
                       "reference":  "6018",
                       "brand":  null,
                       "image":  "img/900148_0.jpg",
@@ -7365,7 +9354,7 @@
                   },
                   {
                       "id":  900147,
-                      "name":  "Linear LED Wall Light Black 24W 60cm",
+                      "name":  "Linear LED Wall Light with Rounded Ends 24W 60cm Black",
                       "reference":  "6017",
                       "brand":  null,
                       "image":  "img/900147_0.jpg",
@@ -7387,7 +9376,7 @@
                   },
                   {
                       "id":  900146,
-                      "name":  "Round LED Wall Light White 11W Ø20cm",
+                      "name":  "Round LED Wall Light with Halo Glow 11W Ø20 cm White",
                       "reference":  "6015",
                       "brand":  null,
                       "image":  "img/900146_0.jpg",
@@ -7410,7 +9399,7 @@
                   },
                   {
                       "id":  900145,
-                      "name":  "LED Mirror Wall Light White",
+                      "name":  "LED Mirror Wall Light 56cm White",
                       "reference":  "6013",
                       "brand":  null,
                       "image":  "img/900145_0.jpg",
@@ -7419,22 +9408,20 @@
                                          "Indoor Lighting",
                                          "LED Wall Lamps"
                                      ],
-                      "variant_count":  2,
+                      "variant_count":  1,
                       "models":  [
-                                     "6013",
-                                     "6014"
+                                     "6013"
                                  ],
                       "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
-                                                 9001451,
-                                                 9001452
+                                                 9001451
                                              ],
                       "source_url":  null
                   },
                   {
                       "id":  900144,
-                      "name":  "LED Spotlight Bar with 2 Adjustable Heads",
+                      "name":  "Spotlight Bar with 2 Adjustable Heads White",
                       "reference":  "6011",
                       "brand":  null,
                       "image":  "img/900144_0.jpg",
@@ -7444,22 +9431,20 @@
                                          "Ceiling Lights",
                                          "Adjustable Lamps"
                                      ],
-                      "variant_count":  2,
+                      "variant_count":  1,
                       "models":  [
-                                     "6011",
-                                     "6012"
+                                     "6011"
                                  ],
                       "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
-                                                 9001441,
-                                                 9001442
+                                                 9001441
                                              ],
                       "source_url":  null
                   },
                   {
                       "id":  900143,
-                      "name":  "LED Spotlight Bar with 3 Adjustable Heads",
+                      "name":  "Spotlight Bar with 3 Adjustable Heads White",
                       "reference":  "6009",
                       "brand":  null,
                       "image":  "img/900143_0.jpg",
@@ -7469,22 +9454,20 @@
                                          "Ceiling Lights",
                                          "Adjustable Lamps"
                                      ],
-                      "variant_count":  2,
+                      "variant_count":  1,
                       "models":  [
-                                     "6009",
-                                     "6010"
+                                     "6009"
                                  ],
                       "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
-                                                 9001431,
-                                                 9001432
+                                                 9001431
                                              ],
                       "source_url":  null
                   },
                   {
                       "id":  900142,
-                      "name":  "Curved Up \u0026 Down LED Wall Light",
+                      "name":  "Curved Up \u0026 Down Wall Light Black",
                       "reference":  "6006",
                       "brand":  null,
                       "image":  "img/900142_0.jpg",
@@ -7495,22 +9478,20 @@
                                          "LED Outdoor and Garden Lighting",
                                          "Outdoor LED Wall Lights"
                                      ],
-                      "variant_count":  2,
+                      "variant_count":  1,
                       "models":  [
-                                     "6006",
-                                     "6007"
+                                     "6006"
                                  ],
                       "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
-                                                 9001421,
-                                                 9001422
+                                                 9001421
                                              ],
                       "source_url":  null
                   },
                   {
                       "id":  900141,
-                      "name":  "LED Wall Light Black with Opal Diffuser",
+                      "name":  "Wall Light with Opal Diffuser Black",
                       "reference":  "6005",
                       "brand":  null,
                       "image":  "img/900141_0.jpg",
@@ -7532,7 +9513,7 @@
                   },
                   {
                       "id":  900140,
-                      "name":  "Up \u0026 Down Wall Light 2 x GU10 Black",
+                      "name":  "Square Up \u0026 Down Wall Light 2x GU10 Black",
                       "reference":  "6000",
                       "brand":  null,
                       "image":  "img/900140_0.jpg",
@@ -7556,7 +9537,7 @@
                   },
                   {
                       "id":  900139,
-                      "name":  "Crystal Wall Light Gold \u0026 Black 17cm",
+                      "name":  "Crystal Wall Light Gold \u0026 Black",
                       "reference":  "5806",
                       "brand":  null,
                       "image":  "img/900139_0.jpg",
@@ -7579,7 +9560,7 @@
                   },
                   {
                       "id":  900138,
-                      "name":  "Linear LED Wall Light Black",
+                      "name":  "Linear LED Wall Light 16W 6400K 40cm",
                       "reference":  "4241",
                       "brand":  null,
                       "image":  "img/900138_0.jpg",
@@ -7588,22 +9569,20 @@
                                          "Indoor Lighting",
                                          "LED Wall Lamps"
                                      ],
-                      "variant_count":  2,
+                      "variant_count":  1,
                       "models":  [
-                                     "4241",
-                                     "4242"
+                                     "4241"
                                  ],
                       "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
-                                                 9001381,
-                                                 9001382
+                                                 9001381
                                              ],
                       "source_url":  null
                   },
                   {
                       "id":  900137,
-                      "name":  "Garden Spike Light for GU10 Lamp IP65 Black",
+                      "name":  "Garden Spike Light GU10 Black IP65",
                       "reference":  "1444",
                       "brand":  null,
                       "image":  "img/900137_0.jpg",

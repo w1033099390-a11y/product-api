@@ -1,10 +1,10 @@
 {
     "id":  900145,
     "lang":  "en",
-    "name":  "LED Mirror Wall Light White",
+    "name":  "LED Mirror Wall Light 56cm White",
     "reference":  "6013",
-    "short_description":  "\u003cp\u003eSlim LED wall light for above mirrors, white, 56 cm or 41 cm.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eLED Mirror Wall Light White\u003c/h2\u003e\u003cp\u003eSlim LED wall light for above mirrors, white, 56 cm or 41 cm.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eWhite\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e50\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eLength\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6013\u003c/td\u003e\u003ctd\u003e56cm\u003c/td\u003e\u003ctd\u003e\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6014\u003c/td\u003e\u003ctd\u003e41cm\u003c/td\u003e\u003ctd\u003e\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eLED Mirror Wall Light in white.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eLED Mirror Wall Light 56cm White\u003c/h2\u003e\u003cp\u003eLED Mirror Wall Light in white.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eWhite\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eLength\u003c/td\u003e\u003ctd\u003e56 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e50\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e6013\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -42,30 +42,12 @@
                      {
                          "id":  14352,
                          "name":  "REFERENCE",
-                         "value":  "6013 / 6014",
+                         "value":  "6013",
                          "icon":  null
                      }
                  ],
     "options":  [
-                    {
-                        "id":  3,
-                        "name":  "Length",
-                        "display_type":  "radio",
-                        "values":  [
-                                       {
-                                           "id":  null,
-                                           "name":  "56cm",
-                                           "color":  null,
-                                           "icon":  null
-                                       },
-                                       {
-                                           "id":  null,
-                                           "name":  "41cm",
-                                           "color":  null,
-                                           "icon":  null
-                                       }
-                                   ]
-                    }
+
                 ],
     "variants":  [
                      {
@@ -85,37 +67,7 @@
                          "weight_kg":  null,
                          "dimension_image":  null,
                          "options":  [
-                                         {
-                                             "option_id":  3,
-                                             "option":  "Length",
-                                             "value_id":  null,
-                                             "value":  "56cm"
-                                         }
-                                     ]
-                     },
-                     {
-                         "id":  9001452,
-                         "model":  "6014",
-                         "reference":  "6014",
-                         "barcode":  null,
-                         "is_default":  false,
-                         "price":  null,
-                         "currency":  "EUR",
-                         "listed":  true,
-                         "dimensions_cm":  {
-                                               "length":  null,
-                                               "width":  null,
-                                               "height":  null
-                                           },
-                         "weight_kg":  null,
-                         "dimension_image":  null,
-                         "options":  [
-                                         {
-                                             "option_id":  3,
-                                             "option":  "Length",
-                                             "value_id":  null,
-                                             "value":  "41cm"
-                                         }
+
                                      ]
                      }
                  ],
@@ -130,18 +82,6 @@
                                      "512":  "img/900145_0.jpg",
                                      "256":  "img/900145_0.jpg",
                                      "128":  "img/900145_0.jpg"
-                                 }
-                   },
-                   {
-                       "id":  null,
-                       "main":  false,
-                       "url":  "img/900145_1.jpg",
-                       "sizes":  {
-                                     "1920":  "img/900145_1.jpg",
-                                     "1024":  "img/900145_1.jpg",
-                                     "512":  "img/900145_1.jpg",
-                                     "256":  "img/900145_1.jpg",
-                                     "128":  "img/900145_1.jpg"
                                  }
                    }
                ],

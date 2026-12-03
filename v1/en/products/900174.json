@@ -1,0 +1,124 @@
+{
+    "id":  900174,
+    "lang":  "en",
+    "name":  "Round Surface LED Ceiling Light 12W 4000K Black",
+    "reference":  "6054",
+    "short_description":  "\u003cp\u003eRound Surface LED Ceiling Light in black.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eRound Surface LED Ceiling Light 12W 4000K Black\u003c/h2\u003e\u003cp\u003eRound Surface LED Ceiling Light in black.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eBlack\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003ePower\u003c/td\u003e\u003ctd\u003e12W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eColour temperature\u003c/td\u003e\u003ctd\u003e4000K\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDimensions\u003c/td\u003e\u003ctd\u003e170 x 170 mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e6054\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Indoor Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  22,
+                           "name":  "Ceiling and LED Surface",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "Ceiling and LED Surface"
+                                    ]
+                       },
+                       {
+                           "id":  38,
+                           "name":  "LED Outdoor and Garden Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "LED Outdoor and Garden Lighting"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  4217,
+                         "name":  "Rated Power",
+                         "value":  "12W",
+                         "icon":  null
+                     },
+                     {
+                         "id":  15001,
+                         "name":  "Colour Temperature (K)",
+                         "value":  "4000K",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "Black",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Dimensions (mm)",
+                         "value":  "170 x 170 mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "6054",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9001741,
+                         "model":  "6054",
+                         "reference":  "6054",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900174_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900174_0.jpg",
+                                     "1024":  "img/900174_0.jpg",
+                                     "512":  "img/900174_0.jpg",
+                                     "256":  "img/900174_0.jpg",
+                                     "128":  "img/900174_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  null,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

@@ -1,10 +1,10 @@
 {
     "id":  900146,
     "lang":  "en",
-    "name":  "Round LED Wall Light White 11W Ø20cm",
+    "name":  "Round LED Wall Light with Halo Glow 11W Ø20 cm White",
     "reference":  "6015",
-    "short_description":  "\u003cp\u003eRound LED wall light with indirect glow, white, 11W, Ø20 cm.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eRound LED Wall Light White 11W Ø20cm\u003c/h2\u003e\u003cp\u003eRound LED wall light with indirect glow, white, 11W, Ø20 cm.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003ePower\u003c/td\u003e\u003ctd\u003e11W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDiameter\u003c/td\u003e\u003ctd\u003e20 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eWhite\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e30\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6015\u003c/td\u003e\u003ctd\u003e8435461760150\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eRound LED Wall Light with Halo Glow in white.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eRound LED Wall Light with Halo Glow 11W Ø20 cm White\u003c/h2\u003e\u003cp\u003eRound LED Wall Light with Halo Glow in white.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eWhite\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003ePower\u003c/td\u003e\u003ctd\u003e11W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDimensions\u003c/td\u003e\u003ctd\u003eØ20 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e30\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e6015\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461760150\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -44,15 +44,21 @@
                    ],
     "features":  [
                      {
+                         "id":  4217,
+                         "name":  "Rated Power",
+                         "value":  "11W",
+                         "icon":  null
+                     },
+                     {
                          "id":  1819,
                          "name":  "Main colour",
                          "value":  "White",
                          "icon":  null
                      },
                      {
-                         "id":  4217,
-                         "name":  "Rated Power",
-                         "value":  "11W",
+                         "id":  10710,
+                         "name":  "Dimensions (mm)",
+                         "value":  "Ø20 cm",
                          "icon":  null
                      },
                      {

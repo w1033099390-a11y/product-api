@@ -1,10 +1,10 @@
 {
     "id":  900137,
     "lang":  "en",
-    "name":  "Garden Spike Light for GU10 Lamp IP65 Black",
+    "name":  "Garden Spike Light GU10 Black IP65",
     "reference":  "1444",
-    "short_description":  "\u003cp\u003eGarden spike light for one GU10 lamp, IP65, black.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eGarden Spike Light for GU10 Lamp IP65 Black\u003c/h2\u003e\u003cp\u003eGarden spike light for one GU10 lamp, IP65, black.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eLamp holder\u003c/td\u003e\u003ctd\u003eGU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eProtection rating\u003c/td\u003e\u003ctd\u003eIP65\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eBlack\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e30\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e1444\u003c/td\u003e\u003ctd\u003e\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eGarden Spike Light in black. Lamp not included.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eGarden Spike Light GU10 Black IP65\u003c/h2\u003e\u003cp\u003eGarden Spike Light in black. Lamp not included.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eBlack\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eLamp holder\u003c/td\u003e\u003ctd\u003eGU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eProtection rating\u003c/td\u003e\u003ctd\u003eIP65\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e30\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e1444\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -33,7 +33,7 @@
                      {
                          "id":  7583,
                          "name":  "Number \u0026 Type of LEDs",
-                         "value":  "1 x GU10",
+                         "value":  "GU10",
                          "icon":  null
                      },
                      {

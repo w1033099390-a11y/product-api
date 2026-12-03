@@ -1,10 +1,10 @@
 {
     "id":  900147,
     "lang":  "el",
-    "name":  "Γραμμική απλίκα LED Μαύρη 24W 60cm",
+    "name":  "Γραμμική απλίκα LED με στρογγυλεμένα άκρα 24W 60cm Μαύρο",
     "reference":  "6017",
-    "short_description":  "\u003cp\u003eΓραμμική απλίκα LED με περιμετρικό φωτισμό, μαύρη, 24W, 60 cm.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eΓραμμική απλίκα LED Μαύρη 24W 60cm\u003c/h2\u003e\u003cp\u003eΓραμμική απλίκα LED με περιμετρικό φωτισμό, μαύρη, 24W, 60 cm.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΙσχύς\u003c/td\u003e\u003ctd\u003e24W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΜήκος\u003c/td\u003e\u003ctd\u003e60 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΜαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e25\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eΚωδικός\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6017\u003c/td\u003e\u003ctd\u003e8435461760170\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eΓραμμική απλίκα LED με στρογγυλεμένα άκρα σε μαύρο χρώμα.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΓραμμική απλίκα LED με στρογγυλεμένα άκρα 24W 60cm Μαύρο\u003c/h2\u003e\u003cp\u003eΓραμμική απλίκα LED με στρογγυλεμένα άκρα σε μαύρο χρώμα.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΜαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΙσχύς\u003c/td\u003e\u003ctd\u003e24W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΜήκος\u003c/td\u003e\u003ctd\u003e60 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e25\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e6017\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461760170\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -34,15 +34,15 @@
                    ],
     "features":  [
                      {
-                         "id":  1819,
-                         "name":  "Κύριο χρώμα",
-                         "value":  "Μαύρο",
-                         "icon":  null
-                     },
-                     {
                          "id":  4217,
                          "name":  "Ονομαστική ισχύς",
                          "value":  "24W",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1819,
+                         "name":  "Κύριο χρώμα",
+                         "value":  "Μαύρο",
                          "icon":  null
                      },
                      {

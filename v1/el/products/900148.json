@@ -1,10 +1,10 @@
 {
     "id":  900148,
     "lang":  "el",
-    "name":  "Απλίκα LED δαχτυλίδι 10W Ø20cm Μαύρη",
+    "name":  "Απλίκα LED δαχτυλίδι με περιμετρικό φωτισμό 10W Ø20 cm Μαύρο",
     "reference":  "6018",
-    "short_description":  "\u003cp\u003eΔιακοσμητική απλίκα LED δαχτυλίδι με περιμετρικό φωτισμό, 10W, Ø20 cm.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eΑπλίκα LED δαχτυλίδι 10W Ø20cm Μαύρη\u003c/h2\u003e\u003cp\u003eΔιακοσμητική απλίκα LED δαχτυλίδι με περιμετρικό φωτισμό, 10W, Ø20 cm.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΙσχύς\u003c/td\u003e\u003ctd\u003e10W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιάμετρος\u003c/td\u003e\u003ctd\u003e20 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e30\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eΚωδικός\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e6018\u003c/td\u003e\u003ctd\u003e8435461760180\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eΑπλίκα LED δαχτυλίδι με περιμετρικό φωτισμό σε μαύρο χρώμα.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΑπλίκα LED δαχτυλίδι με περιμετρικό φωτισμό 10W Ø20 cm Μαύρο\u003c/h2\u003e\u003cp\u003eΑπλίκα LED δαχτυλίδι με περιμετρικό φωτισμό σε μαύρο χρώμα.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΜαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΙσχύς\u003c/td\u003e\u003ctd\u003e10W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιαστάσεις\u003c/td\u003e\u003ctd\u003eØ20 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e30\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e6018\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461760180\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -44,15 +44,21 @@
                    ],
     "features":  [
                      {
+                         "id":  4217,
+                         "name":  "Ονομαστική ισχύς",
+                         "value":  "10W",
+                         "icon":  null
+                     },
+                     {
                          "id":  1819,
                          "name":  "Κύριο χρώμα",
                          "value":  "Μαύρο",
                          "icon":  null
                      },
                      {
-                         "id":  4217,
-                         "name":  "Ονομαστική ισχύς",
-                         "value":  "10W",
+                         "id":  10710,
+                         "name":  "Διαστάσεις (mm)",
+                         "value":  "Ø20 cm",
                          "icon":  null
                      },
                      {

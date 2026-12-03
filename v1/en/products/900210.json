@@ -1,0 +1,120 @@
+{
+    "id":  900210,
+    "lang":  "en",
+    "name":  "Double Ring LED Wall Light 20W Black \u0026 White",
+    "reference":  "6170",
+    "short_description":  "\u003cp\u003eDouble Ring LED Wall Light in black \u0026amp; white. 3 colour temperatures selectable with the wall switch.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eDouble Ring LED Wall Light 20W Black \u0026amp; White\u003c/h2\u003e\u003cp\u003eDouble Ring LED Wall Light in black \u0026amp; white. 3 colour temperatures selectable with the wall switch.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eBlack \u0026amp; White\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003ePower\u003c/td\u003e\u003ctd\u003e20W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDimensions\u003c/td\u003e\u003ctd\u003e230 x 195 x 55 mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e6170\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461761700\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Indoor Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  58,
+                           "name":  "LED Wall Lamps",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Wall Lamps"
+                                    ]
+                       },
+                       {
+                           "id":  206,
+                           "name":  "Decorative LED Wall Lights",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Wall Lamps",
+                                        "Decorative LED Wall Lights"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  4217,
+                         "name":  "Rated Power",
+                         "value":  "20W",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "Black \u0026 White",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Dimensions (mm)",
+                         "value":  "230 x 195 x 55 mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "6170",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9002101,
+                         "model":  "6170",
+                         "reference":  "6170",
+                         "barcode":  "8435461761700",
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900210_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900210_0.jpg",
+                                     "1024":  "img/900210_0.jpg",
+                                     "512":  "img/900210_0.jpg",
+                                     "256":  "img/900210_0.jpg",
+                                     "128":  "img/900210_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  null,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

@@ -1,10 +1,10 @@
 {
     "id":  900149,
     "lang":  "el",
-    "name":  "Καρφωτό φωτιστικό κήπου για λάμπα GU10 109x60x266mm",
+    "name":  "Καρφωτό φωτιστικό κήπου GU10 Λευκό",
     "reference":  "1452",
-    "short_description":  "\u003cp\u003eΡυθμιζόμενο καρφωτό φωτιστικό κήπου για μία λάμπα GU10, σε λευκό, γκρι ή καφέ.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eΚαρφωτό φωτιστικό κήπου για λάμπα GU10 109x60x266mm\u003c/h2\u003e\u003cp\u003eΡυθμιζόμενο καρφωτό φωτιστικό κήπου για μία λάμπα GU10, σε λευκό, γκρι ή καφέ.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΝτουί\u003c/td\u003e\u003ctd\u003eGU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιαστάσεις\u003c/td\u003e\u003ctd\u003e109 x 60 x 266 mm\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eΚωδικός\u003c/th\u003e\u003cth\u003eΧρώμα\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e1452\u003c/td\u003e\u003ctd\u003eΛευκό\u003c/td\u003e\u003ctd\u003e8435461714524\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e1450\u003c/td\u003e\u003ctd\u003eΓκρι\u003c/td\u003e\u003ctd\u003e8435461714500\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e1451\u003c/td\u003e\u003ctd\u003eΚαφέ\u003c/td\u003e\u003ctd\u003e8435461714517\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eΚαρφωτό φωτιστικό κήπου σε λευκό χρώμα. Η λάμπα δεν περιλαμβάνεται.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΚαρφωτό φωτιστικό κήπου GU10 Λευκό\u003c/h2\u003e\u003cp\u003eΚαρφωτό φωτιστικό κήπου σε λευκό χρώμα. Η λάμπα δεν περιλαμβάνεται.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΛευκό\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΝτουί\u003c/td\u003e\u003ctd\u003eGU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιαστάσεις\u003c/td\u003e\u003ctd\u003e109 x 60 x 266 mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e1452\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461714524\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -27,54 +27,30 @@
                      {
                          "id":  1819,
                          "name":  "Κύριο χρώμα",
-                         "value":  "Λευκό / Γκρι / Καφέ",
+                         "value":  "Λευκό",
                          "icon":  null
                      },
                      {
                          "id":  7583,
                          "name":  "Αριθμός \u0026 τύπος LED",
-                         "value":  "1 x GU10",
+                         "value":  "GU10",
                          "icon":  null
                      },
                      {
-                         "id":  11689,
-                         "name":  "Άλλες πληροφορίες",
-                         "value":  "Διαστάσεις 109 x 60 x 266 mm",
+                         "id":  10710,
+                         "name":  "Διαστάσεις (mm)",
+                         "value":  "109 x 60 x 266 mm",
                          "icon":  null
                      },
                      {
                          "id":  14352,
                          "name":  "Κωδικός",
-                         "value":  "1452 / 1450 / 1451",
+                         "value":  "1452",
                          "icon":  null
                      }
                  ],
     "options":  [
-                    {
-                        "id":  1,
-                        "name":  "Χρώμα",
-                        "display_type":  "radio",
-                        "values":  [
-                                       {
-                                           "id":  null,
-                                           "name":  "Λευκό",
-                                           "color":  "#FFFFFF",
-                                           "icon":  null
-                                       },
-                                       {
-                                           "id":  null,
-                                           "name":  "Γκρι",
-                                           "color":  "#4A4F55",
-                                           "icon":  null
-                                       },
-                                       {
-                                           "id":  null,
-                                           "name":  "Καφέ",
-                                           "color":  "#7A4A2A",
-                                           "icon":  null
-                                       }
-                                   ]
-                    }
+
                 ],
     "variants":  [
                      {
@@ -94,62 +70,7 @@
                          "weight_kg":  null,
                          "dimension_image":  null,
                          "options":  [
-                                         {
-                                             "option_id":  1,
-                                             "option":  "Χρώμα",
-                                             "value_id":  null,
-                                             "value":  "Λευκό"
-                                         }
-                                     ]
-                     },
-                     {
-                         "id":  9001492,
-                         "model":  "1450",
-                         "reference":  "1450",
-                         "barcode":  "8435461714500",
-                         "is_default":  false,
-                         "price":  null,
-                         "currency":  "EUR",
-                         "listed":  true,
-                         "dimensions_cm":  {
-                                               "length":  null,
-                                               "width":  null,
-                                               "height":  null
-                                           },
-                         "weight_kg":  null,
-                         "dimension_image":  null,
-                         "options":  [
-                                         {
-                                             "option_id":  1,
-                                             "option":  "Χρώμα",
-                                             "value_id":  null,
-                                             "value":  "Γκρι"
-                                         }
-                                     ]
-                     },
-                     {
-                         "id":  9001493,
-                         "model":  "1451",
-                         "reference":  "1451",
-                         "barcode":  "8435461714517",
-                         "is_default":  false,
-                         "price":  null,
-                         "currency":  "EUR",
-                         "listed":  true,
-                         "dimensions_cm":  {
-                                               "length":  null,
-                                               "width":  null,
-                                               "height":  null
-                                           },
-                         "weight_kg":  null,
-                         "dimension_image":  null,
-                         "options":  [
-                                         {
-                                             "option_id":  1,
-                                             "option":  "Χρώμα",
-                                             "value_id":  null,
-                                             "value":  "Καφέ"
-                                         }
+
                                      ]
                      }
                  ],
@@ -164,30 +85,6 @@
                                      "512":  "img/900149_0.jpg",
                                      "256":  "img/900149_0.jpg",
                                      "128":  "img/900149_0.jpg"
-                                 }
-                   },
-                   {
-                       "id":  null,
-                       "main":  false,
-                       "url":  "img/900149_1.jpg",
-                       "sizes":  {
-                                     "1920":  "img/900149_1.jpg",
-                                     "1024":  "img/900149_1.jpg",
-                                     "512":  "img/900149_1.jpg",
-                                     "256":  "img/900149_1.jpg",
-                                     "128":  "img/900149_1.jpg"
-                                 }
-                   },
-                   {
-                       "id":  null,
-                       "main":  false,
-                       "url":  "img/900149_2.jpg",
-                       "sizes":  {
-                                     "1920":  "img/900149_2.jpg",
-                                     "1024":  "img/900149_2.jpg",
-                                     "512":  "img/900149_2.jpg",
-                                     "256":  "img/900149_2.jpg",
-                                     "128":  "img/900149_2.jpg"
                                  }
                    }
                ],

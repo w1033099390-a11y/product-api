@@ -1,0 +1,133 @@
+{
+    "id":  900230,
+    "lang":  "el",
+    "name":  "Στρογγυλή απλίκα LED 10W 3000K Ø210 x 40 mm Μαύρο",
+    "reference":  "6194",
+    "short_description":  "\u003cp\u003eΣτρογγυλή απλίκα LED σε μαύρο χρώμα.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΣτρογγυλή απλίκα LED 10W 3000K Ø210 x 40 mm Μαύρο\u003c/h2\u003e\u003cp\u003eΣτρογγυλή απλίκα LED σε μαύρο χρώμα.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΜαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΙσχύς\u003c/td\u003e\u003ctd\u003e10W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΘερμοκρασία χρώματος\u003c/td\u003e\u003ctd\u003e3000K\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιαστάσεις\u003c/td\u003e\u003ctd\u003eØ210 x 40 mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e6194\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461761948\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Προτεινόμενα",
+                           "path":  [
+                                        "Προτεινόμενα"
+                                    ]
+                       },
+                       {
+                           "id":  38,
+                           "name":  "Φωτισμός LED εξωτερικού χώρου και κήπου",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός LED εξωτερικού χώρου και κήπου"
+                                    ]
+                       },
+                       {
+                           "id":  220,
+                           "name":  "Απλίκες LED εξωτερικού χώρου",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός LED εξωτερικού χώρου και κήπου",
+                                        "Απλίκες LED εξωτερικού χώρου"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Φωτισμός εσωτερικού χώρου",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου"
+                                    ]
+                       },
+                       {
+                           "id":  58,
+                           "name":  "Απλίκες LED",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου",
+                                        "Απλίκες LED"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  4217,
+                         "name":  "Ονομαστική ισχύς",
+                         "value":  "10W",
+                         "icon":  null
+                     },
+                     {
+                         "id":  15001,
+                         "name":  "Θερμοκρασία χρώματος (K)",
+                         "value":  "3000K",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1819,
+                         "name":  "Κύριο χρώμα",
+                         "value":  "Μαύρο",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Διαστάσεις (mm)",
+                         "value":  "Ø210 x 40 mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "Κωδικός",
+                         "value":  "6194",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9002301,
+                         "model":  "6194",
+                         "reference":  "6194",
+                         "barcode":  "8435461761948",
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900230_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900230_0.jpg",
+                                     "1024":  "img/900230_0.jpg",
+                                     "512":  "img/900230_0.jpg",
+                                     "256":  "img/900230_0.jpg",
+                                     "128":  "img/900230_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  null,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

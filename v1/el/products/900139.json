@@ -1,10 +1,10 @@
 {
     "id":  900139,
     "lang":  "el",
-    "name":  "Κρυστάλλινη απλίκα Χρυσό \u0026 Μαύρο 17cm",
+    "name":  "Κρυστάλλινη απλίκα Χρυσό \u0026 Μαύρο",
     "reference":  "5806",
-    "short_description":  "\u003cp\u003eΔιακοσμητική απλίκα με κρυστάλλινα πρίσματα και χρυσούς / μαύρους σωλήνες, πλάτος 17 cm.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eΚρυστάλλινη απλίκα Χρυσό \u0026amp; Μαύρο 17cm\u003c/h2\u003e\u003cp\u003eΔιακοσμητική απλίκα με κρυστάλλινα πρίσματα και χρυσούς / μαύρους σωλήνες, πλάτος 17 cm.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΠλάτος\u003c/td\u003e\u003ctd\u003e17 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΧρυσό / Μαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e20\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eΚωδικός\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e5806\u003c/td\u003e\u003ctd\u003e5204287665806\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eΚρυστάλλινη απλίκα σε χρυσό \u0026amp; μαύρο χρώμα.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΚρυστάλλινη απλίκα Χρυσό \u0026amp; Μαύρο\u003c/h2\u003e\u003cp\u003eΚρυστάλλινη απλίκα σε χρυσό \u0026amp; μαύρο χρώμα.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΧρυσό \u0026amp; Μαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιαστάσεις\u003c/td\u003e\u003ctd\u003eWidth 17 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e20\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e5806\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e5204287665806\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -46,7 +46,13 @@
                      {
                          "id":  1819,
                          "name":  "Κύριο χρώμα",
-                         "value":  "Χρυσό / Μαύρο",
+                         "value":  "Χρυσό \u0026 Μαύρο",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Διαστάσεις (mm)",
+                         "value":  "Width 17 cm",
                          "icon":  null
                      },
                      {

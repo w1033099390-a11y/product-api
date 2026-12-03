@@ -1,0 +1,108 @@
+{
+    "id":  900153,
+    "lang":  "el",
+    "name":  "Μπάρα σποτ με 2 ρυθμιζόμενες κεφαλές Μαύρο",
+    "reference":  "6012",
+    "short_description":  "\u003cp\u003eΜπάρα σποτ με 2 ρυθμιζόμενες κεφαλές σε μαύρο χρώμα.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΜπάρα σποτ με 2 ρυθμιζόμενες κεφαλές Μαύρο\u003c/h2\u003e\u003cp\u003eΜπάρα σποτ με 2 ρυθμιζόμενες κεφαλές σε μαύρο χρώμα.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΜαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e20\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e6012\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Προτεινόμενα",
+                           "path":  [
+                                        "Προτεινόμενα"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Φωτισμός εσωτερικού χώρου",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου"
+                                    ]
+                       },
+                       {
+                           "id":  168,
+                           "name":  "Πλαφονιέρες",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου",
+                                        "Πλαφονιέρες"
+                                    ]
+                       },
+                       {
+                           "id":  133,
+                           "name":  "Ρυθμιζόμενα φωτιστικά",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου",
+                                        "Πλαφονιέρες",
+                                        "Ρυθμιζόμενα φωτιστικά"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  1819,
+                         "name":  "Κύριο χρώμα",
+                         "value":  "Μαύρο",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "Κωδικός",
+                         "value":  "6012",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9001531,
+                         "model":  "6012",
+                         "reference":  "6012",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900153_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900153_0.jpg",
+                                     "1024":  "img/900153_0.jpg",
+                                     "512":  "img/900153_0.jpg",
+                                     "256":  "img/900153_0.jpg",
+                                     "128":  "img/900153_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  20,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

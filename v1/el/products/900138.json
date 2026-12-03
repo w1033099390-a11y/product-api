@@ -1,10 +1,10 @@
 {
     "id":  900138,
     "lang":  "el",
-    "name":  "Γραμμική απλίκα LED Μαύρη",
+    "name":  "Γραμμική απλίκα LED 16W 6400K 40cm",
     "reference":  "4241",
-    "short_description":  "\u003cp\u003eΛεπτή γραμμική απλίκα LED σε μαύρο χρώμα, 40 cm (16W) ή 60 cm (24W).\u003c/p\u003e",
-    "description":  "\u003ch2\u003eΓραμμική απλίκα LED Μαύρη\u003c/h2\u003e\u003cp\u003eΛεπτή γραμμική απλίκα LED σε μαύρο χρώμα, 40 cm (16W) ή 60 cm (24W).\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003eΜαύρο\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΤεμάχια ανά κιβώτιο\u003c/td\u003e\u003ctd\u003e20\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eΚωδικός\u003c/th\u003e\u003cth\u003eΜήκος\u003c/th\u003e\u003cth\u003eΙσχύς\u003c/th\u003e\u003cth\u003eΘερμοκρασία χρώματος\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e4241\u003c/td\u003e\u003ctd\u003e40cm\u003c/td\u003e\u003ctd\u003e16W\u003c/td\u003e\u003ctd\u003e6400K\u003c/td\u003e\u003ctd\u003e8435461742410\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e4242\u003c/td\u003e\u003ctd\u003e60cm\u003c/td\u003e\u003ctd\u003e24W\u003c/td\u003e\u003ctd\u003e\u003c/td\u003e\u003ctd\u003e8435461742420\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eΓραμμική απλίκα LED.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΓραμμική απλίκα LED 16W 6400K 40cm\u003c/h2\u003e\u003cp\u003eΓραμμική απλίκα LED.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΙσχύς\u003c/td\u003e\u003ctd\u003e16W\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΘερμοκρασία χρώματος\u003c/td\u003e\u003ctd\u003e6400K\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΜήκος\u003c/td\u003e\u003ctd\u003e40 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e4241\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e8435461742410\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -34,44 +34,26 @@
                    ],
     "features":  [
                      {
-                         "id":  1819,
-                         "name":  "Κύριο χρώμα",
-                         "value":  "Μαύρο",
+                         "id":  4217,
+                         "name":  "Ονομαστική ισχύς",
+                         "value":  "16W",
                          "icon":  null
                      },
                      {
-                         "id":  4217,
-                         "name":  "Ονομαστική ισχύς",
-                         "value":  "16W / 24W",
+                         "id":  15001,
+                         "name":  "Θερμοκρασία χρώματος (K)",
+                         "value":  "6400K",
                          "icon":  null
                      },
                      {
                          "id":  14352,
                          "name":  "Κωδικός",
-                         "value":  "4241 / 4242",
+                         "value":  "4241",
                          "icon":  null
                      }
                  ],
     "options":  [
-                    {
-                        "id":  3,
-                        "name":  "Μήκος",
-                        "display_type":  "radio",
-                        "values":  [
-                                       {
-                                           "id":  null,
-                                           "name":  "40cm",
-                                           "color":  null,
-                                           "icon":  null
-                                       },
-                                       {
-                                           "id":  null,
-                                           "name":  "60cm",
-                                           "color":  null,
-                                           "icon":  null
-                                       }
-                                   ]
-                    }
+
                 ],
     "variants":  [
                      {
@@ -91,37 +73,7 @@
                          "weight_kg":  null,
                          "dimension_image":  null,
                          "options":  [
-                                         {
-                                             "option_id":  3,
-                                             "option":  "Μήκος",
-                                             "value_id":  null,
-                                             "value":  "40cm"
-                                         }
-                                     ]
-                     },
-                     {
-                         "id":  9001382,
-                         "model":  "4242",
-                         "reference":  "4242",
-                         "barcode":  "8435461742420",
-                         "is_default":  false,
-                         "price":  null,
-                         "currency":  "EUR",
-                         "listed":  true,
-                         "dimensions_cm":  {
-                                               "length":  null,
-                                               "width":  null,
-                                               "height":  null
-                                           },
-                         "weight_kg":  null,
-                         "dimension_image":  null,
-                         "options":  [
-                                         {
-                                             "option_id":  3,
-                                             "option":  "Μήκος",
-                                             "value_id":  null,
-                                             "value":  "60cm"
-                                         }
+
                                      ]
                      }
                  ],
@@ -145,7 +97,7 @@
     "documentation":  [
 
                       ],
-    "master_box_qty":  20,
+    "master_box_qty":  null,
     "is_new":  true,
     "published_at":  null,
     "source_url":  null

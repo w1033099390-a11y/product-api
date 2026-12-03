@@ -1,0 +1,104 @@
+{
+    "id":  900191,
+    "lang":  "en",
+    "name":  "Rectangular Up \u0026 Down Wall Light 2x GU10 Black",
+    "reference":  "6078",
+    "short_description":  "\u003cp\u003eRectangular Up \u0026amp; Down Wall Light in black. Lamp not included.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eRectangular Up \u0026amp; Down Wall Light 2x GU10 Black\u003c/h2\u003e\u003cp\u003eRectangular Up \u0026amp; Down Wall Light in black. Lamp not included.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eBlack\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eLamp holder\u003c/td\u003e\u003ctd\u003e2 x GU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e6078\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  38,
+                           "name":  "LED Outdoor and Garden Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "LED Outdoor and Garden Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  220,
+                           "name":  "Outdoor LED Wall Lights",
+                           "path":  [
+                                        "Featured",
+                                        "LED Outdoor and Garden Lighting",
+                                        "Outdoor LED Wall Lights"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "Black",
+                         "icon":  null
+                     },
+                     {
+                         "id":  7583,
+                         "name":  "Number \u0026 Type of LEDs",
+                         "value":  "2 x GU10",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "6078",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9001911,
+                         "model":  "6078",
+                         "reference":  "6078",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900191_0.jpg",
+                       "sizes":  {
+                                     "1920":  "img/900191_0.jpg",
+                                     "1024":  "img/900191_0.jpg",
+                                     "512":  "img/900191_0.jpg",
+                                     "256":  "img/900191_0.jpg",
+                                     "128":  "img/900191_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  null,
+    "is_new":  true,
+    "published_at":  null,
+    "source_url":  null
+}

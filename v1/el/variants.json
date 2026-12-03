@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  418,
+    "count":  500,
     "items":  [
                   {
                       "id":  9000401,
@@ -4783,6 +4783,1252 @@
                       "listed":  true
                   },
                   {
+                      "id":  9002381,
+                      "model":  "912458",
+                      "product_id":  900238,
+                      "reference":  "912458",
+                      "barcode":  "8435612912458",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στεγανή απλίκα LED 12W 4000K Λευκό IP65",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002371,
+                      "model":  "8221",
+                      "product_id":  900237,
+                      "reference":  "8221",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα LED 12W 3000K Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002361,
+                      "model":  "6413",
+                      "product_id":  900236,
+                      "reference":  "6413",
+                      "barcode":  "8435461764130",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED με οπάλ γλόμπο Χρυσό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002351,
+                      "model":  "6199",
+                      "product_id":  900235,
+                      "reference":  "6199",
+                      "barcode":  "8435461761993",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνο φωτιστικό σκαλοπατιού LED 3W 3000K Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002341,
+                      "model":  "6198",
+                      "product_id":  900234,
+                      "reference":  "6198",
+                      "barcode":  "8435461761986",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνο φωτιστικό σκαλοπατιού LED 3W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002331,
+                      "model":  "6197",
+                      "product_id":  900233,
+                      "reference":  "6197",
+                      "barcode":  "8435461761979",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα πάνω-κάτω 10W 3000K Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002321,
+                      "model":  "6196",
+                      "product_id":  900232,
+                      "reference":  "6196",
+                      "barcode":  "8435461761962",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα πάνω-κάτω 10W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002311,
+                      "model":  "6195",
+                      "product_id":  900231,
+                      "reference":  "6195",
+                      "barcode":  "8435461761955",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα LED 10W 3000K Ø210 x 40 mm Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002301,
+                      "model":  "6194",
+                      "product_id":  900230,
+                      "reference":  "6194",
+                      "barcode":  "8435461761948",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα LED 10W 3000K Ø210 x 40 mm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002291,
+                      "model":  "6193",
+                      "product_id":  900229,
+                      "reference":  "6193",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ακρυλική απλίκα LED πάνω-κάτω 12W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002281,
+                      "model":  "6189",
+                      "product_id":  900228,
+                      "reference":  "6189",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα με φως προς τα κάτω Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002271,
+                      "model":  "6188",
+                      "product_id":  900227,
+                      "reference":  "6188",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα με φως προς τα κάτω Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002261,
+                      "model":  "6187",
+                      "product_id":  900226,
+                      "reference":  "6187",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα με φως προς τα κάτω Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002251,
+                      "model":  "6186",
+                      "product_id":  900225,
+                      "reference":  "6186",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα με φως προς τα κάτω Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002241,
+                      "model":  "6185",
+                      "product_id":  900224,
+                      "reference":  "6185",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα πάνω-κάτω Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002231,
+                      "model":  "6184",
+                      "product_id":  900223,
+                      "reference":  "6184",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα πάνω-κάτω Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002221,
+                      "model":  "6183",
+                      "product_id":  900222,
+                      "reference":  "6183",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED 14W CCT 60cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002211,
+                      "model":  "6182",
+                      "product_id":  900221,
+                      "reference":  "6182",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED με δέσμες προς τα κάτω Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002201,
+                      "model":  "6181",
+                      "product_id":  900220,
+                      "reference":  "6181",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED με δέσμες προς τα κάτω Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002191,
+                      "model":  "6180",
+                      "product_id":  900219,
+                      "reference":  "6180",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED τόξο 12W Μαύρο ανάγλυφο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002181,
+                      "model":  "6179",
+                      "product_id":  900218,
+                      "reference":  "6179",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Φωτιστικό κολωνάκι κήπου E27 Γκρι ανάγλυφο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002171,
+                      "model":  "6178",
+                      "product_id":  900217,
+                      "reference":  "6178",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Φωτιστικό κολωνάκι κήπου E27 Μαύρο ανάγλυφο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002161,
+                      "model":  "6176",
+                      "product_id":  900216,
+                      "reference":  "6176",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Φωτιστικό κολωνάκι κήπου E27 Μαύρο ανάγλυφο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002151,
+                      "model":  "6175",
+                      "product_id":  900215,
+                      "reference":  "6175",
+                      "barcode":  "8435461761750",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Φωτιστικό LED πίνακα \u0026 καθρέπτη 57cm Χρυσό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002141,
+                      "model":  "6174",
+                      "product_id":  900214,
+                      "reference":  "6174",
+                      "barcode":  "8435461761740",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Φωτιστικό LED πίνακα \u0026 καθρέπτη 12W 57cm Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002131,
+                      "model":  "6173",
+                      "product_id":  900213,
+                      "reference":  "6173",
+                      "barcode":  "8435461761730",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Φωτιστικό LED πίνακα \u0026 καθρέπτη 57cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002121,
+                      "model":  "6172",
+                      "product_id":  900212,
+                      "reference":  "6172",
+                      "barcode":  "8435461761720",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα LED 12W Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002111,
+                      "model":  "6171",
+                      "product_id":  900211,
+                      "reference":  "6171",
+                      "barcode":  "8435461761710",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα LED 12W Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002101,
+                      "model":  "6170",
+                      "product_id":  900210,
+                      "reference":  "6170",
+                      "barcode":  "8435461761700",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED διπλό δαχτυλίδι 20W Μαύρο \u0026 Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002091,
+                      "model":  "6168",
+                      "product_id":  900209,
+                      "reference":  "6168",
+                      "barcode":  "8435461761689",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED πάνω-κάτω 6W 3000K Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002081,
+                      "model":  "6167",
+                      "product_id":  900208,
+                      "reference":  "6167",
+                      "barcode":  "8435461761672",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ορθογώνια απλίκα LED πάνω-κάτω 12W 3000K Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002071,
+                      "model":  "6166",
+                      "product_id":  900207,
+                      "reference":  "6166",
+                      "barcode":  "8435461761665",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ορθογώνια απλίκα LED πάνω-κάτω 12W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002061,
+                      "model":  "6162",
+                      "product_id":  900206,
+                      "reference":  "6162",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED εξωτερικού χώρου με τετράγωνη κεφαλή 12W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002051,
+                      "model":  "6161",
+                      "product_id":  900205,
+                      "reference":  "6161",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED πάνω-κάτω 7W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002041,
+                      "model":  "6160",
+                      "product_id":  900204,
+                      "reference":  "6160",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τριγωνική απλίκα LED 9W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002031,
+                      "model":  "6159",
+                      "product_id":  900203,
+                      "reference":  "6159",
+                      "barcode":  "8435461761590",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ακρυλική απλίκα LED πάνω-κάτω 4W Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002021,
+                      "model":  "6158",
+                      "product_id":  900202,
+                      "reference":  "6158",
+                      "barcode":  "8435461761580",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED θηλιά 60cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002011,
+                      "model":  "6157",
+                      "product_id":  900201,
+                      "reference":  "6157",
+                      "barcode":  "8435461761570",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με τετράγωνη βάση 60cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002001,
+                      "model":  "6156",
+                      "product_id":  900200,
+                      "reference":  "6156",
+                      "barcode":  "8435461761560",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED ράβδος με στρογγυλή βάση 60cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001991,
+                      "model":  "6155",
+                      "product_id":  900199,
+                      "reference":  "6155",
+                      "barcode":  "8435461761550",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED ράβδος 60cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001981,
+                      "model":  "6152",
+                      "product_id":  900198,
+                      "reference":  "6152",
+                      "barcode":  "8435461761520",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED ράβδος Χρυσό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001971,
+                      "model":  "6146",
+                      "product_id":  900197,
+                      "reference":  "6146",
+                      "barcode":  "8435461761467",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με στρογγυλεμένα άκρα 12W CCT 45cm Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001961,
+                      "model":  "6145",
+                      "product_id":  900196,
+                      "reference":  "6145",
+                      "barcode":  "8435461761450",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με οπάλ διαχύτη 12W CCT 45cm Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001951,
+                      "model":  "6144",
+                      "product_id":  900195,
+                      "reference":  "6144",
+                      "barcode":  "8435461761443",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με στρογγυλεμένα άκρα 12W CCT 45cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001941,
+                      "model":  "6139",
+                      "product_id":  900194,
+                      "reference":  "6139",
+                      "barcode":  "8435461761399",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με οπάλ διαχύτη 22W CCT 60cm Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001931,
+                      "model":  "6138",
+                      "product_id":  900193,
+                      "reference":  "6138",
+                      "barcode":  "8435461761382",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με στρογγυλεμένα άκρα 22W CCT 60cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001921,
+                      "model":  "6137",
+                      "product_id":  900192,
+                      "reference":  "6137",
+                      "barcode":  "8435461761375",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με στρογγυλεμένα άκρα 22W 4000K 60cm Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001911,
+                      "model":  "6078",
+                      "product_id":  900191,
+                      "reference":  "6078",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ορθογώνια απλίκα πάνω-κάτω 2x GU10 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001901,
+                      "model":  "6077",
+                      "product_id":  900190,
+                      "reference":  "6077",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ορθογώνια απλίκα πάνω-κάτω 2x GU10 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001891,
+                      "model":  "6076",
+                      "product_id":  900189,
+                      "reference":  "6076",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ορθογώνια απλίκα πάνω-κάτω 2x GU10 Γκρι",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001881,
+                      "model":  "6074",
+                      "product_id":  900188,
+                      "reference":  "6074",
+                      "barcode":  "8435461760740",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Καμπύλη απλίκα LED πάνω-κάτω Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001871,
+                      "model":  "6073",
+                      "product_id":  900187,
+                      "reference":  "6073",
+                      "barcode":  "8435461760730",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED πάνω-κάτω Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001861,
+                      "model":  "6068",
+                      "product_id":  900186,
+                      "reference":  "6068",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Φανάρι τοίχου εξωτερικού χώρου με πλέγμα E27 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001851,
+                      "model":  "6067",
+                      "product_id":  900185,
+                      "reference":  "6067",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Κυλινδρική απλίκα πάνω-κάτω 2x GU10 Ø65 x 175 mm Ασημί",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001841,
+                      "model":  "6066",
+                      "product_id":  900184,
+                      "reference":  "6066",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Κυλινδρική απλίκα με φως προς τα κάτω GU10 Ασημί",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001831,
+                      "model":  "6065",
+                      "product_id":  900183,
+                      "reference":  "6065",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Κυλινδρική απλίκα πάνω-κάτω 2x GU10 Ασημί",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001821,
+                      "model":  "6064",
+                      "product_id":  900182,
+                      "reference":  "6064",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Κυλινδρική απλίκα πάνω-κάτω 2x GU10 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001811,
+                      "model":  "6063",
+                      "product_id":  900181,
+                      "reference":  "6063",
+                      "barcode":  "8435461760630",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα πάνω-κάτω 2x GU10 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001801,
+                      "model":  "6061",
+                      "product_id":  900180,
+                      "reference":  "6061",
+                      "barcode":  "8435461760610",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα με φως προς τα κάτω GU10 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001791,
+                      "model":  "6059",
+                      "product_id":  900179,
+                      "reference":  "6059",
+                      "barcode":  "8435461760590",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα με φως προς τα κάτω Σκούρο γκρι",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001781,
+                      "model":  "6058",
+                      "product_id":  900178,
+                      "reference":  "6058",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα πάνω-κάτω 6W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001771,
+                      "model":  "6057",
+                      "product_id":  900177,
+                      "reference":  "6057",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα με φως προς τα κάτω 3W 3000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001761,
+                      "model":  "6056",
+                      "product_id":  900176,
+                      "reference":  "6056",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα LED εξωτερικού χώρου 12W 4000K Σκούρο γκρι",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001751,
+                      "model":  "6055",
+                      "product_id":  900175,
+                      "reference":  "6055",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη πλαφονιέρα LED επιφανείας 12W 4000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001741,
+                      "model":  "6054",
+                      "product_id":  900174,
+                      "reference":  "6054",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή πλαφονιέρα LED επιφανείας 12W 4000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001731,
+                      "model":  "6053",
+                      "product_id":  900173,
+                      "reference":  "6053",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή πλαφονιέρα LED επιφανείας 12W 4000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001721,
+                      "model":  "6052",
+                      "product_id":  900172,
+                      "reference":  "6052",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Τετράγωνη απλίκα LED πάνω-κάτω με οπάλ διαχύτη 12W 4000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001711,
+                      "model":  "6051",
+                      "product_id":  900171,
+                      "reference":  "6051",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα LED πάνω-κάτω με οπάλ διαχύτη 12W 4000K Ø110 mm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001701,
+                      "model":  "6050",
+                      "product_id":  900170,
+                      "reference":  "6050",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED εξωτερικού χώρου τύπου φανάρι 20W 4000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001691,
+                      "model":  "6049",
+                      "product_id":  900169,
+                      "reference":  "6049",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED εξωτερικού χώρου 20W 4000K Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001681,
+                      "model":  "6047",
+                      "product_id":  900168,
+                      "reference":  "6047",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED εξωτερικού χώρου με οπάλ διαχύτη 20W 4000K Σκούρο γκρι",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001671,
+                      "model":  "6046",
+                      "product_id":  900167,
+                      "reference":  "6046",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με μετατόπιση Λευκό \u0026 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001661,
+                      "model":  "6045",
+                      "product_id":  900166,
+                      "reference":  "6045",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED δαχτυλίδι με γλόμπο εφέ μαρμάρου Μαύρο \u0026 Χρυσό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001651,
+                      "model":  "6044",
+                      "product_id":  900165,
+                      "reference":  "6044",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Λοξή απλίκα LED Μαύρο \u0026 Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001641,
+                      "model":  "6043",
+                      "product_id":  900164,
+                      "reference":  "6043",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Λοξή απλίκα LED Λευκό \u0026 Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001631,
+                      "model":  "6032",
+                      "product_id":  900163,
+                      "reference":  "6032",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με τετράγωνη βάση Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001621,
+                      "model":  "6031",
+                      "product_id":  900162,
+                      "reference":  "6031",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Διπλή γραμμική απλίκα LED Χρυσό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001611,
+                      "model":  "6030",
+                      "product_id":  900161,
+                      "reference":  "6030",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED με δαχτυλίδι Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001601,
+                      "model":  "6029",
+                      "product_id":  900160,
+                      "reference":  "6029",
+                      "barcode":  "8435461760290",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα LED με διακόπτη κορδονιού 10W Ø22.5 cm Μαύρο \u0026 Χρυσό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001591,
+                      "model":  "6021",
+                      "product_id":  900159,
+                      "reference":  "6021",
+                      "barcode":  "8435461760210",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED με οπάλ γλόμπο 10W Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001581,
+                      "model":  "6020",
+                      "product_id":  900158,
+                      "reference":  "6020",
+                      "barcode":  "8435461760200",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED με οπάλ γλόμπο και διακόπτη κορδονιού 10W Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001571,
+                      "model":  "6019",
+                      "product_id":  900157,
+                      "reference":  "6019",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Στρογγυλή απλίκα LED μισοφέγγαρο Λευκό \u0026 Γκρι",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001561,
+                      "model":  "1451",
+                      "product_id":  900156,
+                      "reference":  "1451",
+                      "barcode":  "8435461714517",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Καρφωτό φωτιστικό κήπου GU10 Καφέ",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001551,
+                      "model":  "1450",
+                      "product_id":  900155,
+                      "reference":  "1450",
+                      "barcode":  "8435461714500",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Καρφωτό φωτιστικό κήπου GU10 Γκρι",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001541,
+                      "model":  "6014",
+                      "product_id":  900154,
+                      "reference":  "6014",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Απλίκα LED καθρέπτη 41cm Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001531,
+                      "model":  "6012",
+                      "product_id":  900153,
+                      "reference":  "6012",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Μπάρα σποτ με 2 ρυθμιζόμενες κεφαλές Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001521,
+                      "model":  "6010",
+                      "product_id":  900152,
+                      "reference":  "6010",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Μπάρα σποτ με 3 ρυθμιζόμενες κεφαλές Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001511,
+                      "model":  "6007",
+                      "product_id":  900151,
+                      "reference":  "6007",
+                      "barcode":  "8435461760070",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Καμπύλη απλίκα πάνω-κάτω Λευκό",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9001501,
+                      "model":  "4242",
+                      "product_id":  900150,
+                      "reference":  "4242",
+                      "barcode":  "8435461742420",
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Γραμμική απλίκα LED 24W 60cm Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
                       "id":  9001491,
                       "model":  "1452",
                       "product_id":  900149,
@@ -4790,37 +6036,9 @@
                       "barcode":  "8435461714524",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Καρφωτό φωτιστικό κήπου για λάμπα GU10 109x60x266mm",
+                      "name":  "Καρφωτό φωτιστικό κήπου GU10 Λευκό",
                       "options":  [
-                                      "Χρώμα: Λευκό"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001492,
-                      "model":  "1450",
-                      "product_id":  900149,
-                      "reference":  "1450",
-                      "barcode":  "8435461714500",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Καρφωτό φωτιστικό κήπου για λάμπα GU10 109x60x266mm",
-                      "options":  [
-                                      "Χρώμα: Γκρι"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001493,
-                      "model":  "1451",
-                      "product_id":  900149,
-                      "reference":  "1451",
-                      "barcode":  "8435461714517",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Καρφωτό φωτιστικό κήπου για λάμπα GU10 109x60x266mm",
-                      "options":  [
-                                      "Χρώμα: Καφέ"
+
                                   ],
                       "listed":  true
                   },
@@ -4832,7 +6050,7 @@
                       "barcode":  "8435461760180",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Απλίκα LED δαχτυλίδι 10W Ø20cm Μαύρη",
+                      "name":  "Απλίκα LED δαχτυλίδι με περιμετρικό φωτισμό 10W Ø20 cm Μαύρο",
                       "options":  [
 
                                   ],
@@ -4846,7 +6064,7 @@
                       "barcode":  "8435461760170",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Γραμμική απλίκα LED Μαύρη 24W 60cm",
+                      "name":  "Γραμμική απλίκα LED με στρογγυλεμένα άκρα 24W 60cm Μαύρο",
                       "options":  [
 
                                   ],
@@ -4860,7 +6078,7 @@
                       "barcode":  "8435461760150",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Στρογγυλή απλίκα LED Λευκή 11W Ø20cm",
+                      "name":  "Στρογγυλή απλίκα LED με περιμετρικό φωτισμό 11W Ø20 cm Λευκό",
                       "options":  [
 
                                   ],
@@ -4874,23 +6092,9 @@
                       "barcode":  null,
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Απλίκα LED καθρέπτη Λευκή",
+                      "name":  "Απλίκα LED καθρέπτη 56cm Λευκό",
                       "options":  [
-                                      "Μήκος: 56cm"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001452,
-                      "model":  "6014",
-                      "product_id":  900145,
-                      "reference":  "6014",
-                      "barcode":  null,
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Απλίκα LED καθρέπτη Λευκή",
-                      "options":  [
-                                      "Μήκος: 41cm"
+
                                   ],
                       "listed":  true
                   },
@@ -4902,23 +6106,9 @@
                       "barcode":  null,
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Μπάρα σποτ LED με 2 ρυθμιζόμενες κεφαλές",
+                      "name":  "Μπάρα σποτ με 2 ρυθμιζόμενες κεφαλές Λευκό",
                       "options":  [
-                                      "Χρώμα: Λευκό"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001442,
-                      "model":  "6012",
-                      "product_id":  900144,
-                      "reference":  "6012",
-                      "barcode":  null,
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Μπάρα σποτ LED με 2 ρυθμιζόμενες κεφαλές",
-                      "options":  [
-                                      "Χρώμα: Μαύρο"
+
                                   ],
                       "listed":  true
                   },
@@ -4930,23 +6120,9 @@
                       "barcode":  null,
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Μπάρα σποτ LED με 3 ρυθμιζόμενες κεφαλές",
+                      "name":  "Μπάρα σποτ με 3 ρυθμιζόμενες κεφαλές Λευκό",
                       "options":  [
-                                      "Χρώμα: Λευκό"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001432,
-                      "model":  "6010",
-                      "product_id":  900143,
-                      "reference":  "6010",
-                      "barcode":  null,
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Μπάρα σποτ LED με 3 ρυθμιζόμενες κεφαλές",
-                      "options":  [
-                                      "Χρώμα: Μαύρο"
+
                                   ],
                       "listed":  true
                   },
@@ -4958,23 +6134,9 @@
                       "barcode":  "8435461760060",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Καμπύλη απλίκα LED πάνω-κάτω",
+                      "name":  "Καμπύλη απλίκα πάνω-κάτω Μαύρο",
                       "options":  [
-                                      "Χρώμα: Μαύρο"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001422,
-                      "model":  "6007",
-                      "product_id":  900142,
-                      "reference":  "6007",
-                      "barcode":  "8435461760070",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Καμπύλη απλίκα LED πάνω-κάτω",
-                      "options":  [
-                                      "Χρώμα: Λευκό"
+
                                   ],
                       "listed":  true
                   },
@@ -4986,7 +6148,7 @@
                       "barcode":  "8435461760050",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Απλίκα LED Μαύρη με οπάλ διαχύτη",
+                      "name":  "Απλίκα με οπάλ διαχύτη Μαύρο",
                       "options":  [
 
                                   ],
@@ -5000,7 +6162,7 @@
                       "barcode":  "8435461760000",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Απλίκα πάνω-κάτω 2 x GU10 Μαύρη",
+                      "name":  "Τετράγωνη απλίκα πάνω-κάτω 2x GU10 Μαύρο",
                       "options":  [
 
                                   ],
@@ -5014,7 +6176,7 @@
                       "barcode":  "5204287665806",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Κρυστάλλινη απλίκα Χρυσό \u0026 Μαύρο 17cm",
+                      "name":  "Κρυστάλλινη απλίκα Χρυσό \u0026 Μαύρο",
                       "options":  [
 
                                   ],
@@ -5028,23 +6190,9 @@
                       "barcode":  "8435461742410",
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Γραμμική απλίκα LED Μαύρη",
+                      "name":  "Γραμμική απλίκα LED 16W 6400K 40cm",
                       "options":  [
-                                      "Μήκος: 40cm"
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001382,
-                      "model":  "4242",
-                      "product_id":  900138,
-                      "reference":  "4242",
-                      "barcode":  "8435461742420",
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Γραμμική απλίκα LED Μαύρη",
-                      "options":  [
-                                      "Μήκος: 60cm"
+
                                   ],
                       "listed":  true
                   },
@@ -5056,7 +6204,7 @@
                       "barcode":  null,
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Καρφωτό φωτιστικό κήπου για λάμπα GU10 IP65 Μαύρο",
+                      "name":  "Καρφωτό φωτιστικό κήπου GU10 Μαύρο IP65",
                       "options":  [
 
                                   ],

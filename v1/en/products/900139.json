@@ -1,10 +1,10 @@
 {
     "id":  900139,
     "lang":  "en",
-    "name":  "Crystal Wall Light Gold \u0026 Black 17cm",
+    "name":  "Crystal Wall Light Gold \u0026 Black",
     "reference":  "5806",
-    "short_description":  "\u003cp\u003eDecorative wall light with crystal prisms and gold / black tubes, 17 cm wide.\u003c/p\u003e",
-    "description":  "\u003ch2\u003eCrystal Wall Light Gold \u0026amp; Black 17cm\u003c/h2\u003e\u003cp\u003eDecorative wall light with crystal prisms and gold / black tubes, 17 cm wide.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eWidth\u003c/td\u003e\u003ctd\u003e17 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eGold / Black\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e20\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e\u003ctable\u003e\u003ctr\u003e\u003cth\u003eModel\u003c/th\u003e\u003cth\u003eEAN\u003c/th\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e5806\u003c/td\u003e\u003ctd\u003e5204287665806\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "short_description":  "\u003cp\u003eCrystal Wall Light in gold \u0026amp; black.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eCrystal Wall Light Gold \u0026amp; Black\u003c/h2\u003e\u003cp\u003eCrystal Wall Light in gold \u0026amp; black.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003eGold \u0026amp; Black\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDimensions\u003c/td\u003e\u003ctd\u003eWidth 17 cm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eUnits per box\u003c/td\u003e\u003ctd\u003e20\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eModel\u003c/td\u003e\u003ctd\u003e5806\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eEAN\u003c/td\u003e\u003ctd\u003e5204287665806\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
     "brand":  null,
     "categories":  [
                        {
@@ -46,7 +46,13 @@
                      {
                          "id":  1819,
                          "name":  "Main colour",
-                         "value":  "Gold / Black",
+                         "value":  "Gold \u0026 Black",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Dimensions (mm)",
+                         "value":  "Width 17 cm",
                          "icon":  null
                      },
                      {
