@@ -1,11 +1,11 @@
 {
-    "generated_at":  "2026-12-03T11:21:08",
+    "generated_at":  "2026-12-03T11:36:13",
     "source":  "https://www.factorled.com",
     "languages":  [
                       "en",
                       "el"
                   ],
-    "product_count":  445,
+    "product_count":  442,
     "link_count":  188,
     "note":  "Prices are own selling prices from prices.csv (null when not set). Stock is not included.",
     "endpoints":  [

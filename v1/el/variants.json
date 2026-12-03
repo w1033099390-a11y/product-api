@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  500,
+    "count":  497,
     "items":  [
                   {
                       "id":  9000401,
@@ -4797,20 +4797,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  9002371,
-                      "model":  "8221",
-                      "product_id":  900237,
-                      "reference":  "8221",
-                      "barcode":  null,
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Τετράγωνη απλίκα LED 12W 3000K Λευκό",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  9002361,
                       "model":  "6413",
                       "product_id":  900236,
@@ -5441,20 +5427,6 @@
                       "listed":  true
                   },
                   {
-                      "id":  9001911,
-                      "model":  "6078",
-                      "product_id":  900191,
-                      "reference":  "6078",
-                      "barcode":  null,
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Ορθογώνια απλίκα πάνω-κάτω 2x GU10 Μαύρο",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
                       "id":  9001901,
                       "model":  "6077",
                       "product_id":  900190,
@@ -5547,20 +5519,6 @@
                       "price":  null,
                       "currency":  "EUR",
                       "name":  "Κυλινδρική απλίκα με φως προς τα κάτω GU10 Ασημί",
-                      "options":  [
-
-                                  ],
-                      "listed":  true
-                  },
-                  {
-                      "id":  9001831,
-                      "model":  "6065",
-                      "product_id":  900183,
-                      "reference":  "6065",
-                      "barcode":  null,
-                      "price":  null,
-                      "currency":  "EUR",
-                      "name":  "Κυλινδρική απλίκα πάνω-κάτω 2x GU10 Ασημί",
                       "options":  [
 
                                   ],

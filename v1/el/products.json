@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  445,
+    "count":  442,
     "items":  [
                   {
                       "id":  900040,
@@ -7338,28 +7338,6 @@
                       "source_url":  null
                   },
                   {
-                      "id":  900237,
-                      "name":  "Τετράγωνη απλίκα LED 12W 3000K Λευκό",
-                      "reference":  "8221",
-                      "brand":  null,
-                      "image":  "img/900237_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Απλίκες LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "8221"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9002371
-                                             ],
-                      "source_url":  null
-                  },
-                  {
                       "id":  900236,
                       "name":  "Απλίκα LED με οπάλ γλόμπο Χρυσό",
                       "reference":  "6413",
@@ -8372,28 +8350,6 @@
                       "source_url":  null
                   },
                   {
-                      "id":  900191,
-                      "name":  "Ορθογώνια απλίκα πάνω-κάτω 2x GU10 Μαύρο",
-                      "reference":  "6078",
-                      "brand":  null,
-                      "image":  "img/900191_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός LED εξωτερικού χώρου και κήπου",
-                                         "Απλίκες LED εξωτερικού χώρου"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "6078"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001911
-                                             ],
-                      "source_url":  null
-                  },
-                  {
                       "id":  900190,
                       "name":  "Ορθογώνια απλίκα πάνω-κάτω 2x GU10 Μαύρο",
                       "reference":  "6077",
@@ -8544,28 +8500,6 @@
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  9001841
-                                             ],
-                      "source_url":  null
-                  },
-                  {
-                      "id":  900183,
-                      "name":  "Κυλινδρική απλίκα πάνω-κάτω 2x GU10 Ασημί",
-                      "reference":  "6065",
-                      "brand":  null,
-                      "image":  "img/900183_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός LED εξωτερικού χώρου και κήπου",
-                                         "Απλίκες LED εξωτερικού χώρου"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "6065"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001831
                                              ],
                       "source_url":  null
                   },

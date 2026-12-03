@@ -1,6 +1,6 @@
 {
     "lang":  "en",
-    "count":  445,
+    "count":  442,
     "items":  [
                   {
                       "id":  900040,
@@ -7338,28 +7338,6 @@
                       "source_url":  null
                   },
                   {
-                      "id":  900237,
-                      "name":  "Square LED Wall Light 12W 3000K White",
-                      "reference":  "8221",
-                      "brand":  null,
-                      "image":  "img/900237_0.jpg",
-                      "categories":  [
-                                         "Featured",
-                                         "Indoor Lighting",
-                                         "LED Wall Lamps"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "8221"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9002371
-                                             ],
-                      "source_url":  null
-                  },
-                  {
                       "id":  900236,
                       "name":  "LED Wall Light with Opal Globe Gold",
                       "reference":  "6413",
@@ -8372,28 +8350,6 @@
                       "source_url":  null
                   },
                   {
-                      "id":  900191,
-                      "name":  "Rectangular Up \u0026 Down Wall Light 2x GU10 Black",
-                      "reference":  "6078",
-                      "brand":  null,
-                      "image":  "img/900191_0.jpg",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Outdoor and Garden Lighting",
-                                         "Outdoor LED Wall Lights"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "6078"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001911
-                                             ],
-                      "source_url":  null
-                  },
-                  {
                       "id":  900190,
                       "name":  "Rectangular Up \u0026 Down Wall Light 2x GU10 Black",
                       "reference":  "6077",
@@ -8544,28 +8500,6 @@
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  9001841
-                                             ],
-                      "source_url":  null
-                  },
-                  {
-                      "id":  900183,
-                      "name":  "Cylinder Up \u0026 Down Wall Light 2x GU10 Silver",
-                      "reference":  "6065",
-                      "brand":  null,
-                      "image":  "img/900183_0.jpg",
-                      "categories":  [
-                                         "Featured",
-                                         "LED Outdoor and Garden Lighting",
-                                         "Outdoor LED Wall Lights"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "6065"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001831
                                              ],
                       "source_url":  null
                   },
