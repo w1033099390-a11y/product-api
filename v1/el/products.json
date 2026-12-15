@@ -1,6 +1,6 @@
 {
     "lang":  "el",
-    "count":  442,
+    "count":  434,
     "items":  [
                   {
                       "id":  900040,
@@ -1466,7 +1466,7 @@
                                      "915060",
                                      "915053"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  39104,
@@ -1726,7 +1726,7 @@
                                      "912786",
                                      "920057"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19249,
@@ -1833,7 +1833,7 @@
                                      "912830",
                                      "912847"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18829,
@@ -1886,7 +1886,7 @@
                                      "912816",
                                      "912823"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18826,
@@ -1917,7 +1917,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38972
@@ -1939,7 +1939,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38850
@@ -1963,7 +1963,7 @@
                       "models":  [
                                      "907669"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38745
@@ -1987,7 +1987,7 @@
                       "models":  [
                                      "907683"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38740
@@ -2058,7 +2058,7 @@
                       "models":  [
                                      "913530"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38756
@@ -2181,7 +2181,7 @@
                       "models":  [
                                      "918726"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  39089
@@ -2210,7 +2210,7 @@
                                      "900608",
                                      "900592"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38390,
@@ -2266,7 +2266,7 @@
                       "models":  [
                                      "918696"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18631
@@ -2320,7 +2320,7 @@
                       "models":  [
                                      "918689"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18630
@@ -2478,7 +2478,7 @@
                       "models":  [
                                      "915466"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38085
@@ -2504,7 +2504,7 @@
                       "models":  [
                                      "915473"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38086
@@ -2531,7 +2531,7 @@
                                      "921481",
                                      "921474"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19255,
@@ -2558,7 +2558,7 @@
                       "models":  [
                                      "915381"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38580
@@ -2583,7 +2583,7 @@
                       "models":  [
                                      "915398"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38582
@@ -2630,7 +2630,7 @@
                       "models":  [
                                      "8902"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38102
@@ -2655,7 +2655,7 @@
                       "models":  [
                                      "915800"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38041
@@ -2680,7 +2680,7 @@
                       "models":  [
                                      "915749"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38040
@@ -2709,7 +2709,7 @@
                       "models":  [
                                      "907782"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38033
@@ -2764,7 +2764,7 @@
                       "models":  [
                                      "4746"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11934
@@ -2878,7 +2878,7 @@
                       "models":  [
                                      "185525"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22365
@@ -2903,7 +2903,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22355
@@ -2927,7 +2927,7 @@
                       "models":  [
                                      "914476"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22352
@@ -2949,7 +2949,7 @@
                       "models":  [
                                      "8911"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22349
@@ -2975,7 +2975,7 @@
                       "models":  [
                                      "916463"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22346
@@ -2999,7 +2999,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22330
@@ -3104,7 +3104,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22280
@@ -3129,7 +3129,7 @@
                       "models":  [
                                      "913783"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22057
@@ -3154,7 +3154,7 @@
                       "models":  [
                                      "913776"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22056
@@ -3185,7 +3185,7 @@
                       "models":  [
                                      "914001"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22049
@@ -3216,7 +3216,7 @@
                       "models":  [
                                      "913974"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22045
@@ -3272,7 +3272,7 @@
                       "models":  [
                                      "909212"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  21040
@@ -3318,53 +3318,12 @@
                       "models":  [
                                      "913363"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  22017
                                              ],
                       "source_url":  "https://www.factorled.com/en/11558-industrial-led-high-bay-200w-ufo-new-titan-cct-chip-lumileds-smd-2835.html"
-                  },
-                  {
-                      "id":  11557,
-                      "name":  "Βιομηχανική καμπάνα LED 150W UFO - NEW TITAN CCT - CHIP LUMILEDS SMD 2835",
-                      "reference":  "HB150W-CCT-91335-PACK10",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/11557/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Επαγγελματικός φωτισμός",
-                                         "Βιομηχανικός φωτισμός LED",
-                                         "Καμπάνα LED",
-                                         "Καμπάνα LED PRO UFO",
-                                         "Βιομηχανικές καμπάνες LED PRO",
-                                         "Καμπάνα LED 150W",
-                                         "Καμπάνα LED UFO",
-                                         "Καμπάνα LED UFO 150W",
-                                         "Καμπάνα LED για βιομηχανικές αποθήκες",
-                                         "Καμπάνα",
-                                         "Καμπάνα 150W",
-                                         "Καμπάνες αλουμινίου φωτισμού",
-                                         "Φωτισμός βιομηχανικών αποθηκών",
-                                         "Πλαφονιέρες για βιομηχανικές αποθήκες",
-                                         "Φωτισμός αποθηκών",
-                                         "Βιομηχανικός φωτισμός εσωτερικού χώρου",
-                                         "Κρεμαστό βιομηχανικό φωτιστικό LED",
-                                         "Λάμπες LED για βιομηχανία",
-                                         "Βιομηχανικός προβολέας LED 150W",
-                                         "Βιομηχανικό φωτιστικό LED 150W",
-                                         "Κρεμαστό βιομηχανικό φωτιστικό"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "HB150W-CCT-91335-PACK10"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 22015
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/11557-industrial-led-high-bay-150w-ufo-new-titan-cct-chip-lumileds-smd-2835.html"
                   },
                   {
                       "id":  11521,
@@ -3390,7 +3349,7 @@
                       "models":  [
                                      "920170"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  20920
@@ -3414,7 +3373,7 @@
                       "models":  [
                                      "913585"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  20894,
@@ -3441,7 +3400,7 @@
                       "models":  [
                                      "913608"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  20885,
@@ -3465,7 +3424,7 @@
                       "models":  [
                                      "911284"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19492
@@ -3488,7 +3447,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19488
@@ -3515,7 +3474,7 @@
                       "models":  [
                                      "8368"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19454
@@ -3542,7 +3501,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19453
@@ -3564,7 +3523,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19439
@@ -3586,7 +3545,7 @@
                       "models":  [
                                      "921849"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19435
@@ -3614,7 +3573,7 @@
                                      "913516",
                                      "913523"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19430,
@@ -3637,7 +3596,7 @@
                       "models":  [
                                      "921825"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19437
@@ -3659,7 +3618,7 @@
                       "models":  [
                                      "921818"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19438
@@ -3681,7 +3640,7 @@
                       "models":  [
                                      "921801"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19425
@@ -3703,7 +3662,7 @@
                       "models":  [
                                      "921795"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19424
@@ -3730,7 +3689,7 @@
                       "models":  [
                                      "913462"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19420
@@ -3757,7 +3716,7 @@
                       "models":  [
                                      "913455"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19419
@@ -3784,7 +3743,7 @@
                       "models":  [
                                      "913448"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19418
@@ -3811,7 +3770,7 @@
                       "models":  [
                                      "913431"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19417
@@ -3835,7 +3794,7 @@
                       "models":  [
                                      "913370"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19414
@@ -3859,7 +3818,7 @@
                       "models":  [
                                      "913387"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19413
@@ -3890,7 +3849,7 @@
                       "models":  [
                                      "920149"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19409
@@ -3916,7 +3875,7 @@
                       "models":  [
                                      "921429"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19261
@@ -3970,7 +3929,7 @@
                       "models":  [
                                      "917224"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19182
@@ -3997,7 +3956,7 @@
                       "models":  [
                                      "917200"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19180
@@ -4051,7 +4010,7 @@
                       "models":  [
                                      "917187"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19178
@@ -4080,7 +4039,7 @@
                       "models":  [
                                      "907812"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19036
@@ -4150,7 +4109,7 @@
                       "models":  [
                                      "920347"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19021
@@ -4174,7 +4133,7 @@
                       "models":  [
                                      "920354"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19020
@@ -4198,7 +4157,7 @@
                       "models":  [
                                      "920897"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  19018
@@ -4259,7 +4218,7 @@
                       "models":  [
                                      "92107"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18999
@@ -4287,7 +4246,7 @@
                       "models":  [
                                      "92106"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18996
@@ -4318,7 +4277,7 @@
                       "models":  [
                                      "920934"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18939
@@ -4340,7 +4299,7 @@
                       "models":  [
                                      "8916"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18925
@@ -4362,7 +4321,7 @@
                       "models":  [
                                      "8901"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18921
@@ -4390,7 +4349,7 @@
                       "models":  [
                                      "92097"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18871
@@ -4418,7 +4377,7 @@
                       "models":  [
                                      "92096"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18870
@@ -4474,7 +4433,7 @@
                       "models":  [
                                      "918733"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18845
@@ -4500,7 +4459,7 @@
                                      "919228",
                                      "919211"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18775,
@@ -4527,7 +4486,7 @@
                                      "919242",
                                      "919235"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18772,
@@ -4553,7 +4512,7 @@
                       "models":  [
                                      "919204"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18769
@@ -4579,7 +4538,7 @@
                                      "919181",
                                      "919174"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18767,
@@ -4606,7 +4565,7 @@
                                      "919167",
                                      "919150"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18765,
@@ -4632,7 +4591,7 @@
                       "models":  [
                                      "184795"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18752
@@ -4659,7 +4618,7 @@
                       "models":  [
                                      "185440"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18742
@@ -4683,7 +4642,7 @@
                       "models":  [
                                      "2196"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18741
@@ -4707,7 +4666,7 @@
                       "models":  [
                                      "181473"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18740
@@ -4753,7 +4712,7 @@
                       "models":  [
                                      "185785"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18728
@@ -4775,7 +4734,7 @@
                       "models":  [
                                      "185822"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18727
@@ -4802,7 +4761,7 @@
                       "models":  [
                                      "920682"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18682,
@@ -4829,7 +4788,7 @@
                                      "920774",
                                      "920743"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18680,
@@ -4856,7 +4815,7 @@
                                      "920767",
                                      "920736"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18678,
@@ -4882,7 +4841,7 @@
                       "models":  [
                                      "91733"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18610
@@ -4906,7 +4865,7 @@
                       "models":  [
                                      "918634"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  15206
@@ -5102,56 +5061,12 @@
                       "models":  [
                                      "91816"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11820
                                              ],
                       "source_url":  "https://www.factorled.com/en/10651-fixed-waterproof-circular-ring-curved-effect-gu10-mr16-ip65-black.html"
-                  },
-                  {
-                      "id":  10647,
-                      "name":  "Σταθερό κυκλικό πλαίσιο για GU10-MR16 - Οπή Ø75mm - ΜΑΥΡΟ",
-                      "reference":  "91822",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10647/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Λάμπες LED \u0026 Φωτιστικά",
-                                         "Αξεσουάρ λαμπών LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "91822"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11816
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10647-fixed-circular-ring-for-gu10-mr16-cut-out-75mm-black.html"
-                  },
-                  {
-                      "id":  10644,
-                      "name":  "Σταθερό κυκλικό δαχτυλίδι για GU10-MR16 - Οπή Ø64mm - ΜΑΥΡΟ",
-                      "reference":  "91818",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10644/image_1920",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Λάμπες LED \u0026 Φωτιστικά",
-                                         "Αξεσουάρ λαμπών LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "91818"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11813
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10644-fixed-circular-ring-for-gu10-mr16-cut-out-64mm-black.html"
                   },
                   {
                       "id":  10640,
@@ -5168,7 +5083,7 @@
                       "models":  [
                                      "918146"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11809
@@ -5189,54 +5104,12 @@
                       "models":  [
                                      "918108"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11744
                                              ],
                       "source_url":  "https://www.factorled.com/en/10602-fixed-ring-for-dichroic-round-black-gu10-mr16.html"
-                  },
-                  {
-                      "id":  10569,
-                      "name":  "Σταθερό τετράγωνο πλαίσιο για διχρωικές λάμπες GU10-MR16, μαύρο",
-                      "reference":  "91812",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10569/image_1920",
-                      "categories":  [
-                                         "Λάμπες LED \u0026 Φωτιστικά",
-                                         "Αξεσουάρ λαμπών LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "91812"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11637
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10569-fixed-ring-for-square-black-dichroic-gu10-mr16.html"
-                  },
-                  {
-                      "id":  10568,
-                      "name":  "Σταθερό πλαίσιο Λευκό LED GU10-MR16",
-                      "reference":  "91811",
-                      "brand":  null,
-                      "image":  "https://www.factorled.com/web/image/product.template/10568/image_1920",
-                      "categories":  [
-                                         "Λάμπες LED \u0026 Φωτιστικά",
-                                         "Αξεσουάρ λαμπών LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "91811"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 11636
-                                             ],
-                      "source_url":  "https://www.factorled.com/en/10568-frame-fixed-white-led-gu10-mr16.html"
                   },
                   {
                       "id":  10567,
@@ -5252,7 +5125,7 @@
                       "models":  [
                                      "133796"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11635
@@ -5328,7 +5201,7 @@
                       "models":  [
                                      "918023"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11627
@@ -5349,7 +5222,7 @@
                       "models":  [
                                      "918016"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11624
@@ -5375,7 +5248,7 @@
                       "models":  [
                                      "91734"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11589
@@ -5400,7 +5273,7 @@
                       "models":  [
                                      "91732"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11588
@@ -5430,7 +5303,7 @@
                       "models":  [
                                      "91789"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11572
@@ -5460,7 +5333,7 @@
                       "models":  [
                                      "91788"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11571
@@ -5490,7 +5363,7 @@
                       "models":  [
                                      "91787"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11570
@@ -5520,7 +5393,7 @@
                       "models":  [
                                      "91785"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11569
@@ -5549,7 +5422,7 @@
                       "models":  [
                                      "91744"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11567
@@ -5578,7 +5451,7 @@
                       "models":  [
                                      "91743"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11566
@@ -5607,7 +5480,7 @@
                       "models":  [
                                      "91742"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11565
@@ -5636,7 +5509,7 @@
                       "models":  [
                                      "91740"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11563
@@ -5661,7 +5534,7 @@
                       "models":  [
                                      "91739"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11562
@@ -5689,7 +5562,7 @@
                       "models":  [
                                      "91216"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11539
@@ -5713,7 +5586,7 @@
                       "models":  [
                                      "91196"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11534
@@ -5740,7 +5613,7 @@
                       "models":  [
                                      "91209"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11532
@@ -5765,7 +5638,7 @@
                       "models":  [
                                      "91199"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11521
@@ -5789,7 +5662,7 @@
                                      "911673",
                                      "911680"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11510,
@@ -5818,7 +5691,7 @@
                                      "916906",
                                      "913622"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11491,
@@ -5848,7 +5721,7 @@
                                      "912434",
                                      "912427"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11443,
@@ -5905,7 +5778,7 @@
                       "models":  [
                                      "912571"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11422
@@ -5929,7 +5802,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11398
@@ -5954,7 +5827,7 @@
                       "models":  [
                                      "912700"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11351
@@ -5990,7 +5863,7 @@
                       "models":  [
                                      "912373"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11337
@@ -6015,7 +5888,7 @@
                       "models":  [
                                      "919389"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11334
@@ -6040,7 +5913,7 @@
                       "models":  [
                                      "919358"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  18970
@@ -6065,7 +5938,7 @@
                       "models":  [
                                      "919327"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11330
@@ -6091,7 +5964,7 @@
                                      "911543",
                                      "911550"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11237,
@@ -6119,7 +5992,7 @@
                                      "911505",
                                      "911512"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11229,
@@ -6150,7 +6023,7 @@
                       "models":  [
                                      "911338"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11187
@@ -6178,7 +6051,7 @@
                                      "917101",
                                      "917095"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11181,
@@ -6207,7 +6080,7 @@
                                      "917088",
                                      "917071"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11180,
@@ -6234,7 +6107,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11170
@@ -6286,7 +6159,7 @@
                                      "911376",
                                      "911369"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11079,
@@ -6317,7 +6190,7 @@
                       "models":  [
                                      "911239"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11075
@@ -6342,7 +6215,7 @@
                       "models":  [
                                      "911291"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11040
@@ -6367,7 +6240,7 @@
                       "models":  [
                                      "918894"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11026
@@ -6392,7 +6265,7 @@
                       "models":  [
                                      "918863"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38192
@@ -6417,7 +6290,7 @@
                       "models":  [
                                      "918870"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11025
@@ -6442,7 +6315,7 @@
                       "models":  [
                                      "918856"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11022
@@ -6467,7 +6340,7 @@
                       "models":  [
                                      "918849"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11021
@@ -6492,7 +6365,7 @@
                       "models":  [
                                      "917996"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  11947
@@ -6524,7 +6397,7 @@
                       "models":  [
                                      "911215"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  10961
@@ -6561,7 +6434,7 @@
                                      "917064",
                                      "917057"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  10744,
@@ -6599,7 +6472,7 @@
                                      "917040",
                                      "917033"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  10718,
@@ -6697,7 +6570,7 @@
                       "models":  [
                                      "909229"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6943
@@ -6725,7 +6598,7 @@
                       "models":  [
                                      "909199"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6940
@@ -6751,7 +6624,7 @@
                       "models":  [
                                      "909175"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6938
@@ -6776,7 +6649,7 @@
                       "models":  [
                                      "909151"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6936
@@ -6803,7 +6676,7 @@
                                      "909137",
                                      "909144"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6934,
@@ -6856,7 +6729,7 @@
                       "models":  [
                                      "90935"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  38561
@@ -6883,7 +6756,7 @@
                       "models":  [
                                      "90931"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  6847
@@ -6965,7 +6838,7 @@
                       "models":  [
                                      "906440"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  5180
@@ -6987,7 +6860,7 @@
                       "models":  [
                                      "6609"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  4966
@@ -7010,7 +6883,7 @@
                                      "6608",
                                      "6607"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  4963,
@@ -7034,7 +6907,7 @@
                                      "6601",
                                      "6602"
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  4958,
@@ -7183,7 +7056,7 @@
                       "models":  [
 
                                  ],
-                      "price_from": null,
+                      "price_from":  null,
                       "currency":  "EUR",
                       "listed_variant_ids":  [
                                                  2022
@@ -9605,28 +9478,6 @@
                       "source_url":  "https://ledfactory.gr/el/catalog/led-bulb-modern-black-metal-4w-e27-dimmable-91064"
                   },
                   {
-                      "id":  900129,
-                      "name":  "PACK 10 πάνελ LED 60x60 4000Lm | ΝΕΟ ΛΕΠΤΟ ΠΛΑΙΣΙΟ | Driver Philips 40W | Εγγύηση 5 ετών",
-                      "reference":  "NEWPNPHL40W-1420-4K",
-                      "brand":  null,
-                      "image":  "img/900129_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Επαγγελματικός φωτισμός",
-                                         "Πάνελ LED"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "NEWPNPHL40W-1420-4K"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001291
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/pack-10-led-panel-60x60-4000lm-new-slim-frame-philips-driver-40w-5-year-warranty-newpnphl40w-1420-4k"
-                  },
-                  {
                       "id":  900128,
                       "name":  "Dimmer με μπουτόν για LED 220V | TRIAC + Push Dimmer | RF 2.4GHz",
                       "reference":  "92065-TRI-C1",
@@ -9739,54 +9590,6 @@
                                                  9001241
                                              ],
                       "source_url":  "https://ledfactory.gr/el/catalog/recessed-round-led-panel-5w-o90mm-4000k5700k-osram-chip"
-                  },
-                  {
-                      "id":  900123,
-                      "name":  "Χωνευτό στρογγυλό πάνελ LED 24W Ø225mm 4000K/5700K με chip OSRAM",
-                      "reference":  "908321",
-                      "brand":  null,
-                      "image":  "img/900123_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Downlight και Πλαφονιέρες LED",
-                                         "Slim Downlight LED",
-                                         "Κυκλικό Downlight Slim"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "908321"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001231
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/recessed-round-led-panel-24w-o225mm-4000k5700k-osram-chip"
-                  },
-                  {
-                      "id":  900122,
-                      "name":  "Χωνευτό στρογγυλό πάνελ LED 30W Ø300mm 4000K/5700K με chip OSRAM",
-                      "reference":  "900639",
-                      "brand":  null,
-                      "image":  "img/900122_0.jpg",
-                      "categories":  [
-                                         "Προτεινόμενα",
-                                         "Φωτισμός εσωτερικού χώρου",
-                                         "Downlight και Πλαφονιέρες LED",
-                                         "Slim Downlight LED",
-                                         "Κυκλικό Downlight Slim"
-                                     ],
-                      "variant_count":  1,
-                      "models":  [
-                                     "900639"
-                                 ],
-                      "price_from":  null,
-                      "currency":  "EUR",
-                      "listed_variant_ids":  [
-                                                 9001221
-                                             ],
-                      "source_url":  "https://ledfactory.gr/el/catalog/recessed-round-led-panel-30w-o300mm-4000k5700k-osram-chip"
                   },
                   {
                       "id":  900121,
