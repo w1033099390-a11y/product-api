@@ -3,7 +3,7 @@
     "lang":  "en",
     "name":  "5W LED Downlight - Black - Bridgelux Chip -  UGR13",
     "reference":  "SPL5WB-90792-3K",
-    "short_description":  "\u003cp\u003e\u003cstrong\u003eCircular aluminum LED recessed spotlight with 5W power\u003c/strong\u003e. With an opening angle of 24º, so the lighting is more direct to focus the light on specific points. Easy assembly and installation. Comfortable vision luminaire as it has a low glare index \u003cstrong\u003eUGR 13.\u003c/strong\u003e\u003c/p\u003e",
+    "short_description":  "\u003cp\u003e\u003cstrong\u003eCircular aluminum LED recessed spotlight with 5W power\u003c/strong\u003e. With an opening angle of 24º, so the lighting is more direct to focus the light on specific points. Easy assembly and installation. Comfortable vision luminaire as it has a low glare index \u003cstrong\u003eUGR 13.\u003c/strong\u003e \u003cstrong\u003eDimmable with a TRIAC (phase-cut) dimmer.\u003c/strong\u003e\u003c/p\u003e",
     "description":  "\u003ch2\u003e5W Circular LED Downlight - 24° - Bridgelux\u003c/h2\u003e\n\u003cp\u003e\u003cbr /\u003eOur new 5w circular recessed LED downlight is made of Aluminium, it has a very modern design with a high quality finish. It has an opening angle of 24° which makes it an ideal luminaire to focus on very specific areas for professional lighting.\u003c/p\u003e\n\u003cp\u003eIts aluminium material has great advantages, as it prevents oxidation over long periods of time and is very resistant to humid areas or saline environments.\u003c/p\u003e\n\u003cp\u003eThe LED luminaire mounts a COB with Bridgelux Chips, high luminosity.\u003c/p\u003e\n\u003cp\u003e\u003c/p\u003e\n\u003cp\u003eDecorate your interior spaces and start saving on your electricity bill, with LED technology you can reduce up to 80% in energy. You also help to take care of the planet as they are non-polluting products.\u003c/p\u003e\n\u003ch2\u003eUses Recessed LED 5W Circular Bridgelux Chip - 24° :\u003c/h2\u003e\n\u003cul\u003e\n\u003cli\u003eBathrooms\u003c/li\u003e\n\u003cli\u003eCorridors\u003c/li\u003e\n\u003cli\u003eHalls\u003c/li\u003e\n\u003cli\u003eShops\u003c/li\u003e\n\u003cli\u003eTesters\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003e\u003cimg src=\"https://www.factorled.com/img/cms/Ambientadas/Empotrable-LED-7W-Circular.jpg\" alt=\"Empotrable LED 7W Circular 45°\" width=\"700\" height=\"394\" /\u003e\u003c/p\u003e\n\u003cp\u003eIn FactorLED we ensure that our products have QUALITY guarantee and offer all the necessary elements for DISTRIBUTION, IMPORT or WHOLESALE, including the technical data sheet of each LED product.\u003c/p\u003e",
     "brand":  {
                   "id":  6,
@@ -218,6 +218,12 @@
                          "name":  "Other Information",
                          "value":  "Cut Ø32mm",
                          "icon":  "https://www.factorled.com/web/image/product.feature/25/icon"
+                     },
+                     {
+                         "id":  1075,
+                         "name":  "Dimmable",
+                         "value":  "TRIAC",
+                         "icon":  "https://www.factorled.com/web/image/product.feature/11/icon"
                      }
                  ],
     "options":  [
