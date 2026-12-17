@@ -1,0 +1,319 @@
+{
+    "id":  900239,
+    "lang":  "en",
+    "name":  "COB LED Strip 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - 5m Roll",
+    "reference":  "92358",
+    "short_description":  "\u003cp\u003eFlexible 24V COB LED strip with 336 chips per metre for a continuous, even line of light. CRI 90, 700 lm/m, 8 mm wide, cut every 4.17 cm. Sold as a 5 m roll, in 2700K, 3000K, 4000K or 5700K.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eCOB LED Strip 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - 5m Roll\u003c/h2\u003e\u003cp\u003eFlexible 24V COB LED strip with 336 chips per metre for a continuous, even line of light. CRI 90, 700 lm/m, 8 mm wide, cut every 4.17 cm. Sold as a 5 m roll, in 2700K, 3000K, 4000K or 5700K.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eRated Power\u003c/td\u003e\u003ctd\u003e8W/m\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eNominal Voltage\u003c/td\u003e\u003ctd\u003eDC24V\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eCRI - Chromatic Rendiment Index\u003c/td\u003e\u003ctd\u003e\u0026gt;90\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eBeam Angle (º)\u003c/td\u003e\u003ctd\u003e180º\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eIP\u003c/td\u003e\u003ctd\u003eIP20\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eTemperature Range (ºC)\u003c/td\u003e\u003ctd\u003e-40ºC ~ +50ºC\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eColour\u003c/td\u003e\u003ctd\u003e2700K-3000K-4000K-5700K\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eLuminosity-Lm\u003c/td\u003e\u003ctd\u003e700 lm/m\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eNumber \u0026amp; Type of LEDs\u003c/td\u003e\u003ctd\u003e336 LEDs/M - COB\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDimensions (mm)\u003c/td\u003e\u003ctd\u003e5m x 8mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eOther Information\u003c/td\u003e\u003ctd\u003eCut: 4.17cm - max. 5m per run for even brightness\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eREFERENCE\u003c/td\u003e\u003ctd\u003e92358 / 92359 / 92360 / 92361\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  31,
+                           "name":  "LED Strips and Flexible Neon",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Strips and Flexible Neon"
+                                    ]
+                       },
+                       {
+                           "id":  87,
+                           "name":  "LED Strip 24V DC",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Strips and Flexible Neon",
+                                        "LED Strip 24V DC"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  765,
+                         "name":  "Rated Power",
+                         "value":  "8W/m",
+                         "icon":  null
+                     },
+                     {
+                         "id":  816,
+                         "name":  "Nominal Voltage",
+                         "value":  "DC24V",
+                         "icon":  null
+                     },
+                     {
+                         "id":  866,
+                         "name":  "CRI - Chromatic Rendiment Index",
+                         "value":  "\u003e90",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1039,
+                         "name":  "Beam Angle (º)",
+                         "value":  "180º",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1171,
+                         "name":  "IP",
+                         "value":  "IP20",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1615,
+                         "name":  "Temperature Range (ºC)",
+                         "value":  "-40ºC ~ +50ºC",
+                         "icon":  null
+                     },
+                     {
+                         "id":  5296,
+                         "name":  "Colour",
+                         "value":  "2700K-3000K-4000K-5700K",
+                         "icon":  null
+                     },
+                     {
+                         "id":  6840,
+                         "name":  "Luminosity-Lm",
+                         "value":  "700 lm/m",
+                         "icon":  null
+                     },
+                     {
+                         "id":  7583,
+                         "name":  "Number \u0026 Type of LEDs",
+                         "value":  "336 LEDs/M - COB",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Dimensions (mm)",
+                         "value":  "5m x 8mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  11689,
+                         "name":  "Other Information",
+                         "value":  "Cut: 4.17cm - max. 5m per run for even brightness",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "92358 / 92359 / 92360 / 92361",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+                    {
+                        "id":  3,
+                        "name":  "Measurement",
+                        "display_type":  "radio",
+                        "values":  [
+                                       {
+                                           "id":  null,
+                                           "name":  "5m roll",
+                                           "color":  null,
+                                           "icon":  null
+                                       }
+                                   ]
+                    },
+                    {
+                        "id":  2,
+                        "name":  "Color temperature",
+                        "display_type":  "radio",
+                        "values":  [
+                                       {
+                                           "id":  null,
+                                           "name":  "Warm White - 2700K",
+                                           "color":  "#FFBE78",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  2,
+                                           "name":  "Warm White - 3000K",
+                                           "color":  "#FFCB8E",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  4,
+                                           "name":  "Natural White - 4000K",
+                                           "color":  "#FFE9C4",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  259,
+                                           "name":  "5700K - Cold White",
+                                           "color":  "#D4E2FF",
+                                           "icon":  null
+                                       }
+                                   ]
+                    }
+                ],
+    "variants":  [
+                     {
+                         "id":  9002391,
+                         "model":  "92358",
+                         "reference":  "92358",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Measurement",
+                                             "value_id":  null,
+                                             "value":  "5m roll"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Color temperature",
+                                             "value_id":  null,
+                                             "value":  "Warm White - 2700K"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9002392,
+                         "model":  "92359",
+                         "reference":  "92359",
+                         "barcode":  null,
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Measurement",
+                                             "value_id":  null,
+                                             "value":  "5m roll"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Color temperature",
+                                             "value_id":  2,
+                                             "value":  "Warm White - 3000K"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9002393,
+                         "model":  "92360",
+                         "reference":  "92360",
+                         "barcode":  null,
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Measurement",
+                                             "value_id":  null,
+                                             "value":  "5m roll"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Color temperature",
+                                             "value_id":  4,
+                                             "value":  "Natural White - 4000K"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9002394,
+                         "model":  "92361",
+                         "reference":  "92361",
+                         "barcode":  null,
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Measurement",
+                                             "value_id":  null,
+                                             "value":  "5m roll"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Color temperature",
+                                             "value_id":  259,
+                                             "value":  "5700K - Cold White"
+                                         }
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900239_0.jpg",
+                       "sizes":  {
+                                     "128":  "img/900239_0.jpg",
+                                     "256":  "img/900239_0.jpg",
+                                     "512":  "img/900239_0.jpg",
+                                     "1024":  "img/900239_0.jpg",
+                                     "1920":  "img/900239_0.jpg"
+                                 }
+                   },
+                   {
+                       "id":  null,
+                       "main":  false,
+                       "url":  "img/900239_1.jpg",
+                       "sizes":  {
+                                     "128":  "img/900239_1.jpg",
+                                     "256":  "img/900239_1.jpg",
+                                     "512":  "img/900239_1.jpg",
+                                     "1024":  "img/900239_1.jpg",
+                                     "1920":  "img/900239_1.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  20,
+    "is_new":  true,
+    "published_at":  "2026-12-17T00:00:05",
+    "source_url":  null
+}

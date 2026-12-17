@@ -1,0 +1,132 @@
+{
+    "id":  900242,
+    "lang":  "en",
+    "name":  "Connector with Cable for CCT SMD LED Strips 10mm - 3 Pin - IP65",
+    "reference":  "92445",
+    "short_description":  "\u003cp\u003eSolderless connector with cable for 10 mm CCT SMD LED strips with 3 contacts.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eConnector with Cable for CCT SMD LED Strips 10mm - 3 Pin - IP65\u003c/h2\u003e\u003cp\u003eSolderless connector with cable for 10 mm CCT SMD LED strips with 3 contacts.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eIP\u003c/td\u003e\u003ctd\u003eIP65\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eDimensions (mm)\u003c/td\u003e\u003ctd\u003e10mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eOther Information\u003c/td\u003e\u003ctd\u003e3 pin - for CCT strips\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eREFERENCE\u003c/td\u003e\u003ctd\u003e92445\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  200,
+                           "name":  "Indoor Lighting",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting"
+                                    ]
+                       },
+                       {
+                           "id":  31,
+                           "name":  "LED Strips and Flexible Neon",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Strips and Flexible Neon"
+                                    ]
+                       },
+                       {
+                           "id":  35,
+                           "name":  "LED Strip Accessories",
+                           "path":  [
+                                        "Featured",
+                                        "Indoor Lighting",
+                                        "LED Strips and Flexible Neon",
+                                        "LED Strip Accessories"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  1171,
+                         "name":  "IP",
+                         "value":  "IP65",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Dimensions (mm)",
+                         "value":  "10mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  11689,
+                         "name":  "Other Information",
+                         "value":  "3 pin - for CCT strips",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "92445",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9002421,
+                         "model":  "92445",
+                         "reference":  "92445",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900242_0.jpg",
+                       "sizes":  {
+                                     "128":  "img/900242_0.jpg",
+                                     "256":  "img/900242_0.jpg",
+                                     "512":  "img/900242_0.jpg",
+                                     "1024":  "img/900242_0.jpg",
+                                     "1920":  "img/900242_0.jpg"
+                                 }
+                   },
+                   {
+                       "id":  null,
+                       "main":  false,
+                       "url":  "img/900242_1.jpg",
+                       "sizes":  {
+                                     "128":  "img/900242_1.jpg",
+                                     "256":  "img/900242_1.jpg",
+                                     "512":  "img/900242_1.jpg",
+                                     "1024":  "img/900242_1.jpg",
+                                     "1920":  "img/900242_1.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  1000,
+    "is_new":  true,
+    "published_at":  "2026-12-17T00:00:02",
+    "source_url":  null
+}

@@ -1,0 +1,170 @@
+{
+    "id":  900240,
+    "lang":  "en",
+    "name":  "GU10 Track Spotlight Housing - Diamond - White / Black",
+    "reference":  "92423",
+    "short_description":  "\u003cp\u003eTrack spotlight housing for a GU10 lamp, with a faceted diamond-shaped body and adjustable bracket, in white or black. Lamp not included.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eGU10 Track Spotlight Housing - Diamond - White / Black\u003c/h2\u003e\u003cp\u003eTrack spotlight housing for a GU10 lamp, with a faceted diamond-shaped body and adjustable bracket, in white or black. Lamp not included.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eNumber \u0026amp; Type of LEDs\u003c/td\u003e\u003ctd\u003eGU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eMain colour\u003c/td\u003e\u003ctd\u003eWhite / Black\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eOther Information\u003c/td\u003e\u003ctd\u003eLamp not included\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eREFERENCE\u003c/td\u003e\u003ctd\u003e92423 / 92422\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  27,
+                           "name":  "Lighting Stores and Retail for Shops",
+                           "path":  [
+                                        "Featured",
+                                        "Lighting Stores and Retail for Shops"
+                                    ]
+                       },
+                       {
+                           "id":  29,
+                           "name":  "LED lighting Track",
+                           "path":  [
+                                        "Featured",
+                                        "Lighting Stores and Retail for Shops",
+                                        "LED lighting Track"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  7583,
+                         "name":  "Number \u0026 Type of LEDs",
+                         "value":  "GU10",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "White / Black",
+                         "icon":  null
+                     },
+                     {
+                         "id":  11689,
+                         "name":  "Other Information",
+                         "value":  "Lamp not included",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "92423 / 92422",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+                    {
+                        "id":  1819,
+                        "name":  "Main colour",
+                        "display_type":  "radio",
+                        "values":  [
+                                       {
+                                           "id":  null,
+                                           "name":  "White",
+                                           "color":  "#FFFFFF",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  null,
+                                           "name":  "Black",
+                                           "color":  "#000000",
+                                           "icon":  null
+                                       }
+                                   ]
+                    }
+                ],
+    "variants":  [
+                     {
+                         "id":  9002401,
+                         "model":  "92423",
+                         "reference":  "92423",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  1819,
+                                             "option":  "Main colour",
+                                             "value_id":  null,
+                                             "value":  "White"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9002402,
+                         "model":  "92422",
+                         "reference":  "92422",
+                         "barcode":  null,
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  1819,
+                                             "option":  "Main colour",
+                                             "value_id":  null,
+                                             "value":  "Black"
+                                         }
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900240_0.jpg",
+                       "sizes":  {
+                                     "128":  "img/900240_0.jpg",
+                                     "256":  "img/900240_0.jpg",
+                                     "512":  "img/900240_0.jpg",
+                                     "1024":  "img/900240_0.jpg",
+                                     "1920":  "img/900240_0.jpg"
+                                 }
+                   },
+                   {
+                       "id":  null,
+                       "main":  false,
+                       "url":  "img/900240_1.jpg",
+                       "sizes":  {
+                                     "128":  "img/900240_1.jpg",
+                                     "256":  "img/900240_1.jpg",
+                                     "512":  "img/900240_1.jpg",
+                                     "1024":  "img/900240_1.jpg",
+                                     "1920":  "img/900240_1.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  50,
+    "is_new":  true,
+    "published_at":  "2026-12-17T00:00:04",
+    "source_url":  null
+}

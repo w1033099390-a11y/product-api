@@ -1,7 +1,127 @@
 {
     "lang":  "el",
-    "count":  434,
+    "count":  439,
     "items":  [
+                  {
+                      "id":  900239,
+                      "name":  "Ταινία LED COB 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - Ρολό 5m",
+                      "reference":  "92358",
+                      "brand":  null,
+                      "image":  "img/900239_0.jpg",
+                      "categories":  [
+                                         "Προτεινόμενα",
+                                         "Ταινίες LED και εύκαμπτο Neon",
+                                         "Ταινία LED 24V DC"
+                                     ],
+                      "variant_count":  4,
+                      "models":  [
+                                     "92358",
+                                     "92359",
+                                     "92360",
+                                     "92361"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002391,
+                                                 9002392,
+                                                 9002393,
+                                                 9002394
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900240,
+                      "name":  "Σώμα σποτ ράγας GU10 - Διαμάντι - Λευκό / Μαύρο",
+                      "reference":  "92423",
+                      "brand":  null,
+                      "image":  "img/900240_0.jpg",
+                      "categories":  [
+                                         "Προτεινόμενα",
+                                         "Φωτισμός για καταστήματα και λιανική",
+                                         "Ράγα φωτισμού LED"
+                                     ],
+                      "variant_count":  2,
+                      "models":  [
+                                     "92423",
+                                     "92422"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002401,
+                                                 9002402
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900241,
+                      "name":  "Σώμα σποτ ράγας GU10 - Τετράγωνο - Μαύρο",
+                      "reference":  "92424",
+                      "brand":  null,
+                      "image":  "img/900241_0.jpg",
+                      "categories":  [
+                                         "Προτεινόμενα",
+                                         "Φωτισμός για καταστήματα και λιανική",
+                                         "Ράγα φωτισμού LED"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "92424"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002411
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900242,
+                      "name":  "Connector με καλώδιο για ταινίες LED SMD CCT 10mm - 3 Pin - IP65",
+                      "reference":  "92445",
+                      "brand":  null,
+                      "image":  "img/900242_0.jpg",
+                      "categories":  [
+                                         "Προτεινόμενα",
+                                         "Φωτισμός εσωτερικού χώρου",
+                                         "Ταινίες LED και εύκαμπτο Neon",
+                                         "Αξεσουάρ ταινιών LED"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "92445"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002421
+                                             ],
+                      "source_url":  null
+                  },
+                  {
+                      "id":  900243,
+                      "name":  "Connector με καλώδιο για ταινίες LED COB CCT 10mm - 3 Pin - IP65",
+                      "reference":  "92446",
+                      "brand":  null,
+                      "image":  "img/900243_0.jpg",
+                      "categories":  [
+                                         "Προτεινόμενα",
+                                         "Φωτισμός εσωτερικού χώρου",
+                                         "Ταινίες LED και εύκαμπτο Neon",
+                                         "Αξεσουάρ ταινιών LED"
+                                     ],
+                      "variant_count":  1,
+                      "models":  [
+                                     "92446"
+                                 ],
+                      "price_from":  null,
+                      "currency":  "EUR",
+                      "listed_variant_ids":  [
+                                                 9002431
+                                             ],
+                      "source_url":  null
+                  },
                   {
                       "id":  900040,
                       "name":  "iKinetic AR10 Δέκτης On/Off RF433 230V - 1 κανάλι 13A - LED έως 800W - Χωνευτός",
@@ -1372,7 +1492,7 @@
                   },
                   {
                       "id":  900003,
-                      "name":  "Ταινία LED COB 24V 12W/m IP20 - 420 LED/m - Ροή φωτός (γραμμή δεδομένων) - CRI90 - 10mm - Ρολό 5m",
+                      "name":  "Ταινία LED COB 24V 12W/m IP20 - 420 LED/m - Ροή φωτός (γραμμή δεδομένων) - CRI90 - 10mm - Ρολό 10m",
                       "reference":  "SP420D12W",
                       "brand":  null,
                       "image":  "img/900003_0.jpg",

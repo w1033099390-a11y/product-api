@@ -1,0 +1,319 @@
+{
+    "id":  900239,
+    "lang":  "el",
+    "name":  "Ταινία LED COB 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - Ρολό 5m",
+    "reference":  "92358",
+    "short_description":  "\u003cp\u003eΕύκαμπτη ταινία LED COB 24V με 336 chip ανά μέτρο για συνεχή, ομοιόμορφη γραμμή φωτός. CRI 90, 700 lm/m, πλάτος 8 mm, κοπή ανά 4,17 cm. Πωλείται σε ρολό 5 m, σε 2700K, 3000K, 4000K ή 5700K.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eΤαινία LED COB 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - Ρολό 5m\u003c/h2\u003e\u003cp\u003eΕύκαμπτη ταινία LED COB 24V με 336 chip ανά μέτρο για συνεχή, ομοιόμορφη γραμμή φωτός. CRI 90, 700 lm/m, πλάτος 8 mm, κοπή ανά 4,17 cm. Πωλείται σε ρολό 5 m, σε 2700K, 3000K, 4000K ή 5700K.\u003c/p\u003e\u003ch3\u003eΤεχνικά χαρακτηριστικά\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eΟνομαστική ισχύς\u003c/td\u003e\u003ctd\u003e8W/m\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΟνομαστική τάση\u003c/td\u003e\u003ctd\u003eDC24V\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eCRI - Δείκτης χρωματικής απόδοσης\u003c/td\u003e\u003ctd\u003e\u0026gt;90\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΓωνία δέσμης (º)\u003c/td\u003e\u003ctd\u003e180º\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eIP\u003c/td\u003e\u003ctd\u003eIP20\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΕύρος θερμοκρασίας (ºC)\u003c/td\u003e\u003ctd\u003e-40ºC ~ +50ºC\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΧρώμα\u003c/td\u003e\u003ctd\u003e2700K-3000K-4000K-5700K\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΦωτεινή ροή (Lm)\u003c/td\u003e\u003ctd\u003e700 lm/m\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΑριθμός \u0026amp; τύπος LED\u003c/td\u003e\u003ctd\u003e336 LEDs/M - COB\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΔιαστάσεις (mm)\u003c/td\u003e\u003ctd\u003e5m x 8mm\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΆλλες πληροφορίες\u003c/td\u003e\u003ctd\u003eΚοπή: 4,17cm - έως 5m ανά σύνδεση για ομοιόμορφη φωτεινότητα\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eΚωδικός\u003c/td\u003e\u003ctd\u003e92358 / 92359 / 92360 / 92361\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Προτεινόμενα",
+                           "path":  [
+                                        "Προτεινόμενα"
+                                    ]
+                       },
+                       {
+                           "id":  31,
+                           "name":  "Ταινίες LED και εύκαμπτο Neon",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου",
+                                        "Ταινίες LED και εύκαμπτο Neon"
+                                    ]
+                       },
+                       {
+                           "id":  87,
+                           "name":  "Ταινία LED 24V DC",
+                           "path":  [
+                                        "Προτεινόμενα",
+                                        "Φωτισμός εσωτερικού χώρου",
+                                        "Ταινίες LED και εύκαμπτο Neon",
+                                        "Ταινία LED 24V DC"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  765,
+                         "name":  "Ονομαστική ισχύς",
+                         "value":  "8W/m",
+                         "icon":  null
+                     },
+                     {
+                         "id":  816,
+                         "name":  "Ονομαστική τάση",
+                         "value":  "DC24V",
+                         "icon":  null
+                     },
+                     {
+                         "id":  866,
+                         "name":  "CRI - Δείκτης χρωματικής απόδοσης",
+                         "value":  "\u003e90",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1039,
+                         "name":  "Γωνία δέσμης (º)",
+                         "value":  "180º",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1171,
+                         "name":  "IP",
+                         "value":  "IP20",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1615,
+                         "name":  "Εύρος θερμοκρασίας (ºC)",
+                         "value":  "-40ºC ~ +50ºC",
+                         "icon":  null
+                     },
+                     {
+                         "id":  5296,
+                         "name":  "Χρώμα",
+                         "value":  "2700K-3000K-4000K-5700K",
+                         "icon":  null
+                     },
+                     {
+                         "id":  6840,
+                         "name":  "Φωτεινή ροή (Lm)",
+                         "value":  "700 lm/m",
+                         "icon":  null
+                     },
+                     {
+                         "id":  7583,
+                         "name":  "Αριθμός \u0026 τύπος LED",
+                         "value":  "336 LEDs/M - COB",
+                         "icon":  null
+                     },
+                     {
+                         "id":  10710,
+                         "name":  "Διαστάσεις (mm)",
+                         "value":  "5m x 8mm",
+                         "icon":  null
+                     },
+                     {
+                         "id":  11689,
+                         "name":  "Άλλες πληροφορίες",
+                         "value":  "Κοπή: 4,17cm - έως 5m ανά σύνδεση για ομοιόμορφη φωτεινότητα",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "Κωδικός",
+                         "value":  "92358 / 92359 / 92360 / 92361",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+                    {
+                        "id":  3,
+                        "name":  "Μέτρηση",
+                        "display_type":  "radio",
+                        "values":  [
+                                       {
+                                           "id":  null,
+                                           "name":  "Ρολό 5m",
+                                           "color":  null,
+                                           "icon":  null
+                                       }
+                                   ]
+                    },
+                    {
+                        "id":  2,
+                        "name":  "Θερμοκρασία χρώματος",
+                        "display_type":  "radio",
+                        "values":  [
+                                       {
+                                           "id":  null,
+                                           "name":  "Θερμό λευκό - 2700K",
+                                           "color":  "#FFBE78",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  2,
+                                           "name":  "Θερμό λευκό - 3000K",
+                                           "color":  "#FFCB8E",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  4,
+                                           "name":  "Ουδέτερο λευκό - 4000K",
+                                           "color":  "#FFE9C4",
+                                           "icon":  null
+                                       },
+                                       {
+                                           "id":  259,
+                                           "name":  "5700K - Ψυχρό λευκό",
+                                           "color":  "#D4E2FF",
+                                           "icon":  null
+                                       }
+                                   ]
+                    }
+                ],
+    "variants":  [
+                     {
+                         "id":  9002391,
+                         "model":  "92358",
+                         "reference":  "92358",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Μέτρηση",
+                                             "value_id":  null,
+                                             "value":  "Ρολό 5m"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Θερμοκρασία χρώματος",
+                                             "value_id":  null,
+                                             "value":  "Θερμό λευκό - 2700K"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9002392,
+                         "model":  "92359",
+                         "reference":  "92359",
+                         "barcode":  null,
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Μέτρηση",
+                                             "value_id":  null,
+                                             "value":  "Ρολό 5m"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Θερμοκρασία χρώματος",
+                                             "value_id":  2,
+                                             "value":  "Θερμό λευκό - 3000K"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9002393,
+                         "model":  "92360",
+                         "reference":  "92360",
+                         "barcode":  null,
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Μέτρηση",
+                                             "value_id":  null,
+                                             "value":  "Ρολό 5m"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Θερμοκρασία χρώματος",
+                                             "value_id":  4,
+                                             "value":  "Ουδέτερο λευκό - 4000K"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  9002394,
+                         "model":  "92361",
+                         "reference":  "92361",
+                         "barcode":  null,
+                         "is_default":  false,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+                                         {
+                                             "option_id":  3,
+                                             "option":  "Μέτρηση",
+                                             "value_id":  null,
+                                             "value":  "Ρολό 5m"
+                                         },
+                                         {
+                                             "option_id":  2,
+                                             "option":  "Θερμοκρασία χρώματος",
+                                             "value_id":  259,
+                                             "value":  "5700K - Ψυχρό λευκό"
+                                         }
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900239_0.jpg",
+                       "sizes":  {
+                                     "128":  "img/900239_0.jpg",
+                                     "256":  "img/900239_0.jpg",
+                                     "512":  "img/900239_0.jpg",
+                                     "1024":  "img/900239_0.jpg",
+                                     "1920":  "img/900239_0.jpg"
+                                 }
+                   },
+                   {
+                       "id":  null,
+                       "main":  false,
+                       "url":  "img/900239_1.jpg",
+                       "sizes":  {
+                                     "128":  "img/900239_1.jpg",
+                                     "256":  "img/900239_1.jpg",
+                                     "512":  "img/900239_1.jpg",
+                                     "1024":  "img/900239_1.jpg",
+                                     "1920":  "img/900239_1.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  20,
+    "is_new":  true,
+    "published_at":  "2026-12-17T00:00:05",
+    "source_url":  null
+}

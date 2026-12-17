@@ -1,0 +1,110 @@
+{
+    "id":  900241,
+    "lang":  "en",
+    "name":  "GU10 Track Spotlight Housing - Square - Black",
+    "reference":  "92424",
+    "short_description":  "\u003cp\u003eTrack spotlight housing for a GU10 lamp, with a square body and adjustable bracket, in black. Lamp not included.\u003c/p\u003e",
+    "description":  "\u003ch2\u003eGU10 Track Spotlight Housing - Square - Black\u003c/h2\u003e\u003cp\u003eTrack spotlight housing for a GU10 lamp, with a square body and adjustable bracket, in black. Lamp not included.\u003c/p\u003e\u003ch3\u003eTechnical data\u003c/h3\u003e\u003ctable\u003e\u003ctr\u003e\u003ctd\u003eNumber \u0026amp; Type of LEDs\u003c/td\u003e\u003ctd\u003eGU10\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eMain colour\u003c/td\u003e\u003ctd\u003eBlack\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eOther Information\u003c/td\u003e\u003ctd\u003eLamp not included\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eREFERENCE\u003c/td\u003e\u003ctd\u003e92424\u003c/td\u003e\u003c/tr\u003e\u003c/table\u003e",
+    "brand":  null,
+    "categories":  [
+                       {
+                           "id":  3,
+                           "name":  "Featured",
+                           "path":  [
+                                        "Featured"
+                                    ]
+                       },
+                       {
+                           "id":  27,
+                           "name":  "Lighting Stores and Retail for Shops",
+                           "path":  [
+                                        "Featured",
+                                        "Lighting Stores and Retail for Shops"
+                                    ]
+                       },
+                       {
+                           "id":  29,
+                           "name":  "LED lighting Track",
+                           "path":  [
+                                        "Featured",
+                                        "Lighting Stores and Retail for Shops",
+                                        "LED lighting Track"
+                                    ]
+                       }
+                   ],
+    "features":  [
+                     {
+                         "id":  7583,
+                         "name":  "Number \u0026 Type of LEDs",
+                         "value":  "GU10",
+                         "icon":  null
+                     },
+                     {
+                         "id":  1819,
+                         "name":  "Main colour",
+                         "value":  "Black",
+                         "icon":  null
+                     },
+                     {
+                         "id":  11689,
+                         "name":  "Other Information",
+                         "value":  "Lamp not included",
+                         "icon":  null
+                     },
+                     {
+                         "id":  14352,
+                         "name":  "REFERENCE",
+                         "value":  "92424",
+                         "icon":  null
+                     }
+                 ],
+    "options":  [
+
+                ],
+    "variants":  [
+                     {
+                         "id":  9002411,
+                         "model":  "92424",
+                         "reference":  "92424",
+                         "barcode":  null,
+                         "is_default":  true,
+                         "price":  null,
+                         "currency":  "EUR",
+                         "listed":  true,
+                         "dimensions_cm":  {
+                                               "length":  null,
+                                               "width":  null,
+                                               "height":  null
+                                           },
+                         "weight_kg":  null,
+                         "dimension_image":  null,
+                         "options":  [
+
+                                     ]
+                     }
+                 ],
+    "images":  [
+                   {
+                       "id":  null,
+                       "main":  true,
+                       "url":  "img/900241_0.jpg",
+                       "sizes":  {
+                                     "128":  "img/900241_0.jpg",
+                                     "256":  "img/900241_0.jpg",
+                                     "512":  "img/900241_0.jpg",
+                                     "1024":  "img/900241_0.jpg",
+                                     "1920":  "img/900241_0.jpg"
+                                 }
+                   }
+               ],
+    "videos":  [
+
+               ],
+    "documentation":  [
+
+                      ],
+    "master_box_qty":  50,
+    "is_new":  true,
+    "published_at":  "2026-12-17T00:00:03",
+    "source_url":  null
+}

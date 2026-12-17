@@ -1,7 +1,137 @@
 {
     "lang":  "el",
-    "count":  489,
+    "count":  498,
     "items":  [
+                  {
+                      "id":  9002391,
+                      "model":  "92358",
+                      "product_id":  900239,
+                      "reference":  "92358",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ταινία LED COB 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - Ρολό 5m",
+                      "options":  [
+                                      "Μέτρηση: Ρολό 5m",
+                                      "Θερμοκρασία χρώματος: Θερμό λευκό - 2700K"
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002392,
+                      "model":  "92359",
+                      "product_id":  900239,
+                      "reference":  "92359",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ταινία LED COB 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - Ρολό 5m",
+                      "options":  [
+                                      "Μέτρηση: Ρολό 5m",
+                                      "Θερμοκρασία χρώματος: Θερμό λευκό - 3000K"
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002393,
+                      "model":  "92360",
+                      "product_id":  900239,
+                      "reference":  "92360",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ταινία LED COB 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - Ρολό 5m",
+                      "options":  [
+                                      "Μέτρηση: Ρολό 5m",
+                                      "Θερμοκρασία χρώματος: Ουδέτερο λευκό - 4000K"
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002394,
+                      "model":  "92361",
+                      "product_id":  900239,
+                      "reference":  "92361",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Ταινία LED COB 24V 8W/m IP20 - 336 LED/m - CRI90 - 8mm - Ρολό 5m",
+                      "options":  [
+                                      "Μέτρηση: Ρολό 5m",
+                                      "Θερμοκρασία χρώματος: 5700K - Ψυχρό λευκό"
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002401,
+                      "model":  "92423",
+                      "product_id":  900240,
+                      "reference":  "92423",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Σώμα σποτ ράγας GU10 - Διαμάντι - Λευκό / Μαύρο",
+                      "options":  [
+                                      "Κύριο χρώμα: Λευκό"
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002402,
+                      "model":  "92422",
+                      "product_id":  900240,
+                      "reference":  "92422",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Σώμα σποτ ράγας GU10 - Διαμάντι - Λευκό / Μαύρο",
+                      "options":  [
+                                      "Κύριο χρώμα: Μαύρο"
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002411,
+                      "model":  "92424",
+                      "product_id":  900241,
+                      "reference":  "92424",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Σώμα σποτ ράγας GU10 - Τετράγωνο - Μαύρο",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002421,
+                      "model":  "92445",
+                      "product_id":  900242,
+                      "reference":  "92445",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Connector με καλώδιο για ταινίες LED SMD CCT 10mm - 3 Pin - IP65",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
+                  {
+                      "id":  9002431,
+                      "model":  "92446",
+                      "product_id":  900243,
+                      "reference":  "92446",
+                      "barcode":  null,
+                      "price":  null,
+                      "currency":  "EUR",
+                      "name":  "Connector με καλώδιο για ταινίες LED COB CCT 10mm - 3 Pin - IP65",
+                      "options":  [
+
+                                  ],
+                      "listed":  true
+                  },
                   {
                       "id":  9000401,
                       "model":  "AR10",
@@ -1028,9 +1158,9 @@
                       "barcode":  null,
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Ταινία LED COB 24V 12W/m IP20 - 420 LED/m - Ροή φωτός (γραμμή δεδομένων) - CRI90 - 10mm - Ρολό 5m",
+                      "name":  "Ταινία LED COB 24V 12W/m IP20 - 420 LED/m - Ροή φωτός (γραμμή δεδομένων) - CRI90 - 10mm - Ρολό 10m",
                       "options":  [
-                                      "Μέτρηση: Ρολό 5m",
+                                      "Μέτρηση: Ρολό 10m",
                                       "Θερμοκρασία χρώματος: Θερμό λευκό - 3000K"
                                   ],
                       "listed":  true
@@ -1043,9 +1173,9 @@
                       "barcode":  null,
                       "price":  null,
                       "currency":  "EUR",
-                      "name":  "Ταινία LED COB 24V 12W/m IP20 - 420 LED/m - Ροή φωτός (γραμμή δεδομένων) - CRI90 - 10mm - Ρολό 5m",
+                      "name":  "Ταινία LED COB 24V 12W/m IP20 - 420 LED/m - Ροή φωτός (γραμμή δεδομένων) - CRI90 - 10mm - Ρολό 10m",
                       "options":  [
-                                      "Μέτρηση: Ρολό 5m",
+                                      "Μέτρηση: Ρολό 10m",
                                       "Θερμοκρασία χρώματος: Ουδέτερο λευκό - 4000K"
                                   ],
                       "listed":  true
