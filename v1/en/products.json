@@ -357,7 +357,7 @@
                   },
                   {
                       "id":  900015,
-                      "name":  "Magnetic Track Spotlight 48V 7W - COB - CCT 3000K/4000K/6500K - CRI90 - 24º - Black",
+                      "name":  "Magnetic Track Spotlight 48V 7W - COB - CCT 3000K/4000K/6000K - CRI90 - 24º - Black",
                       "reference":  "UT025-7W-CCT-92399",
                       "brand":  null,
                       "image":  "img/900015_0.jpg",
@@ -379,7 +379,7 @@
                   },
                   {
                       "id":  900049,
-                      "name":  "Magnetic Track Spotlight 48V 12W - COB - CCT 3000K/4000K/6500K - CRI90 - 24º - Black",
+                      "name":  "Magnetic Track Spotlight 48V 12W - COB - CCT 3000K/4000K/6000K - CRI90 - 24º - Black",
                       "reference":  "UT025-12W-CCT-92400",
                       "brand":  null,
                       "image":  "img/900049_0.jpg",
@@ -401,7 +401,7 @@
                   },
                   {
                       "id":  900050,
-                      "name":  "Magnetic Track Spotlight 48V 20W - COB - CCT 3000K/4000K/6500K - CRI90 - 24º - Black",
+                      "name":  "Magnetic Track Spotlight 48V 20W - COB - CCT 3000K/4000K/6000K - CRI90 - 24º - Black",
                       "reference":  "UT025-20W-CCT-92401",
                       "brand":  null,
                       "image":  "img/900050_0.jpg",
@@ -423,7 +423,7 @@
                   },
                   {
                       "id":  900016,
-                      "name":  "Magnetic Track Double Spotlight 48V 2x7W - COB - CCT 3000K/4000K/6500K - CRI90 - 24º - Black",
+                      "name":  "Magnetic Track Double Spotlight 48V 2x7W - COB - CCT 3000K/4000K/6000K - CRI90 - 24º - Black",
                       "reference":  "UT026-2*7W-CCT-92403",
                       "brand":  null,
                       "image":  "img/900016_0.jpg",
@@ -445,7 +445,7 @@
                   },
                   {
                       "id":  900051,
-                      "name":  "Magnetic Track Double Spotlight 48V 2x12W - COB - CCT 3000K/4000K/6500K - CRI90 - 24º - Black",
+                      "name":  "Magnetic Track Double Spotlight 48V 2x12W - COB - CCT 3000K/4000K/6000K - CRI90 - 24º - Black",
                       "reference":  "UT026-2*12W-CCT-92404",
                       "brand":  null,
                       "image":  "img/900051_0.jpg",
@@ -467,7 +467,7 @@
                   },
                   {
                       "id":  900017,
-                      "name":  "Magnetic Track Round Spotlight 48V 12W - COB - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Round Spotlight 48V 12W - COB - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT032-12W-CCT-92402",
                       "brand":  null,
                       "image":  "img/900017_0.jpg",
@@ -489,7 +489,7 @@
                   },
                   {
                       "id":  900018,
-                      "name":  "Magnetic Track Round Grille Light 48V 10W - 12 Lenses - CCT 3000K/4000K/6500K - CRI90 - 30º - Black",
+                      "name":  "Magnetic Track Round Grille Light 48V 10W - 12 Lenses - CCT 3000K/4000K/6000K - CRI90 - 30º - Black",
                       "reference":  "UT124-10W-CCT-92405",
                       "brand":  null,
                       "image":  "img/900018_0.jpg",
@@ -511,7 +511,7 @@
                   },
                   {
                       "id":  900019,
-                      "name":  "Magnetic Track Grille Spotlight 48V 20W - 24 Lenses - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Grille Spotlight 48V 20W - 24 Lenses - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT125-20W-CCT-92406",
                       "brand":  null,
                       "image":  "img/900019_0.jpg",
@@ -533,7 +533,7 @@
                   },
                   {
                       "id":  900020,
-                      "name":  "Magnetic Track Linear Light 48V 12W - Opal Diffuser - CCT 3000K/4000K/6500K - CRI90 - 120º - Black",
+                      "name":  "Magnetic Track Linear Light 48V 12W - Opal Diffuser - CCT 3000K/4000K/6000K - CRI90 - 120º - Black",
                       "reference":  "UT038-12W-CCT-92385",
                       "brand":  null,
                       "image":  "img/900020_0.jpg",
@@ -555,7 +555,7 @@
                   },
                   {
                       "id":  900052,
-                      "name":  "Magnetic Track Linear Light 48V 24W - Opal Diffuser - CCT 3000K/4000K/6500K - CRI90 - 120º - Black",
+                      "name":  "Magnetic Track Linear Light 48V 24W - Opal Diffuser - CCT 3000K/4000K/6000K - CRI90 - 120º - Black",
                       "reference":  "UT038-24W-CCT-92386",
                       "brand":  null,
                       "image":  "img/900052_0.jpg",
@@ -577,7 +577,7 @@
                   },
                   {
                       "id":  900053,
-                      "name":  "Magnetic Track Linear Light 48V 36W - Opal Diffuser - CCT 3000K/4000K/6500K - CRI90 - 120º - Black",
+                      "name":  "Magnetic Track Linear Light 48V 36W - Opal Diffuser - CCT 3000K/4000K/6000K - CRI90 - 120º - Black",
                       "reference":  "UT038-36W-CCT-92387",
                       "brand":  null,
                       "image":  "img/900053_0.jpg",
@@ -599,7 +599,7 @@
                   },
                   {
                       "id":  900021,
-                      "name":  "Magnetic Track Linear Grille Light 48V 12W - Lenses - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Linear Grille Light 48V 12W - Lenses - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT040-12W-CCT-92388",
                       "brand":  null,
                       "image":  "img/900021_0.jpg",
@@ -621,7 +621,7 @@
                   },
                   {
                       "id":  900054,
-                      "name":  "Magnetic Track Linear Grille Light 48V 24W - Lenses - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Linear Grille Light 48V 24W - Lenses - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT040-24W-CCT-92389",
                       "brand":  null,
                       "image":  "img/900054_0.jpg",
@@ -643,7 +643,7 @@
                   },
                   {
                       "id":  900055,
-                      "name":  "Magnetic Track Linear Grille Light 48V 36W - Lenses - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Linear Grille Light 48V 36W - Lenses - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT040-36W-CCT-92390",
                       "brand":  null,
                       "image":  "img/900055_0.jpg",
@@ -665,7 +665,7 @@
                   },
                   {
                       "id":  900022,
-                      "name":  "Magnetic Track Adjustable Linear Light 48V 12W - Opal Diffuser - CCT 3000K/4000K/6500K - CRI90 - 120º - Black",
+                      "name":  "Magnetic Track Adjustable Linear Light 48V 12W - Opal Diffuser - CCT 3000K/4000K/6000K - CRI90 - 120º - Black",
                       "reference":  "UT041-12W-CCT-92391",
                       "brand":  null,
                       "image":  "img/900022_0.jpg",
@@ -687,7 +687,7 @@
                   },
                   {
                       "id":  900056,
-                      "name":  "Magnetic Track Adjustable Linear Light 48V 24W - Opal Diffuser - CCT 3000K/4000K/6500K - CRI90 - 120º - Black",
+                      "name":  "Magnetic Track Adjustable Linear Light 48V 24W - Opal Diffuser - CCT 3000K/4000K/6000K - CRI90 - 120º - Black",
                       "reference":  "UT041-24W-CCT-92392",
                       "brand":  null,
                       "image":  "img/900056_0.jpg",
@@ -709,7 +709,7 @@
                   },
                   {
                       "id":  900057,
-                      "name":  "Magnetic Track Adjustable Linear Light 48V 36W - Opal Diffuser - CCT 3000K/4000K/6500K - CRI90 - 120º - Black",
+                      "name":  "Magnetic Track Adjustable Linear Light 48V 36W - Opal Diffuser - CCT 3000K/4000K/6000K - CRI90 - 120º - Black",
                       "reference":  "UT041-36W-CCT-92393",
                       "brand":  null,
                       "image":  "img/900057_0.jpg",
@@ -731,7 +731,7 @@
                   },
                   {
                       "id":  900023,
-                      "name":  "Magnetic Track Adjustable Linear Grille Light 48V 12W - Lenses - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Adjustable Linear Grille Light 48V 12W - Lenses - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT042-12W-CCT-92394",
                       "brand":  null,
                       "image":  "img/900023_0.jpg",
@@ -753,7 +753,7 @@
                   },
                   {
                       "id":  900058,
-                      "name":  "Magnetic Track Adjustable Linear Grille Light 48V 24W - Lenses - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Adjustable Linear Grille Light 48V 24W - Lenses - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT042-24W-CCT-92395",
                       "brand":  null,
                       "image":  "img/900058_0.jpg",
@@ -775,7 +775,7 @@
                   },
                   {
                       "id":  900059,
-                      "name":  "Magnetic Track Adjustable Linear Grille Light 48V 36W - Lenses - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "Magnetic Track Adjustable Linear Grille Light 48V 36W - Lenses - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "UT042-36W-CCT-92396",
                       "brand":  null,
                       "image":  "img/900059_0.jpg",
@@ -797,7 +797,7 @@
                   },
                   {
                       "id":  900024,
-                      "name":  "Magnetic Track L-Shaped Linear Light 48V 24W - Flat 90º Corner - CCT 3000K/4000K/6500K - CRI90 - 110º - Black",
+                      "name":  "Magnetic Track L-Shaped Linear Light 48V 24W - Flat 90º Corner - CCT 3000K/4000K/6000K - CRI90 - 110º - Black",
                       "reference":  "UT077-24W-CCT-92397",
                       "brand":  null,
                       "image":  "img/900024_0.jpg",
@@ -819,7 +819,7 @@
                   },
                   {
                       "id":  900025,
-                      "name":  "Magnetic Track L-Shaped Linear Light 48V 24W - Wall-Ceiling Corner - CCT 3000K/4000K/6500K - CRI90 - 110º - Black",
+                      "name":  "Magnetic Track L-Shaped Linear Light 48V 24W - Wall-Ceiling Corner - CCT 3000K/4000K/6000K - CRI90 - 110º - Black",
                       "reference":  "UT078-24W-CCT-92398",
                       "brand":  null,
                       "image":  "img/900025_0.jpg",
@@ -1162,7 +1162,7 @@
                   },
                   {
                       "id":  900037,
-                      "name":  "LED Recessed Linear Grille Spotlight 230V 8W - 6 Heads - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "LED Recessed Linear Grille Spotlight 230V 8W - 6 Heads - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "S959-8W-92407",
                       "brand":  null,
                       "image":  "img/900037_0.jpg",
@@ -1184,7 +1184,7 @@
                   },
                   {
                       "id":  900060,
-                      "name":  "LED Recessed Linear Grille Spotlight 230V 14W - 12 Heads - CCT 3000K/4000K/6500K - CRI90 - 36º - Black",
+                      "name":  "LED Recessed Linear Grille Spotlight 230V 14W - 12 Heads - CCT 3000K/4000K/6000K - CRI90 - 36º - Black",
                       "reference":  "S959-14W-92409",
                       "brand":  null,
                       "image":  "img/900060_0.jpg",
@@ -1206,7 +1206,7 @@
                   },
                   {
                       "id":  900038,
-                      "name":  "LED Recessed Linear Grille Spotlight 230V 8W - 6 Heads - CCT 3000K/4000K/6500K - CRI90 - 36º - White",
+                      "name":  "LED Recessed Linear Grille Spotlight 230V 8W - 6 Heads - CCT 3000K/4000K/6000K - CRI90 - 36º - White",
                       "reference":  "S959-8W-92408",
                       "brand":  null,
                       "image":  "img/900038_0.jpg",
@@ -1228,7 +1228,7 @@
                   },
                   {
                       "id":  900061,
-                      "name":  "LED Recessed Linear Grille Spotlight 230V 14W - 12 Heads - CCT 3000K/4000K/6500K - CRI90 - 36º - White",
+                      "name":  "LED Recessed Linear Grille Spotlight 230V 14W - 12 Heads - CCT 3000K/4000K/6000K - CRI90 - 36º - White",
                       "reference":  "S959-14W-92410",
                       "brand":  null,
                       "image":  "img/900061_0.jpg",
